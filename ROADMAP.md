@@ -1,6 +1,6 @@
-# Opensky roadmap
+# Kaededive roadmap
 
-**First, make everyday commands dependable.** You should be able to install Opensky, open an app, scroll a page, type in the intended window and stop the moment you take over. A missed command is frustrating. A command that reaches the wrong window can do harm. We fix that risk first.
+**First, make everyday commands dependable.** You should be able to install Kaededive, open an app, scroll a page, type in the intended window and stop the moment you take over. A missed command is frustrating. A command that reaches the wrong window can do harm. We fix that risk first.
 
 Until 31 December 2026, we’re focusing on fixing bugs instead of adding new features. [Here’s why, and how you can help](ANNOUNCEMENT.md).
 
@@ -8,33 +8,33 @@ The [latest release](https://github.com/saadkamal/opensky/releases/latest) tells
 
 ## Now · 0.9.12 and reliability
 
-[Opensky 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) scrolls again on Macs with Apple silicon, and asks “Did that work?” far less often after a scroll, a click or typing. On Windows, one scroll no longer goes twice as far, line breaks arrive in browsers, and apps recognize shortcuts and Return. Downloads and connections work on slow or dropping internet connections and behind antivirus programs that check secure connections.
+[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) scrolls again on Macs with Apple silicon, and asks “Did that work?” far less often after a scroll, a click or typing. On Windows, one scroll no longer goes twice as far, line breaks arrive in browsers, and apps recognize shortcuts and Return. Downloads and connections work on slow or dropping internet connections and behind antivirus programs that check secure connections.
 
-[Opensky 0.9.11](https://github.com/saadkamal/opensky/releases/tag/v0.9.11) keeps going when something on the screen changes while the AI is thinking, and clicks and types on pages that never stand still, such as a browser game or a page with a video. On Linux it types into a box that was already selected. A click on the microphone no longer gets lost, and “click three dots” does what it says.
+[Kaededive 0.9.11](https://github.com/saadkamal/opensky/releases/tag/v0.9.11) keeps going when something on the screen changes while the AI is thinking, and clicks and types on pages that never stand still, such as a browser game or a page with a video. On Linux it types into a box that was already selected. A click on the microphone no longer gets lost, and “click three dots” does what it says.
 
-[Opensky 0.9.10](https://github.com/saadkamal/opensky/releases/tag/v0.9.10) works on the screen you’re using when you have several (Mac, Windows and X11), and a fan or a hum no longer keeps a spoken request from ending. Moving the mouse on Linux doesn’t stop your request any more. On Windows, Opensky reads buttons with its own signed program instead of PowerShell, which some antivirus programs stop. Hyprland and GNOME pause far less often by mistake.
+[Kaededive 0.9.10](https://github.com/saadkamal/opensky/releases/tag/v0.9.10) works on the screen you’re using when you have several (Mac, Windows and X11), and a fan or a hum no longer keeps a spoken request from ending. Moving the mouse on Linux doesn’t stop your request any more. On Windows, Kaededive reads buttons with its own signed program instead of PowerShell, which some antivirus programs stop. Hyprland and GNOME pause far less often by mistake.
 
-[Opensky 0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9) checks whether a page scrolled in the requested direction and, when it can identify the field, whether typing changed it. You can limit typed requests to [one window](docs/commands.md#keep-other-windows-private), [learn a workflow](docs/commands.md#learn-a-workflow) and edit it before saving, or run **Check my computer** to see which controls are ready.
+[Kaededive 0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9) checks whether a page scrolled in the requested direction and, when it can identify the field, whether typing changed it. You can limit typed requests to [one window](docs/commands.md#keep-other-windows-private), [learn a workflow](docs/commands.md#learn-a-workflow) and edit it before saving, or run **Check my computer** to see which controls are ready.
 
-This release also fixes a repeated pause when you use two screens on Windows. On a local server, you can browse the model list before Opensky tests the one you choose. The Linux CLI now opens folders using the names and locations set by your desktop.
+This release also fixes a repeated pause when you use two screens on Windows. On a local server, you can browse the model list before Kaededive tests the one you choose. The Linux CLI now opens folders using the names and locations set by your desktop.
 
-[Opensky 0.9.8](https://github.com/saadkamal/opensky/releases/tag/v0.9.8) understands “Stop” and “Stop listening” as standalone requests when Whisper transcribes your voice locally. It waits briefly for a newly selected tab to display its document. This release also fixes missed arrow keys and focus changes on Windows, a GNOME AppImage startup failure and Mac setup instructions when every shortcut is taken.
+[Kaededive 0.9.8](https://github.com/saadkamal/opensky/releases/tag/v0.9.8) understands “Stop” and “Stop listening” as standalone requests when Whisper transcribes your voice locally. It waits briefly for a newly selected tab to display its document. This release also fixes missed arrow keys and focus changes on Windows, a GNOME AppImage startup failure and Mac setup instructions when every shortcut is taken.
 
-[Opensky 0.9.7](https://github.com/saadkamal/opensky/releases/tag/v0.9.7) can check which tab is selected before a saved workflow clicks **Next**. A model needs a fresh screen before a second click and can request a close-up of small controls on supported connections. You can also [work in a separate browser window](docs/browser.md). Our [desktop checks](docs/desktop-benchmarks.md) now score what the test app received and where it finished.
+[Kaededive 0.9.7](https://github.com/saadkamal/opensky/releases/tag/v0.9.7) can check which tab is selected before a saved workflow clicks **Next**. A model needs a fresh screen before a second click and can request a close-up of small controls on supported connections. You can also [work in a separate browser window](docs/browser.md). Our [desktop checks](docs/desktop-benchmarks.md) now score what the test app received and where it finished.
 
-[Opensky 0.9.6](https://github.com/saadkamal/opensky/releases/tag/v0.9.6) checks for duplicate control names beyond the first group of buttons. Where an app reports a checkbox or tab’s state, Opensky checks the result of a click before continuing. It also checks which app came forward after a supported Mac or Windows launch.
+[Kaededive 0.9.6](https://github.com/saadkamal/opensky/releases/tag/v0.9.6) checks for duplicate control names beyond the first group of buttons. Where an app reports a checkbox or tab’s state, Kaededive checks the result of a click before continuing. It also checks which app came forward after a supported Mac or Windows launch.
 
-[Opensky 0.9.5](https://github.com/saadkamal/opensky/releases/tag/v0.9.5) gives you more time to finish speaking and keeps Stop within reach while Opensky turns speech into text. You can skip practice with the keyboard and cancel or resume a local model download.
+[Kaededive 0.9.5](https://github.com/saadkamal/opensky/releases/tag/v0.9.5) gives you more time to finish speaking and keeps Stop within reach while Kaededive turns speech into text. You can skip practice with the keyboard and cancel or resume a local model download.
 
-[Opensky 0.9.4](https://github.com/saadkamal/opensky/releases/tag/v0.9.4) restores the Mac Dock icon and lets you choose a display on Mac and Windows. You can keep typing in one app while Opensky checks a visible button in another. This release also fixes interruptions, setup and update checks.
+[Kaededive 0.9.4](https://github.com/saadkamal/opensky/releases/tag/v0.9.4) restores the Mac Dock icon and lets you choose a display on Mac and Windows. You can keep typing in one app while Kaededive checks a visible button in another. This release also fixes interruptions, setup and update checks.
 
-[Opensky 0.9.3](https://github.com/saadkamal/opensky/releases/tag/v0.9.3) repairs ChatGPT setup, catches refused keys, and fixes missed shortcuts and stuck update checks. It also addresses false pauses on Windows and the sharing check on GNOME.
+[Kaededive 0.9.3](https://github.com/saadkamal/opensky/releases/tag/v0.9.3) repairs ChatGPT setup, catches refused keys, and fixes missed shortcuts and stuck update checks. It also addresses false pauses on Windows and the sharing check on GNOME.
 
-[Opensky 0.9.2](https://github.com/saadkamal/opensky/releases/tag/v0.9.2) pauses by mistake far less often, mostly on Windows, and keeps typing out of the wrong window.
+[Kaededive 0.9.2](https://github.com/saadkamal/opensky/releases/tag/v0.9.2) pauses by mistake far less often, mostly on Windows, and keeps typing out of the wrong window.
 
-[Opensky 0.9.1](https://github.com/saadkamal/opensky/releases/tag/v0.9.1) has its own pointer on Mac and Windows, so you can keep using your mouse. It asks less often and keeps itself up to date.
+[Kaededive 0.9.1](https://github.com/saadkamal/opensky/releases/tag/v0.9.1) has its own pointer on Mac and Windows, so you can keep using your mouse. It asks less often and keeps itself up to date.
 
-[Opensky 0.9.0](https://github.com/saadkamal/opensky/releases/tag/v0.9.0) has a new look and a new setup on macOS, Windows and Linux. On Mac and Windows you can speak right after installing it, and you can keep the AI on your own computer. Opensky walks you through each permission and asks for approval when a mistake would cost something. See [every screen](design/SCREENS.md), [each step](design/FLOWS.md) and [the rules behind them](DESIGN.md).
+[Kaededive 0.9.0](https://github.com/saadkamal/opensky/releases/tag/v0.9.0) has a new look and a new setup on macOS, Windows and Linux. On Mac and Windows you can speak right after installing it, and you can keep the AI on your own computer. Kaededive walks you through each permission and asks for approval when a mistake would cost something. See [every screen](design/SCREENS.md), [each step](design/FLOWS.md) and [the rules behind them](DESIGN.md).
 
 We still need a Windows 11 result with Smart App Control enabled. The issues below track what we’re checking next.
 
@@ -51,7 +51,7 @@ We still need a Windows 11 result with Smart App Control enabled. The issues bel
 - **Linux.** Verify that sharing ends on Stop on [GNOME Wayland](https://github.com/saadkamal/opensky/issues/55). Check the [four experimental commands](docs/linux.md#niri-and-sway) on one display on [niri or Sway](https://github.com/saadkamal/opensky/issues/85).
 - **Regression tests.** In [#149](https://github.com/saadkamal/opensky/issues/149), show that replaying a workflow after a manual page change cannot click Next twice. In [#45](https://github.com/saadkamal/opensky/issues/45), start with a simulated desktop that changes focus during approval.
 
-## In progress · A simpler Opensky
+## In progress · A simpler Kaededive
 
 - **Linux.** Include speech in the download, as on Mac and Windows. Today it needs [Whisper set up separately](docs/local.md#add-voice-with-whisper).
 - **What’s left of the new design.** [What’s built so far](DESIGN.md#whats-built) lists the parts still to come.
