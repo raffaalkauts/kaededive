@@ -1,0 +1,40 @@
+name: All fixes together, real input (temporary)
+on: { push: { branches: [test/everything-real] } }
+permissions: { contents: read }
+jobs:
+  app:
+    strategy: { fail-fast: false, matrix: { os: [macos-latest, macos-15, windows-latest, windows-2022, ubuntu-22.04, ubuntu-24.04] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 24 }
+      - run: npm ci --ignore-scripts && node node_modules/electron/install.js
+        shell: bash
+      - if: runner.os == 'macOS'
+        run: |
+          stop() { sleep 3; pkill -9 -i electron || true; sleep 5; }
+          node tmp-real/run.js . || f=1; stop; MOVE=1 node tmp-real/run.js . || f=1; stop; node tmp-real/scroll.js . || f=1; stop; node tmp-real/actions.js . || f=1; exit ${f:-0}
+      - if: runner.os == 'Windows'
+        shell: bash
+        run: |
+          node scripts/windows-helper.js
+          cat > scale.ps1 <<'PS'
+          Add-Type -Path tmp-real/displays.cs
+          Add-Type -AssemblyName System.Windows.Forms
+          $n = [System.Windows.Forms.Screen]::PrimaryScreen.DeviceName
+          [Displays]::Size($n, 1920, 1080)
+          Start-Sleep 3
+          [Displays]::Scale($n, [int]$args[0])
+          Start-Sleep 3
+          PS
+          for p in 150 125; do powershell -ExecutionPolicy Bypass -File scale.ps1 $p; node tmp-real/run.js . || f=1; MOVE=1 node tmp-real/run.js . || f=1; done; node tmp-real/scroll.js . || f=1; node tmp-real/actions.js . || f=1; exit ${f:-0}
+      - if: runner.os == 'Linux'
+        run: |
+          set -euo pipefail
+          sudo -n apt-get update -qq; sudo -n apt-get install -y --no-install-recommends xvfb xdotool openbox dbus-x11 at-spi2-core python3-dbus python3-xlib python3-gi >/dev/null
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          go() { xvfb-run -a -s "-screen 0 1280x800x24 -nolisten tcp" dbus-run-session -- bash -c 'openbox & sleep 1; "$@"' bash node tmp-real/${1:-run}.js .; }
+          go || f=1; MOVE=1 go || f=1; go scroll || f=1; go actions || f=1; exit ${f:-0}
