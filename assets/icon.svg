@@ -1,6 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-<defs><linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#66d7ff"/><stop offset=".55" stop-color="#268bff"/><stop offset="1" stop-color="#3844df"/></linearGradient></defs>
-<rect width="128" height="128" rx="32" fill="url(#sky)"/>
-<path fill="#fff" d="M18 87 65 29q4-5 7 1l37 57-38-24z"/>
-<path fill="#b8ebff" d="m38 95 33-24 23 17-24-6z"/>
+<defs>
+<linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#3a3b40"/><stop offset=".55" stop-color="#17181b"/><stop offset="1" stop-color="#0b0b0d"/></linearGradient>
+<radialGradient id="sheen" cx=".22" cy=".08" r=".9"><stop stop-color="#fff" stop-opacity=".25"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="clip"><rect width="128" height="128" rx="32"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="128" height="128" fill="url(#glass)"/>
+<path fill="#0d0d10" stroke="#ffffff1f" stroke-width="1.2" d="M64 16C40 16 30 34 30 60v46h68V60c0-26-10-44-34-44Z"/>
+<path fill="#565961" d="M24 128v-14c0-14 13-22 29-27l11 13 11-13c16 5 29 13 29 27v14Z"/>
+<path fill="#f2f2f4" d="M55 84l9 16 9-16-4-3H59Z"/>
+<path fill="#17181b" d="M64 100l-8-4.5v9Z"/>
+<path fill="#17181b" d="M64 100l8-4.5v9Z"/>
+<circle cx="64" cy="100" r="3" fill="#0b0b0d"/>
+<path fill="#f0ebe3" d="M64 27c-13 0-20 11-20 26 0 15 9 31 20 31s20-16 20-31c0-15-7-26-20-26Z"/>
+<path fill="#101013" d="M34 102V56c0-22 12-36 30-36s30 14 30 36v46H83V61q0-6-6-6H51q-6 0-6 6v41Z"/>
+<path fill="none" stroke="#ffffff24" stroke-width="1.6" stroke-linecap="round" d="M39.5 64v30"/>
+<path fill="none" stroke="#ffffff24" stroke-width="1.6" stroke-linecap="round" d="M88.5 64v30"/>
+<ellipse cx="55" cy="66" rx="2.7" ry="4.2" fill="#2a2c30"/>
+<ellipse cx="73" cy="66" rx="2.7" ry="4.2" fill="#2a2c30"/>
+<circle cx="55.9" cy="64.6" r=".9" fill="#fff"/>
+<circle cx="73.9" cy="64.6" r=".9" fill="#fff"/>
+<path fill="none" stroke="#8a7f74" stroke-width="1.5" stroke-linecap="round" d="M61.5 77q2.5 1.8 5 0"/>
+<g transform="translate(81 33) rotate(12)">
+<path fill="#f5f5f7" d="M0 0Q-6-5-12-3q-1 3 0 6Q-6 5 0 0Z"/>
+<path fill="#f5f5f7" d="M0 0q6-5 12-3 1 3 0 6Q6 5 0 0Z"/>
+<circle r="3.2" fill="#fff"/>
+</g>
+<rect width="128" height="128" fill="url(#sheen)"/>
+</g>
+<rect x=".75" y=".75" width="126.5" height="126.5" rx="31.25" fill="none" stroke="#ffffff38" stroke-width="1.5"/>
 </svg>

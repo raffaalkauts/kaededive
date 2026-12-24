@@ -5,14 +5,23 @@
     -apple-system, BlinkMacSystemFont, "SF Pro Display",
     "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
   --mono: ui-monospace, "SF Mono", Consolas, monospace;
-  --surface: linear-gradient(
-    var(--color-surface-top),
-    var(--color-surface-bottom)
-  );
+  /* Liquid glass: a sheen from above over translucent charcoal. The blur
+     itself is on .surface below. */
+  --surface:
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--color-fill-hover) 55%, transparent),
+      transparent 42%
+    ),
+    linear-gradient(var(--color-surface-top), var(--color-surface-bottom));
 }
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
   :root {
     --surface: var(--color-surface-solid);
+  }
+  .surface {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 }
 * {
@@ -69,8 +78,14 @@ button svg {
   pointer-events: none;
 }
 .surface {
+  -webkit-backdrop-filter: blur(22px) saturate(1.4);
+  backdrop-filter: blur(22px) saturate(1.4);
   background: var(--surface);
-  box-shadow: inset 0 0 0 1px var(--color-line);
+  /* A fine light edge, like real glass: bright on top, shaded below. */
+  box-shadow:
+    inset 0 0 0 1px var(--color-line),
+    inset 0 1px 0 0 var(--color-fill-hover),
+    inset 0 -1px 0 0 var(--color-well);
 }
 
 /* Buttons */

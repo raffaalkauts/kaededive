@@ -17,7 +17,7 @@ This is how Opensky looks, reads and behaves, and why. Follow it for anything a 
 
 Opensky is for people who don’t want to learn another app. They say what they want, see it happen and stay in charge.
 
-The look comes from the name. Setup is a climb: it starts at night among dark peaks and ends above the clouds in daylight. After that Opensky gets out of the way and becomes one small bar in the color of the night sky. The peaks stay as the shape of your voice while it listens.
+The look comes from the name. Setup is a climb: it starts at night among dark peaks and ends above the clouds in daylight. After that Opensky gets out of the way and becomes one small floating pill in translucent black glass, like the Nusa notch: fully rounded ends, a frosted finish and a fine light edge. The peaks stay as the shape of your voice while it listens.
 
 ## Rules
 
@@ -62,7 +62,7 @@ Write as if you’re helping a friend who is good at their job and has no intere
 
 ### Color
 
-Opensky’s own surfaces are always night blue with white text, in light mode and dark mode, so they’re easy to tell apart from the window underneath. The colors below are names in [tokens.json](design/tokens.json).
+Opensky’s own surfaces are always translucent charcoal black and grey, like liquid glass over whatever is underneath, with white text, in light mode and dark mode. The tone is monochrome: `sky`, `ice` and `indigo` are silver shades now, and `ok`, `warn` and `stop` are muted greys that stay readable, with their shapes carrying the meaning. The colors below are names in [tokens.json](design/tokens.json).
 
 | Use | Token |
 | --- | --- |
@@ -101,9 +101,9 @@ Headings tighten slightly (−0.012 to −0.026 em). Numbers that change or line
 
 Space in steps of 4: `4, 8, 12, 16, 20, 24, 40`. Text in setup starts 72 px from the left. Text in a sheet starts 16 px in.
 
-Corners get smaller as things nest: window 24, sheet 22, card 20, tile 14, control 10. Windows and Linux use tighter corners (8, 12, 8, 8, 6), set by the `.win` class. Don’t write platform corners by hand.
+Corners get smaller as things nest: window 32, sheet 28, card 24, tile 18, control 14, small 10, pill 999. The corners are fully rounded on every system, like a floating pill, with no tighter Windows set. Don’t write platform corners by hand.
 
-Opensky’s surfaces have a 1 px light edge and one soft shadow below. Nothing inside a surface has its own shadow except the main button and key caps.
+Opensky’s surfaces are frosted glass: translucent, blurred behind, with a 1 px light edge that is bright on top and shaded below, plus a sheen from above. Nothing inside a surface has its own shadow except the main button and key caps.
 
 ### Motion
 
