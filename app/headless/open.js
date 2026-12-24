@@ -1,5 +1,6 @@
-// Headless replacement for openProgram in main.js. Names are checked against
-// fixed tables and nothing goes through a shell.
+// Headless replacement for openProgram in main.js. Listed names use fixed
+// tables; other Windows names are searched for on this computer. Nothing
+// goes through a shell.
 const { execFile, spawn } = require("node:child_process");
 const fs = require("node:fs");
 const os = require("node:os");
@@ -89,8 +90,12 @@ function createOpen({
       else await detach(launcher, [dir], run);
       return;
     }
-    // The same allowlisted launcher as the app, so validate() and open agree.
-    if (platform === "win32" && windowsApps.includes(name))
+    // The same launcher as the app, so validate() and open agree. On
+    // Windows, names nobody listed are searched for on this computer.
+    if (
+      platform === "win32" &&
+      (windowsApps.includes(name) || !Object.hasOwn(programs, name))
+    )
       return openApp(name);
     if (!Object.hasOwn(programs, name)) throw Error("Unsupported app");
     if (platform === "linux") return driver.launch(name);

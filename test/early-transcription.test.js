@@ -223,12 +223,12 @@ for (const Client of [LocalVision, Vercel, CustomGateway]) {
 }
 
 for (const Client of [LocalVision, Vercel, CustomGateway]) {
-  const words = "Open the sample document budget final";
+  const words = "Open the youtube.com document budget final";
   test(
     Client.name + " joins a request with a pause for thought in it",
     async () => {
       const { client, input, signals, actions, errors } = setup(Client, (n) =>
-        n === 1 ? "Open the sample document" : words,
+        n === 1 ? "Open the youtube.com document" : words,
       );
       const log = [],
         heard = [];
@@ -261,7 +261,7 @@ for (const Client of [LocalVision, Vercel, CustomGateway]) {
   test(Client.name + " can be stopped during a pause", async () => {
     const { client, input, signals, actions, errors } = setup(
       Client,
-      () => "Open the sample",
+      () => "Open the up",
     );
     input(40);
     await tick();
@@ -384,7 +384,7 @@ test("only a whole command that can’t go on skips the longer wait", () => {
     "Press enter",
     "Press delete",
     "Record 10",
-    "Open the sample document",
+    "Open the youtube.com document",
     "Scroll down to the map",
     "What does this",
     "",

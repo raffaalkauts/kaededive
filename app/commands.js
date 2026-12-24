@@ -1,6 +1,6 @@
 const { quickCommand, withoutTrailingPunctuation } = require("./languages");
 const { shortcut } = require("./shortcuts");
-const { windowsApps } = require("./windows-apps");
+const { windowsApps, appQuery } = require("./windows-apps");
 const folders = ["desktop", "downloads", "documents", "pictures", "videos"];
 const programs = {
   calendar: ["Calendar", "outlookcal:"],
@@ -40,6 +40,11 @@ const aliases = {
   "system preferences": "settings",
   "photo booth": "camera",
   "apple music": "music",
+  kalkulator: "calculator",
+  peramban: "browser",
+  pelayar: "browser",
+  "de rekenmachine": "calculator",
+  "de browser": "browser",
 };
 // "Chrome", "Google Chrome.app" and "Safari" mean listed programs.
 function appName(text) {
@@ -50,9 +55,19 @@ function appName(text) {
     .replace(/\.app$/, "");
   return Object.hasOwn(aliases, name) ? aliases[name] : name;
 }
+// Which apps may be opened: every app installed on this computer, or only
+// the listed names above. The default is every app; Settings can narrow it.
+// The environment can narrow the headless CLI, which has no Settings page.
+let restrictListedApps = process.env.KAEDEDIVE_LISTED_APPS_ONLY === "1";
+function setListedAppsOnly(value) {
+  restrictListedApps = value === true;
+}
+function listedAppsOnly() {
+  return restrictListedApps;
+}
 // Keep the initial instructions and first-call correction in sync.
 const openHint =
-  "Use open only for listed app and folder names. It cannot search. For an unlisted app, use a clearly identified icon on the current screen or explain the limitation. Never substitute a different app.";
+  "Use open for folder names, listed app names, or any other app by the name it is installed under on this computer. It searches this computer for that name. Never substitute a different app; if no app by that name is found, say so.";
 const shortcutHint =
   "Use press for one key or chord such as down, enter, primary+l or primary+c. Modifiers (primary for Cmd or Ctrl, ctrl, alt, shift, meta) cannot be pressed alone.";
 
@@ -180,19 +195,46 @@ function local(input, language, platform = process.platform) {
     if (arrow) return { action: "press", text: arrows[arrow[1]] };
   }
   const text = spoken(input);
-  // "Open up Safari", "open the calculator app" and "open my pictures folder".
+  // "Open up Safari", "open the calculator app", "open my pictures folder",
+  // "main hsr" and "play honkai star rail" all name something to open.
   const open =
-    /^open (?:up )?(?:(?:my|the) )?([a-z ]+?)(?: (app|folder))?$/.exec(text);
+    /^(?:open|launch|play|start|buka|main|jalankan) (?:up )?(?:(?:my|the) )?([\p{L}\p{N}][\p{L}\p{N} ]*?)(?: (app|folder|game))?$/u.exec(
+      text,
+    );
   if (open) {
     const name = appName(open[1]);
     const kind = open[2];
+    // A clause after "and" is another request, not part of an app name.
+    const words = name.split(" ");
     if (
-      (kind !== "app" && folders.includes(name)) ||
-      (kind !== "folder" &&
+      appQuery(name) &&
+      words.length <= 4 &&
+      !words.includes("and") &&
+      // "open a new tab" is a shortcut, not an app named "a new tab".
+      words[0] !== "a" &&
+      words[0] !== "an" &&
+      name !== "app" &&
+      name !== "workflow" &&
+      !name.startsWith("workflow ")
+    ) {
+      if (kind !== "app" && kind !== "game" && folders.includes(name))
+        return { action: "open", text: name };
+      // On Windows any plain name is searched for on this computer at
+      // launch. Other systems keep the listed names only.
+      if (
+        kind !== "folder" &&
         (Object.hasOwn(programs, name) ||
-          (platform === "win32" && windowsApps.includes(name))))
-    )
-      return { action: "open", text: name };
+          (platform === "win32" && windowsApps.includes(name)) ||
+          (!listedAppsOnly() &&
+            platform === "win32" &&
+            appQuery(name) &&
+            // Short common words like "up" aren't app names on their own.
+            name.length >= 3 &&
+            // Dangerous property names must never become app or launch commands.
+            !["constructor", "__proto__", "prototype"].includes(name)))
+      )
+        return { action: "open", text: name };
+    }
   }
   const step = shortcut(text, platform);
   if (step) return step;
@@ -319,7 +361,7 @@ const tool = {
             text: {
               type: "string",
               description:
-                "Literal typing, label, shortcut or app name: " +
+                "Literal typing, label, shortcut or app name (or any other app installed on this computer by name): " +
                 appNames.join(", "),
             },
             dy: {
@@ -431,8 +473,26 @@ function validate(steps) {
       throw Error("Invalid text");
     if (a === "open") {
       const name = appName(s.text);
-      if (!appNames.includes(name))
+      const words = name.split(" ");
+      if (
+        words.length > 4 ||
+        words.includes("and") ||
+        words[0] === "a" ||
+        words[0] === "an" ||
+        name === "app" ||
+        // Dangerous property names must never become app or launch commands.
+        ["constructor", "__proto__", "prototype"].includes(name)
+      )
         throw new UnsupportedCommand("Unsupported app", openHint);
+      // Listed names still canonicalize above. Any other plain app name is
+      // searched for on this computer at launch; paths and URLs never are.
+      if (listedAppsOnly()) {
+        if (!appNames.includes(name)) {
+          throw new UnsupportedCommand("Unsupported app", openHint);
+        }
+      } else if (!appQuery(name)) {
+        throw new UnsupportedCommand("Unsupported app", openHint);
+      }
       s.text = name;
     }
     if (a === "press") {

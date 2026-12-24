@@ -17,6 +17,9 @@ const korean = {
     "페이지가 바뀌었습니다. 항목을 확인하고 다시 시도하세요.",
   "Check the browser command. Use one site and one visible control.":
     "브라우저 명령을 확인하세요. 한 사이트에서 화면에 보이는 항목 하나만 지정하세요.",
+  "Open apps": "모든 앱 열기",
+  "All apps": "모든 앱 열기",
+  "Listed only": "나열된 앱만 열기",
   "Couldn’t open this page. Check the site’s final https:// address.":
     "페이지를 열 수 없습니다. 사이트의 최종 https:// 주소를 확인하세요.",
   "Learning · {count}/8": "학습 중 · {count}/8",
@@ -613,6 +616,11 @@ const korean = {
   "Type computer commands in the bar.": "컴퓨터 명령은 바에 입력하세요.",
   "Workflow learning is unavailable in One window only.":
     "창 하나만 사용할 때는 워크플로를 학습할 수 없습니다.",
+  "Open apps": "모든 앱 열기",
+  "All apps": "모든 앱 열기",
+  "Listed only": "나열된 앱만 열기",
+  "Search this computer for any installed app by name, or allow only listed apps.":
+    "설치된 앱을 이름으로 검색하거나, 나열된 앱만 허용하세요.",
   "I couldn’t confirm the scroll. Check whether you reached the edge or move the pointer over the list.":
     "스크롤을 확인할 수 없습니다. 끝에 도달했는지 확인하거나 포인터를 목록 위로 옮기세요.",
   "Check the text in the field before typing again. I couldn’t confirm it appeared.":
@@ -1481,6 +1489,11 @@ const simplifiedChinese = {
   "Type computer commands in the bar.": "请在操作栏中输入电脑命令。",
   "Workflow learning is unavailable in One window only.":
     "仅限一个窗口时无法学习工作流。",
+  "Open apps": "打开所有应用",
+  "All apps": "打开所有应用",
+  "Listed only": "仅列出的应用",
+  "Search this computer for any installed app by name, or allow only listed apps.":
+    "按名称搜索此计算机上的任何已安装应用，或仅允许列出的应用。",
   "I couldn’t confirm the scroll. Check whether you reached the edge or move the pointer over the list.":
     "无法确认滚动。请检查是否已到边缘，或将指针移到列表上。",
   "Check the text in the field before typing again. I couldn’t confirm it appeared.":
@@ -2404,6 +2417,11 @@ const traditionalChinese = {
   "Type computer commands in the bar.": "請在操作列輸入電腦指令。",
   "Workflow learning is unavailable in One window only.":
     "僅限一個視窗時無法學習工作流程。",
+  "Open apps": "打開所有應用",
+  "All apps": "打開所有應用",
+  "Listed only": "僅列出的應用",
+  "Search this computer for any installed app by name, or allow only listed apps.":
+    "按名稱搜尋此電腦上的任何已安裝應用程式，或僅允許列出的應用程式。",
   "I couldn’t confirm the scroll. Check whether you reached the edge or move the pointer over the list.":
     "無法確認捲動。請檢查是否已到邊緣，或將指標移到列表上。",
   "Check the text in the field before typing again. I couldn’t confirm it appeared.":

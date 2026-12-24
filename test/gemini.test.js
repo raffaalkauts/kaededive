@@ -871,7 +871,7 @@ test("a different action or invalid later step cannot open a tab", async (t) => 
   ]) {
     const { bot, actions } = setup(t);
     await start(bot);
-    await bot.ask("Open new tab");
+    await bot.ask("press primary+t");
     await assert.rejects(
       bot.receive({ calls: [{ ...call, args: { steps } }] }),
       error,

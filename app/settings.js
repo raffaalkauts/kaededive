@@ -636,6 +636,21 @@ const pages = {
           prefs.shareControls,
           attempt((on) => set("shareControls", on)),
         ),
+      row(
+        tr("Open apps"),
+        tr(
+          "Search this computer for any installed app by name, or allow only listed apps.",
+        ),
+        segments(
+          tr("Open apps"),
+          [
+            ["all", tr("All apps")],
+            ["listed", tr("Listed only")],
+          ],
+          prefs.openApps || "all",
+          attempt((value) => set("openApps", value)),
+        ),
+      ),
       section("updates", tr("Updates"), ""),
       opens(tr("Set up again"), "", () =>
         sky.invoke("openSetup", "welcome").catch(fail),

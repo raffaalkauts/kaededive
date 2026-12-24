@@ -53,7 +53,13 @@ const {
   spokenStop,
   whisperLanguage,
 } = require("./languages");
-const { LocalCommands, folders, programs, validate } = require("./commands");
+const {
+  LocalCommands,
+  folders,
+  programs,
+  validate,
+  setListedAppsOnly,
+} = require("./commands");
 const { windowsApps, openWindowsApp } = require("./windows-apps");
 const Live = require("./realtime");
 const { Gemini } = require("./gemini");
@@ -842,6 +848,7 @@ function change(name, value) {
     throw Error("Turn on Voice first.");
   write(next);
   if (name === "oneWindow" || name === "shareControls") request = undefined;
+  if (name === "openApps") setListedAppsOnly(value === "listed");
   if (name === "automaticUpdates") updates.schedule(value);
   if (name === "show") applyPresence();
   // These shape a session, so the next request starts a new one.
@@ -893,6 +900,7 @@ function settings() {
     slow: !!config.slow,
     reviewMode: reviewMode(),
     shareControls: config.shareControls === true,
+    openApps: config.openApps || "all",
     // Only these desktops can name their buttons.
     controlNames: !driver.hypr && !driver.gnome,
     pointerMode: pointerMode(config.pointerMode),
@@ -2247,8 +2255,12 @@ async function openProgram(name) {
     await driver.launch(name);
     return;
   }
-  if (process.platform === "win32" && windowsApps.includes(name))
+  if (
+    process.platform === "win32" &&
+    (windowsApps.includes(name) || !Object.hasOwn(programs, name))
+  )
     return openWindowsApp(name);
+  if (!Object.hasOwn(programs, name)) throw Error("Unsupported app");
   const target = programs[name][mac ? 0 : 1];
   if (mac) {
     await promisify(execFile)("/usr/bin/open", ["-a", target]);
