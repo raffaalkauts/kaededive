@@ -1,0 +1,173 @@
+name: Two displays (temporary)
+on:
+  push:
+    branches: [test/everything-screens]
+permissions:
+  contents: read
+jobs:
+  probe:
+    name: Probe · ${{ matrix.os }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2022, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: node scripts/check-lockfile.js
+      - run: npm ci --ignore-scripts
+      - name: Linux
+        if: runner.os == 'Linux'
+        run: |
+          sudo -n apt-get update -qq
+          sudo -n apt-get install -y --no-install-recommends xdotool openbox at-spi2-core python3-gi python3-dbus python3-xlib dbus-x11 x11-utils x11-xserver-utils xserver-xorg-core xserver-xorg-video-dummy
+          cat > /tmp/x.conf <<'X'
+          Section "Device"
+            Identifier "d"
+            Driver "dummy"
+            VideoRam 256000
+          EndSection
+          Section "Monitor"
+            Identifier "m"
+            HorizSync 5-1000
+            VertRefresh 5-200
+          EndSection
+          Section "Screen"
+            Identifier "s"
+            Device "d"
+            Monitor "m"
+            DefaultDepth 24
+            SubSection "Display"
+              Depth 24
+              Virtual 2880 1024
+            EndSubSection
+          EndSection
+          X
+          sudo -n Xorg :9 -config /tmp/x.conf -noreset -ac -logfile /tmp/x.log vt8 >/tmp/xorg.out 2>&1 &
+          sleep 3
+          export DISPLAY=:9
+          tail -5 /tmp/xorg.out || true
+          xrandr -q | head -40
+          for m in $(xrandr -q | sed -n 's/^ *\(1280x800\|1024x768\).*/\1/p' | sort -u); do echo "mode $m"; done
+          xrandr --output DUMMY0 --mode 1280x800 --pos 0x0 --primary || true
+          xrandr --addmode DUMMY1 1024x768 || true
+          xrandr --output DUMMY1 --mode 1024x768 --pos 1280x0 || true
+          xrandr --listmonitors
+          mkdir -p "$RUNNER_TEMP/p"; [ "$RUNNER_OS" != Linux ] || sudo -n sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          SCREENS=2 dbus-run-session -- bash -c 'openbox & sleep 1; node scripts/start.js scripts/spoken-window.js "$RUNNER_TEMP/p"'
+      - name: Mac
+        if: runner.os == 'macOS'
+        run: |
+          mkdir -p "$RUNNER_TEMP/p"; [ "$RUNNER_OS" != Linux ] || sudo -n sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          clang -fobjc-arc -Wno-everything -framework Foundation -framework CoreGraphics scripts/second-display.m -o "$RUNNER_TEMP/second" 
+          "$RUNNER_TEMP/second" & sleep 5
+          for i in 1 2 3; do mkdir -p "$RUNNER_TEMP/p$i"; echo "=== round $i"; SCREENS=2 node scripts/start.js scripts/spoken-window.js "$RUNNER_TEMP/p$i"; done
+      - name: Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Continue'
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/microsoft/Windows-driver-samples "$env:RUNNER_TEMP\wds"
+          Push-Location "$env:RUNNER_TEMP\wds"
+          git sparse-checkout set video/IndirectDisplay
+          git rev-parse HEAD
+          Get-ChildItem -Recurse video/IndirectDisplay -File | Select-Object -Expand FullName
+          $vs = & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath
+          $msbuild = "$vs\MSBuild\Current\Bin\amd64\MSBuild.exe"
+          Get-ChildItem video\IndirectDisplay -Recurse -Include *.inf,*.inx | ForEach-Object { (Get-Content $_.FullName -Raw).Replace("10.0...22000", "10.0") | Set-Content $_.FullName -Encoding Unicode }
+          & $msbuild video/IndirectDisplay/IddSampleDriver.sln /m /v:m /p:Configuration=Release /p:Platform=x64 /p:SignMode=Off /p:Inf2CatUseLocalTime=true
+          Get-ChildItem -Recurse video/IndirectDisplay -Include *.dll,*.inf,*.cat,*.exe | Select-Object -Expand FullName
+          Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10" -Recurse -Include devcon.exe,inf2cat.exe,signtool.exe | Select-Object -Expand FullName
+          $kit = "${env:ProgramFiles(x86)}\Windows Kits\10"
+          $out = "$PWD\video\IndirectDisplay\x64\Release"
+          $drv = "$out\IddSampleDriver"
+          $cert = New-SelfSignedCertificate -Type CodeSigningCert -Subject "CN=Opensky check" -CertStoreLocation Cert:\LocalMachine\My
+          Export-Certificate -Cert $cert -FilePath "$env:RUNNER_TEMP\c.cer" | Out-Null
+          Import-Certificate -FilePath "$env:RUNNER_TEMP\c.cer" -CertStoreLocation Cert:\LocalMachine\Root | Out-Null
+          Import-Certificate -FilePath "$env:RUNNER_TEMP\c.cer" -CertStoreLocation Cert:\LocalMachine\TrustedPublisher | Out-Null
+          $sign = "$kit\bin\10.0.26100.0\x64\signtool.exe"
+          & $sign sign /sm /s My /sha1 $cert.Thumbprint /fd SHA256 "$drv\IddSampleDriver.dll"
+          Remove-Item "$drv\iddsampledriver.cat"
+          & "$kit\bin\10.0.26100.0\x86\Inf2Cat.exe" /driver:$drv /os:10_x64 /uselocaltime
+          & $sign sign /sm /s My /sha1 $cert.Thumbprint /fd SHA256 "$drv\iddsampledriver.cat"
+          pnputil /add-driver "$drv\IddSampleDriver.inf" /install
+          Get-Content "$drv\IddSampleDriver.inf" | Select-String -Pattern "Idd|NT|UmdfService|Include" | Out-String
+          Start-Process "$out\IddSampleApp.exe" -WindowStyle Hidden
+          Start-Sleep 8
+          & "$kit\Tools\10.0.26100.0\x64\devcon.exe" update "$drv\IddSampleDriver.inf" IddSampleDriver
+          Start-Sleep 6
+          Get-Content C:\Windows\INF\setupapi.dev.log -Tail 120
+          & "$kit\Tools\10.0.26100.0\x64\devcon.exe" status "*Idd*"
+          Get-PnpDevice -Class Display,Monitor | Format-Table -AutoSize
+          DisplaySwitch.exe /extend
+          Start-Sleep 4
+          Add-Type -AssemblyName System.Windows.Forms
+          [System.Windows.Forms.Screen]::AllScreens | Format-Table DeviceName,Primary,Bounds -AutoSize
+          Pop-Location
+          Add-Type -Path scripts/displays.cs
+          $all = [System.Windows.Forms.Screen]::AllScreens | ForEach-Object DeviceName
+          $hv = $all[0]; $ext = $all[1]
+          $all | Select-Object -Skip 2 | ForEach-Object { [Displays]::Detach($_) }
+          [Displays]::Commit()
+          Start-Sleep 3
+          $env:SCREENS = "2"
+          $bad = 0
+          function Check($name) {
+            Start-Sleep 3
+            Write-Output "=== $name"
+            $dir = "$env:RUNNER_TEMP\p-$name"
+            New-Item -ItemType Directory $dir | Out-Null
+            node scripts/start.js scripts/spoken-window.js $dir
+            $code = $LASTEXITCODE
+            if ($code -ne 0) { $script:bad = 1 }
+          }
+          Check "external at 100"
+          [Displays]::Scale($ext, 150)
+          [Displays]::Place($ext, 0, 0, $true); [Displays]::Place($hv, 2560, 200, $false); [Displays]::Commit()
+          Check "main at 150, external at 100"
+          [Displays]::Scale($hv, 125)
+          Check "main at 150, external at 125"
+          exit $bad
+  two-screens:
+    name: Two screens · ubuntu-24.04
+    timeout-minutes: 12
+    # The pretend display driver in Ubuntu 22.04 has only one screen.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - name: Check package sources and install hooks before installation
+        run: node scripts/check-lockfile.js
+      - run: npm ci --ignore-scripts
+      - name: Speak, click and type in the real app across two displays
+        run: |
+          sudo -n apt-get update -qq
+          sudo -n apt-get install -y --no-install-recommends xdotool openbox dbus-x11 \
+            at-spi2-core python3-gi python3-dbus python3-xlib x11-utils x11-xserver-utils \
+            xserver-xorg-core xserver-xorg-video-dummy
+          # Electron's sandbox needs user namespaces, which Ubuntu 24.04 limits.
+          sudo -n sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          sudo -n Xorg :9 -config "$PWD/scripts/two-screens.conf" -noreset -ac -nolisten tcp \
+            -logfile "$RUNNER_TEMP/xorg.log" vt8 > "$RUNNER_TEMP/xorg.out" 2>&1 &
+          export DISPLAY=:9
+          for _ in {1..20}; do xrandr -q > /dev/null 2>&1 && break; sleep 0.5; done
+          xrandr --output DUMMY0 --mode 1280x800 --pos 0x0 --primary
+          xrandr --addmode DUMMY1 1024x768
+          xrandr --output DUMMY1 --mode 1024x768 --pos 1280x0
+          # Only asking again marks the second display as plugged in.
+          xrandr | grep -w connected
+          mkdir -p "$RUNNER_TEMP/spoken"
+          SCREENS=2 dbus-run-session -- bash -c 'openbox & sleep 1; "$@"' bash \
+            node scripts/start.js scripts/spoken-window.js "$RUNNER_TEMP/spoken"

@@ -1,0 +1,24 @@
+name: Hyprland (temporary)
+on:
+  push:
+    branches: [test/everything-screens]
+permissions:
+  contents: read
+jobs:
+  look:
+    strategy: { fail-fast: false, matrix: { rules: [docs, none], scale: ["1", "1.5"] } }
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: |
+          uname -r; ls /dev/dri || true
+          sudo modprobe vkms && sudo modprobe vgem || { sudo apt-get update -q >/dev/null; sudo apt-get install -yq linux-modules-extra-$(uname -r) >/dev/null 2>&1 || true; sudo modprobe vkms || true; sudo modprobe vgem || true; }
+          ls -la /dev/dri || true
+          sudo apt-get update -q >/dev/null; sudo apt-get install -yq python3-evdev >/dev/null; sudo modprobe uinput; mkdir -p /tmp/hand; chmod 777 /tmp/hand
+          sudo python3 tmp-check/keys.py /tmp/hand/orders > /tmp/hand/log 2>&1 &
+          sleep 3; cat /tmp/hand/log; ls /dev/input; sudo chmod 666 /dev/input/event*
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          docker run --rm --privileged --shm-size=1g -e GITHUB_ACTIONS -e RUNNER_ENVIRONMENT -e RULES=${{ matrix.rules }} -e SCALE=${{ matrix.scale }} -v /dev:/dev -v /run/udev:/run/udev:ro -v /tmp/hand:/tmp/hand -v "$PWD:/work" -w /work archlinux:latest bash tmp-check/setup.sh
