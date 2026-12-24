@@ -37,11 +37,13 @@ Opensky can click and type in apps with your desktop permissions. A model can mi
 | Google AI Studio without Live | Whisper transcribes speech on this computer. For model requests, Google receives your text, recent conversation, tool results and a current screenshot. On the free plan, Google may use what you send to improve its products. |
 | [OpenAI-compatible API](#custom-gateways) | The server you choose receives your prompt or transcript, custom instructions, recent conversation, tool results and current screenshots. Whisper processes microphone audio locally. Exact built-in commands bypass the server. |
 | Vercel AI Gateway | The model list comes from Vercel’s public catalog without credentials. Whisper transcribes speech on this computer. For model requests, Vercel and the selected upstream provider receive your text, recent conversation, tool results and a current screenshot. Exact built-in commands bypass the gateway. |
-| DeepSeek API | Whisper transcribes speech on this computer. For model requests, DeepSeek receives your text, recent conversation, tool results and a current screenshot. If a desktop call lacks a list of one to eight actions, Opensky can resend that same view once to DeepSeek to request a correction. Your key is used to list models. Exact built-in commands bypass DeepSeek. |
+| DeepSeek API | Whisper transcribes speech on this computer. For model requests, DeepSeek receives your text, recent conversation, tool results and a current screenshot. Your key is used to list models. Exact built-in commands bypass DeepSeek. |
 | OpenRouter API | OpenRouter and the providers it routes to receive text and screenshots. On macOS and Windows, Whisper transcribes speech on this computer. On Linux, they also receive voice clips if the model accepts audio. Opensky uses OpenRouter’s public catalog to list models. |
 | TrustedRouter API | Opensky uses TrustedRouter’s public model catalog without credentials. For model requests, TrustedRouter and the model provider receive your prompt or transcript, custom instructions, recent conversation, tool results and current screenshots. Whisper transcribes microphone audio on this computer. Exact built-in commands bypass the gateway. |
 | Gemini Live · Google AI Studio | Google receives your microphone audio and updates from your selected screen throughout a listening session. |
 | Gemini Live · OpenRouter | OpenRouter and Google receive the same kinds of audio and screen updates. |
+
+If an AI behind an API key or your own server sends steps that Opensky can’t run, Opensky can send that same view to the same service once more to ask for a corrected plan.
 
 ### Custom gateways
 
@@ -62,6 +64,8 @@ Use [trusted local servers](docs/local.md). Disable Ollama cloud features and St
 ### Secure connections
 
 Opensky trusts the certificates in Electron’s built-in list and the ones your system trusts, like your browser does. Some antivirus programs and company networks check secure connections with a certificate they added to your computer. Without it, downloads and cloud connections would fail there. Whoever runs such a check can read what Opensky sends and receives, including keys and screenshots, just as they can in your browser. Opensky never adds a certificate to your system or turns the check off. A connection that neither list vouches for fails.
+
+If your system is set to use a proxy, Opensky’s downloads and online connections go through it, and so do those of the Codex program that it starts for ChatGPT. A proxy sees which servers Opensky contacts, but not what’s sent, unless it also checks secure connections as described above. Opensky asks the system which way to go and tells it only the server, not the whole address. Only encrypted connections use the proxy. Your own server on this computer is always reached directly, and so is one on your network without a secure connection, because a proxy could read those. Proxies that ask for a password or only support SOCKS aren’t supported yet.
 
 ### While Gemini Live is listening
 
@@ -141,7 +145,7 @@ Opensky decides on this computer, using:
 - the app in front. Return runs a command in a terminal and sends a message in a chat app
 - the key, such as Delete in File Explorer or Command + Delete
 
-A model must also say what each step causes. If any step omits that information or names an unknown effect, Opensky rejects the whole group before acting. ChatGPT can then send one corrected group, which goes through every check again. A declared effect can only add a question. Opensky still checks the app and the control independently.
+A model must also say what each step causes. If any step omits that information or names an unknown effect, Opensky rejects the whole group before acting. ChatGPT, the private AI, an AI behind an API key or your own server can then send one corrected group, which goes through every check again. A declared effect can only add a question. Opensky still checks the app and the control independently.
 
 **This can still miss something.** A page can give a button a harmless name, or draw one Opensky can’t read. If it can’t read the button, a model that was tricked by the page could call the click harmless. **Every click and keystroke** asks before each click, text entry, recording, copied screen region and most shortcuts. Use it for anything sensitive. **Never** turns the questions off. A misread request or malicious page could then trigger an action you didn’t intend.
 
@@ -242,13 +246,13 @@ The updater checks the file against the SHA-512 digest in the release metadata. 
 
 Linux voice setup checks the local Whisper server at `127.0.0.1` on port 8178 or the configured `OPENSKY_WHISPER_PORT`. The health check sends no audio, follows no redirects and starts no microphone. It runs when you reach the microphone step and when you come back from the voice guide.
 
-On GNOME with Wayland, Opensky uses the desktop portal. GNOME asks first and shows an indicator while sharing is on. Stop ends the sharing session, and only a new command or voice session starts another.
+On GNOME with Wayland, Opensky uses the desktop portal. GNOME asks first and shows an indicator while sharing is on. Stop ends the sharing session, and only a new command or voice session starts another. The helper reads the one screen GNOME hands over, straight from PipeWire. If that screen goes away, sharing ends. It never moves on to another source, such as a camera.
 
 When the packaged app needs to restart on X11 from a mounted AppImage, it starts the outer AppImage directly with its original arguments, environment and the X11 switch before it exits. This happens before loading a saved session. The outer path must be absolute and the running executable must be in the AppImage directory. There is no shell, permission request or automatic fallback on launch failure.
 
 If you let GNOME remember the choice, Opensky saves the restore token in its settings folder, readable only by your user. It needs keyboard and pointer access and one usable screen. If GNOME returns only part of that access, Opensky removes the matching saved choice and waits for your next request. If the file can’t be removed, Opensky ignores it until you save a new choice or quit. Cancelling the dialog leaves your saved choice alone. GNOME can replace a valid token as you press Stop. Saving the replacement does not restart sharing.
 
-Before clicking, Opensky checks the pointer position reported by GNOME. Skipping a move when the pointer is already there never extends the lifetime of that reading.
+Before clicking, Opensky checks the pointer position reported by GNOME. Skipping a move when the pointer is already there never extends the lifetime of that reading. If GNOME says nothing, Opensky can ask it to draw the shared screen again. That sends no input, and a click still needs a confirmed position.
 
 Before a picture, Opensky hides its bar. The GNOME helper compares a few spots where the bar was, in memory, and holds the picture back until they have changed or 0.4 seconds have passed. The checks before input still compare the whole picture. Hiding the bar never starts sharing.
 
