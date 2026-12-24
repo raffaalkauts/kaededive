@@ -1,17 +1,17 @@
 [← Языки](README.md) · Русский · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Лучшая альтернатива OpenAI Skydive с открытым исходным кодом
 
 **Kaededive — бесплатный ИИ-агент для macOS, Windows и Linux.** Скажите или напишите, какие приложения открыть, куда нажать и что ввести в разных окнах. Используйте [ChatGPT](#connections) через Codex или выберите [Gemini Live](#connections). С [Ollama](#local) и [Whisper](#local) можно работать без интернета.
 
-**[Скачать](#download)** · [Покупки голосом · 33 с](https://saadkamal.github.io/opensky/#demo) · [Быстрый старт](#quick-start) · [Сравнение Kaededive и OpenAI Skydive](#compare)
+**[Скачать](#download)** · [Покупки голосом · 33 с](https://raffaalkauts.github.io/kaededive/#demo) · [Быстрый старт](#quick-start) · [Сравнение Kaededive и OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Покупки голосом · 33 с"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Покупки голосом · 33 с"></a>
 </p>
 
 **«Покажешь отзывы?»** Kaededive находит на странице розового фотоаппарата единственный отзыв и замечает, что он о белой модели.
@@ -22,15 +22,15 @@
 
 ## Скачать
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 Ищите обновления в области уведомлений или в **Settings → More → Updates**. Kaededive раз в день загружает новые версии с GitHub и устанавливает их, когда вы его закрываете. Архив `tar.gz` обновляйте сами.
 
 | OS | Скачать | Установка |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Откройте DMG и перетащите Kaededive в **Applications**. |
-| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Запустите установщик. Если скачали ZIP, распакуйте всю папку и откройте `Kaededive.exe`. |
-| Linux · x64 · 0.9.12 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Для AppImage выполните `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · Установите [утилиты для рабочего стола](../linux.md), распакуйте архив и запустите `./opensky`. |
+| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Откройте DMG и перетащите Kaededive в **Applications**. |
+| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Запустите установщик. Если скачали ZIP, распакуйте всю папку и откройте `Kaededive.exe`. |
+| Linux · x64 · 0.9.12 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Для AppImage выполните `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · Установите [утилиты для рабочего стола](../linux.md), распакуйте архив и запустите `./kaededive`. |
 
 Загрузки для Mac и Windows подписаны. Apple также нотариально заверила приложение и образ диска Mac. В Omarchy с Hyprland оставьте активным только один дисплей. В X11 используется `xdotool`.
 
@@ -38,13 +38,13 @@
 
 ## Покупки голосом
 
-Я попросил Kaededive найти розовый Instax Mini 13 на сайте JB Hi-Fi, открыть отзывы и положить камеру в корзину. На этом сеанс закончился. Ролик с субтитрами занимает 33 секунды. Сам сеанс на Linux с ChatGPT и GPT-6.3 Astra в режиме **Fast** длился 73 секунды. Я вырезал паузы и добавил в видео синтезированный голос и музыку. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Я попросил Kaededive найти розовый Instax Mini 13 на сайте JB Hi-Fi, открыть отзывы и положить камеру в корзину. На этом сеанс закончился. Ролик с субтитрами занимает 33 секунды. Сам сеанс на Linux с ChatGPT и GPT-6.3 Astra в режиме **Fast** длился 73 секунды. Я вырезал паузы и добавил в видео синтезированный голос и музыку. [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![Покупки голосом](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Покупки голосом](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[![Демонстрация рабочего стола · 3 мин 40 с · 2048 → LibreOffice → Excalidraw → обои](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Демонстрация рабочего стола · 3 мин 40 с · 2048 → LibreOffice → Excalidraw → обои](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[Демонстрация рабочего стола · 3 мин 40 с · 2048 → LibreOffice → Excalidraw → обои](https://saadkamal.github.io/opensky/#stargazing)
+[Демонстрация рабочего стола · 3 мин 40 с · 2048 → LibreOffice → Excalidraw → обои](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -59,7 +59,7 @@
 На Mac и в Windows голосовое управление уже встроено. Там речь по умолчанию превращается в текст на вашем компьютере. В живом разговоре ваш голос отправляется выбранному ИИ. ChatGPT тоже слышит вас напрямую, если **Turn speech into text on this computer** выключено, как это бывает сначала в Linux. Прежде чем говорить, проверьте **Settings → Voice**. Если микрофон выключен, откройте **Settings → Access**.
 
 > [!IMPORTANT]
-> Кнопка **Stop** на панели или в трее завершает сеанс. При работающих глобальных сочетаниях <kbd>Esc</kbd> останавливает задачу, а повторное нажатие в течение секунды скрывает панель. В Hyprland назначьте `opensky --stop`, например на <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>. **Gemini Live и MiniCPM Live передают звук с микрофона и основной экран даже в тишине.** MiniCPM обрабатывает их на компьютере. Если включить **Start listening when Kaededive opens**, передача начнётся при открытии приложения. Закройте личные окна и следите за действиями. Остановка не отменяет уже выполненный щелчок или нажатие клавиши.
+> Кнопка **Stop** на панели или в трее завершает сеанс. При работающих глобальных сочетаниях <kbd>Esc</kbd> останавливает задачу, а повторное нажатие в течение секунды скрывает панель. В Hyprland назначьте `kaededive --stop`, например на <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>. **Gemini Live и MiniCPM Live передают звук с микрофона и основной экран даже в тишине.** MiniCPM обрабатывает их на компьютере. Если включить **Start listening when Kaededive opens**, передача начнётся при открытии приложения. Закройте личные окна и следите за действиями. Остановка не отменяет уже выполненный щелчок или нажатие клавиши.
 
 [Kaededive · Security](../../SECURITY.md)
 
@@ -95,7 +95,7 @@
 
 **О чём можно попросить Kaededive?** «Покажи кнопку отключения микрофона.»
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -131,8 +131,8 @@
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -141,7 +141,7 @@ npm run opensky -- whisper
 
 ## Время отклика
 
-Я написал, как приложение выбирает момент для снимка, почему сразу несколько моделей промахнулись по одному флажку и что показали испытания потокового звука и видео. [Техническая статья](https://saadkamal.github.io/opensky/inside-opensky/)
+Я написал, как приложение выбирает момент для снимка, почему сразу несколько моделей промахнулись по одному флажку и что показали испытания потокового звука и видео. [Техническая статья](https://raffaalkauts.github.io/kaededive/inside-kaededive/)
 
 Skydive наблюдает за экраном и слушает во время работы. Я не нашёл публичного API OpenAI для полноценного настольного сеанса. Gemini Live может обновлять звук и изображение во время действий, но видео ограничено одним кадром в секунду. Kaededive сначала распознаёт встроенные команды, затем решает, потребуется ли снимок.
 
@@ -190,9 +190,9 @@ Kaededive бесплатен. Встроенные команды и локал�
 
 ## Решение проблем
 
-На Mac и в Windows голосовое управление уже встроено. Там речь по умолчанию превращается в текст на вашем компьютере. В живом разговоре ваш голос отправляется выбранному ИИ. ChatGPT тоже слышит вас напрямую, если **Turn speech into text on this computer** выключено, как это бывает сначала в Linux. Прежде чем говорить, проверьте **Settings → Voice**. Если микрофон выключен, откройте **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+На Mac и в Windows голосовое управление уже встроено. Там речь по умолчанию превращается в текст на вашем компьютере. В живом разговоре ваш голос отправляется выбранному ИИ. ChatGPT тоже слышит вас напрямую, если **Turn speech into text on this computer** выключено, как это бывает сначала в Linux. Прежде чем говорить, проверьте **Settings → Voice**. Если микрофон выключен, откройте **Settings → Access**. [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`kaededive.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -203,8 +203,8 @@ Kaededive бесплатен. Встроенные команды и локал�
 Нужны Node.js 24 и npm. В Linux сначала установите [утилиты рабочего стола](../linux.md).
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```

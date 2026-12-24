@@ -1,17 +1,17 @@
 [← Diller](README.md) · Türkçe · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — OpenAI Skydive’a en iyi açık kaynaklı alternatif
 
 **Kaededive, macOS, Windows ve Linux için ücretsiz bir yapay zekâ asistanıdır.** Hangi uygulamaları açacağını, nereye tıklayacağını ve farklı pencerelere ne yazacağını sesle veya metinle belirtin. [ChatGPT](#connections)’yi Codex üzerinden kullanın ya da [Gemini Live](#connections)’ı seçin. [Ollama](#local) ve [Whisper](#local) ile çevrimdışı çalışabilirsiniz.
 
-**[İndirme](#download)** · [Sesle alışveriş · 33 s](https://saadkamal.github.io/opensky/#demo) · [İlk kurulum](#quick-start) · [Kaededive ve OpenAI Skydive karşılaştırması](#compare)
+**[İndirme](#download)** · [Sesle alışveriş · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [İlk kurulum](#quick-start) · [Kaededive ve OpenAI Skydive karşılaştırması](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Sesle alışveriş · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Sesle alışveriş · 33 s"></a>
 </p>
 
 **“Yorumları gösterebilir misin?”** Kaededive, pembe fotoğraf makinesinin sayfasındaki tek yorumun beyaz modelle ilgili olduğunu fark ediyor.
@@ -22,13 +22,13 @@
 
 ## İndirme
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | İşletim sistemi | İndirme | Kurulum |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | DMG dosyasını açıp Kaededive’ı **Applications** klasörüne sürükleyin. |
-| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | `Setup.exe` dosyasını çalıştırın. ZIP kullanırsanız klasörün tamamını çıkarıp `Kaededive.exe` dosyasını açın. |
-| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | [Gerekli masaüstü araçlarını](../linux.md) kurun. Arşivi açıp `./opensky` komutunu çalıştırın. AppImage’ı çalıştırmak için (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | DMG dosyasını açıp Kaededive’ı **Applications** klasörüne sürükleyin. |
+| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | `Setup.exe` dosyasını çalıştırın. ZIP kullanırsanız klasörün tamamını çıkarıp `Kaededive.exe` dosyasını açın. |
+| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | [Gerekli masaüstü araçlarını](../linux.md) kurun. Arşivi açıp `./kaededive` komutunu çalıştırın. AppImage’ı çalıştırmak için (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
 
 Mac ve Windows paketleri imzalıdır. Mac uygulaması ve disk görüntüsü Apple tarafından noter onayından geçirilmiştir. X11’de `xdotool` kullanılır. Omarchy’de paneli yüzer yapmak ve kısayol atamak için Hyprland kılavuzunu izleyin. Hyprland kullanırken yalnızca bir ekranı etkin bırakın.
 
@@ -71,19 +71,19 @@ Ses özelliği Mac ve Windows’ta hazır gelir. Orada söyledikleriniz varsayı
 
 [**`open downloads` · `next tab` · `zoom in` · `a little more`**](../commands.md)
 
-Yerel komutları yazmadan önce etkin akışı kapatmak için çubuktan veya sistem tepsisinden **Stop** seçin. Genel kısayollar çalışıyorsa <kbd>Esc</kbd> görevi durdurur, bir saniye içinde ikinci kez basmak çubuğu gizler. Hyprland’da [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) kısayolunu tanımlayın veya `opensky --stop` çalıştırın. Gönderilmiş tuş vuruşları ve tıklamalar geri alınmaz.
+Yerel komutları yazmadan önce etkin akışı kapatmak için çubuktan veya sistem tepsisinden **Stop** seçin. Genel kısayollar çalışıyorsa <kbd>Esc</kbd> görevi durdurur, bir saniye içinde ikinci kez basmak çubuğu gizler. Hyprland’da [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) kısayolunu tanımlayın veya `kaededive --stop` çalıştırın. Gönderilmiş tuş vuruşları ve tıklamalar geri alınmaz.
 
 ## Sesle alışveriş
 
 Videoda Kaededive, JB Hi‑Fi’de pembe bir Instax Mini 13 buluyor, incelemeleri açıyor ve istek üzerine kamerayı sepete ekliyor. Linux’ta GPT-6.3 Astra ve **Fast** modu ile gerçek işlem 73 saniye sürdü. Videodan beklemeler çıkarıldı, seslendirme ve müzik eklendi.
 
-[![Sesle alışveriş · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Sesle alışveriş · 33 s](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[**Sesle alışveriş · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Sesle alışveriş · 33 s**](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![3:40 · 2048 → LibreOffice → Excalidraw → yeni bir masaüstü duvar kâğıdı](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![3:40 · 2048 → LibreOffice → Excalidraw → yeni bir masaüstü duvar kâğıdı](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[**3:40 · 2048 → LibreOffice → Excalidraw → yeni bir masaüstü duvar kâğıdı**](https://saadkamal.github.io/opensky/#stargazing)
+[**3:40 · 2048 → LibreOffice → Excalidraw → yeni bir masaüstü duvar kâğıdı**](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 ### Kaededive ekranları
 
@@ -111,7 +111,7 @@ Videoda Kaededive, JB Hi‑Fi’de pembe bir Instax Mini 13 buluyor, incelemeler
 
 **Kaededive’den ne isteyebilirim?** “Mikrofonu sessize alma düğmesini göster.”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -147,8 +147,8 @@ Videoda Kaededive, JB Hi‑Fi’de pembe bir Instax Mini 13 buluyor, incelemeler
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -175,7 +175,7 @@ Benzetilmiş masaüstü testinde konuşma sırasında arka plan maviden kırmız
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Kaededive](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[Kaededive](https://raffaalkauts.github.io/kaededive/inside-kaededive/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
@@ -196,7 +196,7 @@ Kaededive ücretsizdir. Yerel komut ve modeller API ücreti çıkarmaz. ChatGPT 
 
 ## Sorun giderme
 
-Ses özelliği Mac ve Windows’ta hazır gelir. Orada söyledikleriniz varsayılan olarak bilgisayarınızda metne dönüşür. Canlı konuşmada sesiniz o yapay zekâya gider. **Turn speech into text on this computer** kapalıysa ChatGPT de sizi doğrudan duyar. Linux’ta başlangıçta böyledir. Konuşmadan önce **Settings → Voice** bölümüne bakın. Mikrofon kapalıysa **Settings → Access** bölümünü açın. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Ses özelliği Mac ve Windows’ta hazır gelir. Orada söyledikleriniz varsayılan olarak bilgisayarınızda metne dönüşür. Canlı konuşmada sesiniz o yapay zekâya gider. **Turn speech into text on this computer** kapalıysa ChatGPT de sizi doğrudan duyar. Linux’ta başlangıçta böyledir. Konuşmadan önce **Settings → Voice** bölümüne bakın. Mikrofon kapalıysa **Settings → Access** bölümünü açın. [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
 <a id="build-from-source"></a>
 
@@ -207,8 +207,8 @@ Uygulama, testler ve üç platformun paketleri Codex’te [GPT-6.3 Astra](https:
 Node.js 24 ve npm kullanın. Linux’ta önce [masaüstü araçlarını](../linux.md) kurun.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -217,6 +217,6 @@ Biçim denetimi ve çevrimdışı testler için `npm run check`, yalıtılmış 
 
 ## Katkı ve lisans
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
 Kaededive, MIT lisanslı bağımsız bir projedir. Uygulamayı kullanabilir, değiştirebilir ve çatallayabilirsiniz. Kaededive hesabı veya özel sunucu gerekmez. Üçüncü taraf hizmet ve modellerin kendi koşulları vardır. Telif hakkı 2026 Saad Kamal ve Kaededive katkıda bulunanları.

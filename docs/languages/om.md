@@ -1,17 +1,17 @@
 [← Afaanota](README.md) · Afaan Oromoo · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Filannoo madda banaa hundarra gaarii kan bakka OpenAI Skydive bu’u
 
 **Kaededive gargaaraa AI bilisaa kan macOS, Windows fi Linux irratti hojjetudha.** Sagalee ykn barreeffamaan akka appii banu, qabduu cuqaasuu fi foddaalee adda addaa keessatti barreessu gaafadhu. [ChatGPT](#connections) karaa Codex fayyadamaa yookaan [Gemini Live](#connections) filadhaa. Intarneetii malee hojjechuuf [Ollama](#local) fi [Whisper](#local) fayyadamaa.
 
-**[Buufadhaa](#download)** · [Sagaleedhaan bituu · 33 s](https://saadkamal.github.io/opensky/#demo) · [Jalqaba itti fayyadamaa](#quick-start) · [Walbira qabuu Kaededive fi OpenAI Skydive](#compare)
+**[Buufadhaa](#download)** · [Sagaleedhaan bituu · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Jalqaba itti fayyadamaa](#quick-start) · [Walbira qabuu Kaededive fi OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Sagaleedhaan bituu · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Sagaleedhaan bituu · 33 s"></a>
 </p>
 
 **“Yaada bitattootaa na argisiisuu dandeessaa?”** Kaededive yaadni tokkichi fuula kaameraa bifa diimaa adiitti makamee irratti argamu waa’ee kaameraa adii akka ta’e agarsiisa.
@@ -22,13 +22,13 @@
 
 ## Buufadhaa
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Sirna | Buufadhaa | Fe’uu |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | DMG banaatii Kaededive gara **Applications** harkisaa. |
-| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | `Setup.exe` kaasaa. ZIP yoo filattan, galmee guutuu baasuun `Kaededive.exe` banaa. |
-| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | [Meeshaalee deeskitooppii](../linux.md) fe’aa, faayila hiikaatii `./opensky` kaasaa. AppImage kaasuuf (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | DMG banaatii Kaededive gara **Applications** harkisaa. |
+| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | `Setup.exe` kaasaa. ZIP yoo filattan, galmee guutuu baasuun `Kaededive.exe` banaa. |
+| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | [Meeshaalee deeskitooppii](../linux.md) fe’aa, faayila hiikaatii `./kaededive` kaasaa. AppImage kaasuuf (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
 
 Paakeejjiin Mac fi Windows mallatteeffaman. Apple sagantaa Mac fi fakkii diskii mirkaneesse. X11 `xdotool` fayyadama. Omarchy irratti qajeelfama Hyprland hordofaa, barruu ol kaasuuf fi furtuu gabaabaa qindeessuuf. Hyprland iskiriinii hojii irra jiru tokko barbaada.
 
@@ -71,19 +71,19 @@ Sagaleen Mac fi Windows irratti ni argama. Achitti, dubbiin kee akka durtiitti k
 
 [**`open downloads` · `next tab` · `zoom in` · `a little more`**](../commands.md)
 
-Qoodinsa dhaabuuf barruu ykn bakka mallattoolee sirnaa keessaa **Stop** tuqaa. Furtuun gabaabaan yoo hojjete, <kbd>Esc</kbd> hojii dhaaba. Sekondii tokko keessatti irra deebi’anii tuquun barruu dhoksa. Hyprland irratti [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) qindeessaa ykn `opensky --stop` kaasaa. Gocha raawwatame duubatti hin deebisu.
+Qoodinsa dhaabuuf barruu ykn bakka mallattoolee sirnaa keessaa **Stop** tuqaa. Furtuun gabaabaan yoo hojjete, <kbd>Esc</kbd> hojii dhaaba. Sekondii tokko keessatti irra deebi’anii tuquun barruu dhoksa. Hyprland irratti [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) qindeessaa ykn `kaededive --stop` kaasaa. Gocha raawwatame duubatti hin deebisu.
 
 ## Sagaleedhaan bituu
 
 Agarsiisa keessatti Kaededive Instax Mini 13 halluu roosii JB Hi-Fi irraa argate, yaada bittootaa bane, gaafatamnaan gara saanduqa bittaatti dabale. Yaaliin Linux irratti GPT-6.3 Astra fi **Fast** waliin sekondii 73 fudhate. Yeroon eegumsaa gabaabbate, ibsi sagalee fi muuziqaan itti dabalaman.
 
-[![Sagaleedhaan bituu · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Sagaleedhaan bituu · 33 s](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[**Sagaleedhaan bituu · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Sagaleedhaan bituu · 33 s**](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![3:40 · 2048 → LibreOffice → Excalidraw → fakkii duubbee deeskitooppii haaraa](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![3:40 · 2048 → LibreOffice → Excalidraw → fakkii duubbee deeskitooppii haaraa](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[**3:40 · 2048 → LibreOffice → Excalidraw → fakkii duubbee deeskitooppii haaraa**](https://saadkamal.github.io/opensky/#stargazing)
+[**3:40 · 2048 → LibreOffice → Excalidraw → fakkii duubbee deeskitooppii haaraa**](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 ### Foddaawwan Kaededive
 
@@ -111,7 +111,7 @@ Agarsiisa keessatti Kaededive Instax Mini 13 halluu roosii JB Hi-Fi irraa argate
 
 **Kaededive maal gaafachuu nan danda’a?** “Qabduu maayikiroofonii dhaamsitu natti agarsiisi.”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -147,8 +147,8 @@ Agarsiisa keessatti Kaededive Instax Mini 13 halluu roosii JB Hi-Fi irraa argate
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -175,7 +175,7 @@ M3 Max 48 GB irratti Whisper qophaa’e sagalee dhumaa irraa hanga ajaja siqsuut
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Kaededive](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[Kaededive](https://raffaalkauts.github.io/kaededive/inside-kaededive/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
@@ -196,7 +196,7 @@ Kaededive bilisa. Ajajootaa fi moodeelota kompiitaraa irratti kaffaltiin API hin
 
 ## Rakkoo furuu
 
-Sagaleen Mac fi Windows irratti ni argama. Achitti, dubbiin kee akka durtiitti kompiitara kee irratti gara barreeffamaatti jijjiirama. Haasaa kallattii keessatti sagaleen kee gara AI sanaa deema. ChatGPT illee yoo **Turn speech into text on this computer** dhaamaa ta’e kallattiin si dhaga’a, akkuma jalqaba Linux irratti ta’utti. Osoo hin dubbatin dura **Settings → Voice** ilaali. Yoo maayikiroofooniin dhaamaa ta’e, **Settings → Access** bani. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Sagaleen Mac fi Windows irratti ni argama. Achitti, dubbiin kee akka durtiitti kompiitara kee irratti gara barreeffamaatti jijjiirama. Haasaa kallattii keessatti sagaleen kee gara AI sanaa deema. ChatGPT illee yoo **Turn speech into text on this computer** dhaamaa ta’e kallattiin si dhaga’a, akkuma jalqaba Linux irratti ta’utti. Osoo hin dubbatin dura **Settings → Voice** ilaali. Yoo maayikiroofooniin dhaamaa ta’e, **Settings → Access** bani. [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
 <a id="build-from-source"></a>
 
@@ -207,8 +207,8 @@ Sagantaan, yaalii fi paakeejjiin Codex keessatti [GPT-6.3 Astra](https://develop
 Node.js 24 fi npm fayyadamaa. Linux irratti dura [meeshaalee deeskitooppii](../linux.md) fe’aa.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -217,6 +217,6 @@ Qorannoo interneetii malee fi bifa koodiif `npm run check`, yaalii iskiriiniif `
 
 ## Gumaacha fi hayyama
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
 Kaededive pirojektii mataa isaa hayyama MIT jalatti jiru. Fayyadamuu, jijjiiruu ykn koppii keessan tolchuu dandeessu. Herregni Kaededive ykn sarvariin dhuunfaa hin barbaachisu. Tajaajiltoonni fi moodeelonni biroon seera mataa isaanii qabu. Mirga garagalchuu 2026 Saad Kamal fi gumaachitoota Kaededive.

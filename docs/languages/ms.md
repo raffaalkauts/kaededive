@@ -1,17 +1,17 @@
 [← Bahasa](README.md) · Bahasa Melayu · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Alternatif sumber terbuka terbaik untuk OpenAI Skydive
 
 **Kaededive ialah ejen AI desktop percuma untuk macOS, Windows dan Linux.** Gunakan suara atau teks untuk memintanya membuka aplikasi, mengklik butang dan menaip dalam tetingkap yang berbeza. Gunakan [ChatGPT](#connections) melalui Codex atau pilih [Gemini Live](#connections). Untuk bekerja di luar talian, gunakan [Ollama](#local) dan [Whisper](#local).
 
-**[Muat turun](#download)** · [Membeli-belah dengan suara · 33 s](https://saadkamal.github.io/opensky/#demo) · [Permulaan pantas](#quick-start) · [Perbandingan Kaededive dengan OpenAI Skydive](#compare)
+**[Muat turun](#download)** · [Membeli-belah dengan suara · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Permulaan pantas](#quick-start) · [Perbandingan Kaededive dengan OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Membeli-belah dengan suara · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Membeli-belah dengan suara · 33 s"></a>
 </p>
 
 **“Boleh tunjukkan ulasan pembeli?”** Kaededive mendapati bahawa satu-satunya ulasan pada halaman kamera merah jambu adalah untuk model putih.
@@ -22,15 +22,15 @@
 
 ## Muat turun
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 Cari kemas kini dari dulang sistem atau di **Settings → More → Updates**. Kaededive mengambil versi baharu daripada GitHub sekali sehari dan memasangnya apabila anda menutupnya. Kemas kini `tar.gz` sendiri.
 
 | OS | Muat turun | Pemasangan |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Buka DMG dan seret Kaededive ke folder **Applications**. |
-| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Jalankan pemasang. Jika menggunakan ZIP, ekstrak seluruh folder lalu buka `Kaededive.exe`. |
-| Linux · x64 · 0.9.12 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Untuk AppImage `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · Pasang [alatan meja kerja](../linux.md), ekstrak arkib dan jalankan `./opensky`. |
+| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Buka DMG dan seret Kaededive ke folder **Applications**. |
+| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Jalankan pemasang. Jika menggunakan ZIP, ekstrak seluruh folder lalu buka `Kaededive.exe`. |
+| Linux · x64 · 0.9.12 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Untuk AppImage `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · Pasang [alatan meja kerja](../linux.md), ekstrak arkib dan jalankan `./kaededive`. |
 
 Pakej Mac dan Windows telah ditandatangani. Apple juga mengesahkan aplikasi dan imej cakera Mac melalui proses notari. Aktifkan satu paparan sahaja apabila menggunakan Omarchy / Hyprland. X11 menggunakan `xdotool`.
 
@@ -38,13 +38,13 @@ Pakej Mac dan Windows telah ditandatangani. Apple juga mengesahkan aplikasi dan 
 
 ## Membeli-belah dengan suara
 
-Saya meminta Kaededive mencari Instax Mini 13 merah jambu di JB Hi-Fi, membuka ulasan dan memasukkan kamera itu ke troli sebelum berhenti. Video bersari kata sepanjang 33 saat. Percubaan sebenar pada Linux menggunakan ChatGPT dan GPT-6.3 Astra **Fast** mengambil masa 73 saat. Saya memendekkan jeda dan menambah alih suara sintetik serta muzik. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Saya meminta Kaededive mencari Instax Mini 13 merah jambu di JB Hi-Fi, membuka ulasan dan memasukkan kamera itu ke troli sebelum berhenti. Video bersari kata sepanjang 33 saat. Percubaan sebenar pada Linux menggunakan ChatGPT dan GPT-6.3 Astra **Fast** mengambil masa 73 saat. Saya memendekkan jeda dan menambah alih suara sintetik serta muzik. [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![Membeli-belah dengan suara](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Membeli-belah dengan suara](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[![Demo meja kerja · 3 minit 40 saat · 2048 → LibreOffice → Excalidraw → latar belakang](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Demo meja kerja · 3 minit 40 saat · 2048 → LibreOffice → Excalidraw → latar belakang](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[Demo meja kerja · 3 minit 40 saat · 2048 → LibreOffice → Excalidraw → latar belakang](https://saadkamal.github.io/opensky/#stargazing)
+[Demo meja kerja · 3 minit 40 saat · 2048 → LibreOffice → Excalidraw → latar belakang](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -59,7 +59,7 @@ Saya meminta Kaededive mencari Instax Mini 13 merah jambu di JB Hi-Fi, membuka u
 Suara disertakan pada Mac dan Windows. Di situ, pertuturan anda secara lalai ditukar kepada teks pada komputer anda. Dalam perbualan langsung, suara anda dihantar kepada AI itu. ChatGPT juga mendengar anda terus jika **Turn speech into text on this computer** dimatikan, seperti keadaan awal pada Linux. Semak **Settings → Voice** sebelum bercakap. Jika mikrofon dimatikan, buka **Settings → Access**.
 
 > [!IMPORTANT]
-> Pilih **Stop** pada bar atau dulang untuk tamatkan sesi. Jika pintasan global berfungsi, tekan <kbd>Esc</kbd> untuk berhenti dan sekali lagi dalam satu saat untuk menyembunyikan bar. Pada Hyprland, tetapkan `opensky --stop`, misalnya pada <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>. **Gemini Live dan MiniCPM Live berkongsi mikrofon dan paparan utama walaupun semasa senyap.** MiniCPM memproses data pada komputer ini. **Start listening when Kaededive opens** memulakan perkongsian sebaik aplikasi dibuka. Tutup tetingkap peribadi dan pantau tindakan. Tindakan yang sudah berlaku tidak boleh diundur dengan **Stop**.
+> Pilih **Stop** pada bar atau dulang untuk tamatkan sesi. Jika pintasan global berfungsi, tekan <kbd>Esc</kbd> untuk berhenti dan sekali lagi dalam satu saat untuk menyembunyikan bar. Pada Hyprland, tetapkan `kaededive --stop`, misalnya pada <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>. **Gemini Live dan MiniCPM Live berkongsi mikrofon dan paparan utama walaupun semasa senyap.** MiniCPM memproses data pada komputer ini. **Start listening when Kaededive opens** memulakan perkongsian sebaik aplikasi dibuka. Tutup tetingkap peribadi dan pantau tindakan. Tindakan yang sudah berlaku tidak boleh diundur dengan **Stop**.
 
 [Kaededive · Security](../../SECURITY.md)
 
@@ -95,7 +95,7 @@ Buka **Settings → Voice → Language**. Pilih **Automatic** untuk bertukar bah
 
 **Apa yang boleh saya minta daripada Kaededive?** “Tunjukkan butang untuk membisukan mikrofon.”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -131,8 +131,8 @@ Buka **Settings → Voice → Language**. Pilih **Automatic** untuk bertukar bah
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -141,7 +141,7 @@ npm run opensky -- whisper
 
 ## Kelajuan tindak balas
 
-Saya menulis tentang cara aplikasi memilih masa untuk mengambil tangkapan skrin, sebab beberapa model terlepas kotak semak yang sama dan hasil ujian audio serta video langsung. [Catatan teknikal](https://saadkamal.github.io/opensky/inside-opensky/)
+Saya menulis tentang cara aplikasi memilih masa untuk mengambil tangkapan skrin, sebab beberapa model terlepas kotak semak yang sama dan hasil ujian audio serta video langsung. [Catatan teknikal](https://raffaalkauts.github.io/kaededive/inside-kaededive/)
 
 Skydive terus melihat dan mendengar semasa bertindak. Saya tidak menemui API awam OpenAI untuk sesi meja kerja penuh. Gemini Live menerima kemas kini semasa tindakan, pada had satu bingkai sesaat. Kaededive menyemak arahan terbina dalam dahulu dan mengambil tangkapan skrin apabila perlu.
 
@@ -190,9 +190,9 @@ Cuba juga `next tab`, `zoom in`, `open downloads`, `select all` dan `bold the se
 
 ## Penyelesaian masalah
 
-Suara disertakan pada Mac dan Windows. Di situ, pertuturan anda secara lalai ditukar kepada teks pada komputer anda. Dalam perbualan langsung, suara anda dihantar kepada AI itu. ChatGPT juga mendengar anda terus jika **Turn speech into text on this computer** dimatikan, seperti keadaan awal pada Linux. Semak **Settings → Voice** sebelum bercakap. Jika mikrofon dimatikan, buka **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Suara disertakan pada Mac dan Windows. Di situ, pertuturan anda secara lalai ditukar kepada teks pada komputer anda. Dalam perbualan langsung, suara anda dihantar kepada AI itu. ChatGPT juga mendengar anda terus jika **Turn speech into text on this computer** dimatikan, seperti keadaan awal pada Linux. Semak **Settings → Voice** sebelum bercakap. Jika mikrofon dimatikan, buka **Settings → Access**. [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`kaededive.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -203,8 +203,8 @@ Aplikasi, ujian dan pakej tiga platform dibangunkan dengan [GPT-6.3 Astra](https
 Gunakan Node.js 24 dan npm. Pada Linux, pasang [alatan meja kerja](../linux.md) dahulu.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```

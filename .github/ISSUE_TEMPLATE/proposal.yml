@@ -5,9 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for the idea! Until 31 December 2026 we’re focusing on fixing bugs, and I’ll build new features myself so that everything fits together. [Here’s why](https://github.com/saadkamal/opensky/blob/main/ANNOUNCEMENT.md).
-        Check the [roadmap](https://github.com/saadkamal/opensky/blob/main/ROADMAP.md) and existing issues first.
-        Use invented examples. [Report vulnerabilities privately](https://github.com/saadkamal/opensky/security/advisories/new).
+        Thank you for the idea! Until 31 December 2026 we’re focusing on fixing bugs, and I’ll build new features myself so that everything fits together. [Here’s why](https://github.com/raffaalkauts/kaededive/blob/main/ANNOUNCEMENT.md).
+        Check the [roadmap](https://github.com/raffaalkauts/kaededive/blob/main/ROADMAP.md) and existing issues first.
+        Use invented examples. [Report vulnerabilities privately](https://github.com/raffaalkauts/kaededive/security/advisories/new).
   - type: textarea
     id: problem
     attributes:

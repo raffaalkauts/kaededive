@@ -8,7 +8,7 @@ This guide describes **Kaededive 0.9.12**.
 
 **On this page**
 
-- [What Kaededive is](#what-opensky-is)
+- [What Kaededive is](#what-kaededive-is)
 - [How to use this guide](#how-to-use-this-guide)
 - [Everything at a glance](#everything-at-a-glance)
 - [What happens when you ask for something](#what-happens-when-you-ask-for-something)
@@ -679,7 +679,7 @@ This is how Kaededive earns trust. It doesn’t ask about every click, because p
 | **ASK-11** | Clicking a number always asks, and so do the sensitive steps of a workflow, even with **Never**. |
 | **ASK-12** | If you say no or don’t answer, nothing is done, and you can ask for it again with one button. |
 
-**It can still miss something.** A page can give a button a harmless name. [What it can miss](SECURITY.md#when-opensky-asks-first)
+**It can still miss something.** A page can give a button a harmless name. [What it can miss](SECURITY.md#when-kaededive-asks-first)
 
 ### Screens
 
@@ -719,7 +719,7 @@ You never have to fight Kaededive for your computer.
 | Click the bar while it only listens, or while you speak | Nothing. It gives the keyboard back when you speak or when your request starts, unless you typed in it |
 | Move your mouse | Nothing. On Linux it waits for the mouse to rest before a click or a scroll, and pauses if you move it during one |
 | Choose **Stop** in the menu bar or tray | The same as Stop, even when the bar is hidden |
-| Run `opensky --stop` | The same, for a shortcut on Linux |
+| Run `kaededive --stop` | The same, for a shortcut on Linux |
 
 ### Rules
 
@@ -1224,7 +1224,7 @@ The [Windows launch check](scripts/test-windows-launch.ps1) uses a fresh tempora
 
 ## What isn’t done yet
 
-Things we know about. [The roadmap](ROADMAP.md) says what comes next, and [the open issues](https://github.com/saadkamal/opensky/issues) have the bugs.
+Things we know about. [The roadmap](ROADMAP.md) says what comes next, and [the open issues](https://github.com/raffaalkauts/kaededive/issues) have the bugs.
 
 | Gap | Where |
 | --- | --- |
@@ -1274,6 +1274,6 @@ A guide like this is only useful if you can trust it, so it changes together wit
 - **You changed how something behaves?** Update its rule and table here in the same pull request.
 - **You built something new?** Give it a section with the same parts, a row in [everything at a glance](#everything-at-a-glance) and its files in [the list](#the-files).
 - **You fixed a gap?** Remove it from [what isn’t done yet](#what-isnt-done-yet).
-- **You found something here that isn’t true?** That’s a bug, either in the guide or in the app. [Tell us](https://github.com/saadkamal/opensky/issues/new?template=bug.yml).
+- **You found something here that isn’t true?** That’s a bug, either in the guide or in the app. [Tell us](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml).
 
 `npm run check` makes sure that every screen is in this guide, that every link to a file works and that no two rules share a name. It can’t tell whether a sentence is still right. That’s up to us.

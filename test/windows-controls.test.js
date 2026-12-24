@@ -373,8 +373,8 @@ test("reading Windows buttons starts one ready-made program", () => {
     "C:\\Programs\\Kaededive\\resources\\controls\\kaededive-controls.exe",
   );
   assert.equal(
-    at("C:\\code\\opensky"),
-    "C:\\code\\opensky\\vendor\\controls\\win-x64\\kaededive-controls.exe",
+    at("C:\\code\\kaededive"),
+    "C:\\code\\kaededive\\vendor\\controls\\win-x64\\kaededive-controls.exe",
   );
   const code = fs.readFileSync(require.resolve("../app/controls/windows"));
   assert.doesNotMatch(String(code), /powershell|Add-Type|csc\.exe/i);

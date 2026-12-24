@@ -1,17 +1,17 @@
 [← Jeziki](README.md) · slovenščina · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Najboljša odprtokodna alternativa za OpenAI Skydive
 
 **Kaededive je brezplačen pomočnik z umetno inteligenco za macOS, Windows in Linux.** Povej mu ali napiši, katere programe naj odpre, kam naj klikne in kaj naj vnese v različna okna. Uporabi [ChatGPT](#connections) prek Codexa ali izberi [Gemini Live](#connections). Z orodjema [Ollama](#local) in [Whisper](#local) lahko delaš brez internetne povezave.
 
-**[Prenos in namestitev](#download)** · [Predstavitev · 33 s](https://saadkamal.github.io/opensky/#demo) · [Prvi zagon](#quick-start) · [Primerjava med Kaededive in OpenAI Skydive](#compare)
+**[Prenos in namestitev](#download)** · [Predstavitev · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Prvi zagon](#quick-start) · [Primerjava med Kaededive in OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Predstavitev · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Predstavitev · 33 s"></a>
 </p>
 
 **„Mi lahko pokažeš ocene?“** Kaededive opazi, da se edina ocena na strani rožnatega fotoaparata nanaša na beli model.
@@ -22,13 +22,13 @@
 
 ## Prenos in namestitev
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Gradnja iz izvorne kode](#build-from-source)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Gradnja iz izvorne kode](#build-from-source)
 
 | Platforma | Prenesite | Vgradnja |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Na Macu povleci Kaededive iz datoteke DMG v mapo **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | V sistemu Windows zaženi `Setup.exe`. Za prenosni ZIP, izvleči celoten map in zagnati `Kaededive.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | **AppImage** — `chmod +x Kaededive-0.9.12-linux-x64.AppImage` → `./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** — V Linuxu namesti orodja, razširi arhiv in zaženi `./opensky`. [Vodnik za Linux](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Na Macu povleci Kaededive iz datoteke DMG v mapo **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | V sistemu Windows zaženi `Setup.exe`. Za prenosni ZIP, izvleči celoten map in zagnati `Kaededive.exe`. |
+| Linux · x64 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | **AppImage** — `chmod +x Kaededive-0.9.12-linux-x64.AppImage` → `./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** — V Linuxu namesti orodja, razširi arhiv in zaženi `./kaededive`. [Vodnik za Linux](../linux.md) |
 
 Posodobitve poiščite v sistemski vrstici ali v **Settings → More → Updates**. Kaededive enkrat na dan prenese nove različice z GitHuba in jih namesti, ko ga zaprete. Arhiv `tar.gz` posodobite sami.
 
@@ -38,13 +38,13 @@ Datoteke za macOS in Windows so digitalno podpisane. Apple je preveril aplikacij
 
 ## Predstavitev
 
-[![Kaededive nakupovanje z glasom na Linuxu](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Kaededive nakupovanje z glasom na Linuxu](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-V predstavitvi Kaededive v trgovini JB Hi-Fi najde rožnati Instax Mini 13, odpre oceno in na zahtevo doda fotoaparat v košarico. Posnetek je nastal v Linuxu s ChatGPT in GPT-6.3 Astra v načinu Fast. Izvajanje je trajalo 73 sekund. Iz 33-sekundnega posnetka so izrezani premori, dodana pa sta sintetični glas in glasba. [Ogled s podnapisi](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+V predstavitvi Kaededive v trgovini JB Hi-Fi najde rožnati Instax Mini 13, odpre oceno in na zahtevo doda fotoaparat v košarico. Posnetek je nastal v Linuxu s ChatGPT in GPT-6.3 Astra v načinu Fast. Izvajanje je trajalo 73 sekund. Iz 33-sekundnega posnetka so izrezani premori, dodana pa sta sintetični glas in glasba. [Ogled s podnapisi](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![Druga predstavitev · 3:40 · 2048 → LibreOffice → Excalidraw → ozadje namizja](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Druga predstavitev · 3:40 · 2048 → LibreOffice → Excalidraw → ozadje namizja](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[Druga predstavitev · 3:40 · 2048 → LibreOffice → Excalidraw → ozadje namizja](https://saadkamal.github.io/opensky/#stargazing)
+[Druga predstavitev · 3:40 · 2048 → LibreOffice → Excalidraw → ozadje namizja](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -61,7 +61,7 @@ Glas je vključen na Macu in v Windows. Tam se govor privzeto pretvori v besedil
 > [!IMPORTANT]
 > **Stop** — Končaj sejo v vrstici ali meniju sistemske vrstice. Gemini Live in MiniCPM Live delita zvok mikrofona in sliko glavnega zaslona tudi med tišino. MiniCPM obdeluje tok lokalno. **Start listening when Kaededive opens** — Ko je ta možnost vklopljena, se deljenje začne takoj, ko odpreš Kaededive. Zapri zasebna okna in spremljaj dejanja. [Zasebnost in tokovi podatkov](../../SECURITY.md)
 
-<kbd>Esc</kbd> — Med opravilom pritisni enkrat za ustavitev in še enkrat v eni sekundi za skrivanje vrstice. V Omarchyju uporabi pravila za plavajoče okno in bližnjice iz vodnika. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `opensky --stop` · [Hyprland](../../packaging/omarchy/kaededive.lua)
+<kbd>Esc</kbd> — Med opravilom pritisni enkrat za ustavitev in še enkrat v eni sekundi za skrivanje vrstice. V Omarchyju uporabi pravila za plavajoče okno in bližnjice iz vodnika. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `kaededive --stop` · [Hyprland](../../packaging/omarchy/kaededive.lua)
 
 ### Jezik in lokalni ukazi
 
@@ -110,7 +110,7 @@ Daljše zahteve so odvisne od modela. Za govor offline uporabite večjezični š
 
 **Kaj lahko naročim programu Kaededive?** „Pokaži mi gumb za izklop mikrofona.“
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -146,8 +146,8 @@ Daljše zahteve so odvisne od modela. Za govor offline uporabite večjezični š
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -156,7 +156,7 @@ npm run opensky -- whisper
 
 ## Zakasnitev in arhitektura
 
-Kaededive se neposredno ukvarja z lokalnimi ukazi. Za druge zahteve zajema zaslon, ko izbrana povezava potrebuje sliko. Inženirski članek pojasnjuje odločitev o zaslonu, zakaj se je zdelo, da je več modelov pogrešalo isto potrditveno škatlo in kako so se izvajali tekoči zvočni in video testi. [V notranjosti Kaedediveja](https://saadkamal.github.io/opensky/inside-opensky/)
+Kaededive se neposredno ukvarja z lokalnimi ukazi. Za druge zahteve zajema zaslon, ko izbrana povezava potrebuje sliko. Inženirski članek pojasnjuje odločitev o zaslonu, zakaj se je zdelo, da je več modelov pogrešalo isto potrditveno škatlo in kako so se izvajali tekoči zvočni in video testi. [V notranjosti Kaedediveja](https://raffaalkauts.github.io/kaededive/inside-kaededive/)
 
 V simuliranem namizju se je ozadje sredi glasovnega posnetka spremenilo iz modrega v rdeče. Gemini Live je v vseh osmih poskusih odgovoril »rdeče«, po štiri poskuse na model. Časi so mediane resničnih klicev API s sintetičnim govorom. Povezava se vzpostavi enkrat na sejo. Drugi čas meri od konca govora do prve zahteve za dejanje, pred klikom ali pritiskom tipke.
 
@@ -215,8 +215,8 @@ Aplikacija, preizkusi in namestitveni paketi so nastali z [GPT-6.3 Astra](https:
 Uporabite Node.js 24 in npm. Na Linuxu najprej namestite orodja. [Vodnik za Linux](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -230,7 +230,7 @@ npm start
 | `npm run pack` | Ustvarite in preverite odprto aplikacijo za trenutni operacijski sistem. |
 | `npm run dist` | Izgradite namestnike in arhive za ciljni sistem. |
 
-Pri poročanju o napaki vključite operacijski sistem, vnos, ki ste ga poskusili in kaj se je zgodilo. Priročnik, ki prispeva, pojasnjuje zastopne pogone, prepoznavanje ukazov, modelne seje in preverjanje izpustov. [Poročaj o zadevi](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Priročnik prispevkov](../../CONTRIBUTING.md)
+Pri poročanju o napaki vključite operacijski sistem, vnos, ki ste ga poskusili in kaj se je zgodilo. Priročnik, ki prispeva, pojasnjuje zastopne pogone, prepoznavanje ukazov, modelne seje in preverjanje izpustov. [Poročaj o zadevi](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [Priročnik prispevkov](../../CONTRIBUTING.md)
 
 ## Licenca
 

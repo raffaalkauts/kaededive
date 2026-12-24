@@ -5,7 +5,7 @@ const { marked } = require("marked");
 const { vision, pointing } = require("./results");
 const { controls, fixture } = require("./pointing");
 const figures = require("./figures");
-const folder = path.join(__dirname, "../docs/inside-opensky");
+const folder = path.join(__dirname, "../docs/inside-kaededive");
 const save = (name, data) => fs.writeFileSync(path.join(folder, name), data);
 for (const [name, render] of Object.entries(figures))
   save(name + ".svg", render());
@@ -14,9 +14,9 @@ const [heading, , byline, first, ...sections] = content.trim().split(/\n\n/);
 const title = heading.match(/!\[([^\]]+)\]\(cover\.png\)/)?.[1];
 if (!title) throw Error("Use the article title as the cover alt text.");
 const date = byline.replaceAll("*", "");
-const repo = "https://github.com/saadkamal/opensky";
-const base = "https://saadkamal.github.io/opensky/";
-const url = base + "inside-opensky/";
+const repo = "https://github.com/raffaalkauts/kaededive";
+const base = "https://raffaalkauts.github.io/kaededive/";
+const url = base + "inside-kaededive/";
 const { Resvg } = require("@resvg/resvg-js");
 // GitHub renders Markdown with its own styles. Reuse the site's illustration
 // for a linked cover there and as the article's social preview.
@@ -127,7 +127,7 @@ save(
 </head>
 <body>
 <header>
-<nav aria-label="Site">${brand}<a href="${repo}/tree/main/docs/inside-opensky">View source ↗</a></nav>
+<nav aria-label="Site">${brand}<a href="${repo}/tree/main/docs/inside-kaededive">View source ↗</a></nav>
 <div class="mast"><div class="kicker">Engineering &nbsp; / &nbsp; Desktop AI</div><h1>${title}</h1><div class="byline">${date}</div></div>
 </header>
 <main>

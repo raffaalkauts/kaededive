@@ -25,7 +25,7 @@ permissions:
 # compare source and run its task fixtures on a matching tag or draft.
 env:
   CHECK_RELEASE: >-
-    ${{ github.repository == 'saadkamal/opensky' &&
+    ${{ github.repository == 'raffaalkauts/kaededive' &&
         (github.event_name == 'release' || inputs.draft_id != '' ||
          github.ref == format('refs/tags/{0}', inputs.tag)) }}
 
@@ -281,7 +281,7 @@ jobs:
           LAUNCH
           done
       - name: Compare mounted AppImage and tar.gz startup and X11 relaunch
-        if: github.repository == 'saadkamal/opensky' && runner.environment == 'github-hosted'
+        if: github.repository == 'raffaalkauts/kaededive' && runner.environment == 'github-hosted'
         env:
           TAG: ${{ inputs.tag || github.event.release.tag_name }}
         run: |

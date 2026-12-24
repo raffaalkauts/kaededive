@@ -1,17 +1,17 @@
 [← Ngôn ngữ](README.md) · Tiếng Việt · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Lựa chọn mã nguồn mở tốt nhất thay thế OpenAI Skydive
 
 **Kaededive là trợ lý AI miễn phí cho macOS, Windows và Linux.** Hãy nói hoặc gõ yêu cầu để Kaededive mở ứng dụng, nhấp nút và nhập văn bản trong nhiều cửa sổ. Dùng [ChatGPT](#connections) qua Codex hoặc chọn [Gemini Live](#connections). Bạn có thể làm việc ngoại tuyến với [Ollama](#local) và [Whisper](#local).
 
-**[Tải xuống](#download)** · [Mua sắm bằng giọng nói · 33 s](https://saadkamal.github.io/opensky/#demo) · [Bắt đầu nhanh](#quick-start) · [So sánh Kaededive và OpenAI Skydive](#compare)
+**[Tải xuống](#download)** · [Mua sắm bằng giọng nói · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Bắt đầu nhanh](#quick-start) · [So sánh Kaededive và OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Mua sắm bằng giọng nói · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Mua sắm bằng giọng nói · 33 s"></a>
 </p>
 
 **“Cho mình xem các bài đánh giá được không?”** Kaededive tìm thấy một bài đánh giá duy nhất trên trang máy ảnh màu hồng và nhận ra bài đó nói về phiên bản màu trắng.
@@ -22,15 +22,15 @@
 
 ## Tải xuống
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 Tìm bản cập nhật từ khay hệ thống hoặc trong **Settings → More → Updates**. Kaededive tải phiên bản mới từ GitHub mỗi ngày một lần và cài đặt khi bạn thoát. Bạn tự cập nhật tệp `tar.gz`.
 
 | OS | Tải xuống | Cài đặt |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Mở DMG rồi kéo Kaededive vào thư mục **Applications**. |
-| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Chạy trình cài đặt. Nếu dùng ZIP, giải nén toàn bộ thư mục rồi mở `Kaededive.exe`. |
-| Linux · x64 · 0.9.12 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Với AppImage, chạy `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · Cài [công cụ màn hình nền](../linux.md), giải nén rồi chạy `./opensky`. |
+| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Mở DMG rồi kéo Kaededive vào thư mục **Applications**. |
+| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Chạy trình cài đặt. Nếu dùng ZIP, giải nén toàn bộ thư mục rồi mở `Kaededive.exe`. |
+| Linux · x64 · 0.9.12 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Với AppImage, chạy `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · Cài [công cụ màn hình nền](../linux.md), giải nén rồi chạy `./kaededive`. |
 
 Gói tải cho Mac và Windows đã được ký số. Apple đã công chứng ứng dụng và ảnh đĩa Mac. Khi dùng Omarchy / Hyprland, chỉ bật một màn hình. X11 dùng `xdotool`.
 
@@ -38,13 +38,13 @@ Gói tải cho Mac và Windows đã được ký số. Apple đã công chứng 
 
 ## Mua sắm bằng giọng nói
 
-Tôi nhờ Kaededive tìm máy ảnh Instax Mini 13 màu hồng trên JB Hi-Fi, mở phần đánh giá rồi thêm vào giỏ hàng. Phiên làm việc dừng trước khi mua. Video có phụ đề dài 33 giây. Lần chạy trên Linux với ChatGPT và GPT-6.3 Astra **Fast** mất 73 giây. Tôi cắt bớt thời gian chờ và thêm giọng đọc tổng hợp cùng nhạc. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Tôi nhờ Kaededive tìm máy ảnh Instax Mini 13 màu hồng trên JB Hi-Fi, mở phần đánh giá rồi thêm vào giỏ hàng. Phiên làm việc dừng trước khi mua. Video có phụ đề dài 33 giây. Lần chạy trên Linux với ChatGPT và GPT-6.3 Astra **Fast** mất 73 giây. Tôi cắt bớt thời gian chờ và thêm giọng đọc tổng hợp cùng nhạc. [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![Mua sắm bằng giọng nói](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Mua sắm bằng giọng nói](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[![Demo thao tác trên máy tính · 3 phút 40 giây · 2048 → LibreOffice → Excalidraw → hình nền](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Demo thao tác trên máy tính · 3 phút 40 giây · 2048 → LibreOffice → Excalidraw → hình nền](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[Demo thao tác trên máy tính · 3 phút 40 giây · 2048 → LibreOffice → Excalidraw → hình nền](https://saadkamal.github.io/opensky/#stargazing)
+[Demo thao tác trên máy tính · 3 phút 40 giây · 2048 → LibreOffice → Excalidraw → hình nền](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -59,7 +59,7 @@ Tôi nhờ Kaededive tìm máy ảnh Instax Mini 13 màu hồng trên JB Hi-Fi, 
 Giọng nói có sẵn trên Mac và Windows. Ở đó, theo mặc định, lời nói được chuyển thành văn bản ngay trên máy tính của bạn. Trong cuộc trò chuyện trực tiếp, giọng nói của bạn được gửi tới AI đó. ChatGPT cũng nghe bạn trực tiếp nếu **Turn speech into text on this computer** đang tắt, như lúc đầu trên Linux. Hãy xem **Settings → Voice** trước khi nói. Nếu micrô đang tắt, hãy mở **Settings → Access**.
 
 > [!IMPORTANT]
-> Chọn **Stop** trên thanh lệnh hoặc khay để kết thúc phiên. Khi có phím tắt toàn cục, nhấn <kbd>Esc</kbd> để dừng, sau đó nhấn lại trong vòng một giây để ẩn thanh. Trên Hyprland, đặt `opensky --stop` cho <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>. **Gemini Live và MiniCPM Live tiếp tục chia sẻ mic và màn hình chính cả lúc im lặng.** MiniCPM xử lý trên máy. **Start listening when Kaededive opens** bắt đầu chia sẻ ngay khi mở ứng dụng. Hãy đóng các cửa sổ riêng tư và theo dõi thao tác. **Stop** không hoàn tác những gì đã xảy ra.
+> Chọn **Stop** trên thanh lệnh hoặc khay để kết thúc phiên. Khi có phím tắt toàn cục, nhấn <kbd>Esc</kbd> để dừng, sau đó nhấn lại trong vòng một giây để ẩn thanh. Trên Hyprland, đặt `kaededive --stop` cho <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>. **Gemini Live và MiniCPM Live tiếp tục chia sẻ mic và màn hình chính cả lúc im lặng.** MiniCPM xử lý trên máy. **Start listening when Kaededive opens** bắt đầu chia sẻ ngay khi mở ứng dụng. Hãy đóng các cửa sổ riêng tư và theo dõi thao tác. **Stop** không hoàn tác những gì đã xảy ra.
 
 [Kaededive · Security](../../SECURITY.md)
 
@@ -95,7 +95,7 @@ Mở **Settings → Voice → Language**. Giữ **Automatic** để đổi qua l
 
 **Tôi có thể yêu cầu Kaededive làm gì?** “Chỉ cho tôi nút tắt mic.”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -131,8 +131,8 @@ Mở **Settings → Voice → Language**. Giữ **Automatic** để đổi qua l
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -141,7 +141,7 @@ npm run opensky -- whisper
 
 ## Tốc độ phản hồi
 
-Tôi viết về cách ứng dụng quyết định lúc nào cần chụp màn hình, vì sao nhiều mô hình bỏ sót cùng một ô chọn, và những gì tôi học được khi thử âm thanh và video trực tiếp. [Bài viết kỹ thuật](https://saadkamal.github.io/opensky/inside-opensky/)
+Tôi viết về cách ứng dụng quyết định lúc nào cần chụp màn hình, vì sao nhiều mô hình bỏ sót cùng một ô chọn, và những gì tôi học được khi thử âm thanh và video trực tiếp. [Bài viết kỹ thuật](https://raffaalkauts.github.io/kaededive/inside-kaededive/)
 
 Skydive vẫn nhìn và nghe trong lúc thao tác. Tôi chưa tìm được API công khai của OpenAI cho phiên điều khiển toàn bộ màn hình nền. Gemini Live vẫn gửi cập nhật nhưng bị giới hạn một khung hình mỗi giây. Kaededive kiểm tra lệnh có sẵn trước và chỉ chụp màn hình khi cần.
 
@@ -190,9 +190,9 @@ Thử thêm `next tab`, `zoom in`, `open downloads`, `select all` và `bold the 
 
 ## Xử lý sự cố
 
-Giọng nói có sẵn trên Mac và Windows. Ở đó, theo mặc định, lời nói được chuyển thành văn bản ngay trên máy tính của bạn. Trong cuộc trò chuyện trực tiếp, giọng nói của bạn được gửi tới AI đó. ChatGPT cũng nghe bạn trực tiếp nếu **Turn speech into text on this computer** đang tắt, như lúc đầu trên Linux. Hãy xem **Settings → Voice** trước khi nói. Nếu micrô đang tắt, hãy mở **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Giọng nói có sẵn trên Mac và Windows. Ở đó, theo mặc định, lời nói được chuyển thành văn bản ngay trên máy tính của bạn. Trong cuộc trò chuyện trực tiếp, giọng nói của bạn được gửi tới AI đó. ChatGPT cũng nghe bạn trực tiếp nếu **Turn speech into text on this computer** đang tắt, như lúc đầu trên Linux. Hãy xem **Settings → Voice** trước khi nói. Nếu micrô đang tắt, hãy mở **Settings → Access**. [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`kaededive.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -203,8 +203,8 @@ Tôi dùng [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3
 Dùng Node.js 24 và npm. Cài [công cụ màn hình nền](../linux.md) trước nếu dùng Linux.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```

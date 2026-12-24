@@ -6,7 +6,7 @@ cd "$repo"
 assets="${1:?Pass a directory containing the Kokoro model and voices}"
 recording="${2:?Pass a local recording matching cut.json}"
 [ -f "$recording" ] || { echo "Recording not found" >&2; exit 1; }
-out=$(mktemp -d "${TMPDIR:-/tmp}/opensky-desktop.XXXXXXXX")
+out=$(mktemp -d "${TMPDIR:-/tmp}/kaededive-desktop.XXXXXXXX")
 echo "Rendering to $out"
 cp "$assets"/{kokoro-v1.0.onnx,voices-v1.0.bin} "$out/"
 export FFMPEG="${FFMPEG:-ffmpeg}"

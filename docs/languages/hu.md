@@ -1,17 +1,17 @@
 [← Nyelvek](README.md) · magyar · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Az OpenAI Skydive legjobb nyílt forráskódú alternatívája
 
 **Az Kaededive ingyenes MI-asszisztens macOS, Windows és Linux rendszerekhez.** Mondd el vagy írd le, melyik alkalmazást nyissa meg, hová kattintson, és mit írjon az egyes ablakokba. Használd a [ChatGPT](#connections)-t a Codexen keresztül, vagy válaszd a [Gemini Live](#connections)-ot. Az [Ollama](#local) és a [Whisper](#local) segítségével internet nélkül is dolgozhatsz.
 
-**[Letöltés és telepítés](#download)** · [Bemutató · 33 s](https://saadkamal.github.io/opensky/#demo) · [Első indítás](#quick-start) · [Az Kaededive és az OpenAI Skydive összehasonlítása](#compare)
+**[Letöltés és telepítés](#download)** · [Bemutató · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Első indítás](#quick-start) · [Az Kaededive és az OpenAI Skydive összehasonlítása](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Bemutató · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Bemutató · 33 s"></a>
 </p>
 
 **„Megmutatod az értékeléseket?”** Az Kaededive észreveszi, hogy a rózsaszín fényképezőgép oldalán található egyetlen értékelés a fehér modellről szól.
@@ -22,13 +22,13 @@
 
 ## Letöltés és telepítés
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Fordítás forráskódból](#build-from-source)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Fordítás forráskódból](#build-from-source)
 
 | Platform | Letöltés | Beépítés |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Macen húzd az Kaededivet a DMG-fájlból az **Applications** mappába. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Windowson futtasd a `Setup.exe` fájlt. A hordozható ZIP-re, húzza ki az egész mappát és indítsa `Kaededive.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | **AppImage** — `chmod +x Kaededive-0.9.12-linux-x64.AppImage` → `./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** — Linuxon telepítsd az eszközöket, majd kicsomagolás után futtasd a `./opensky` parancsot. [Linux útmutató](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Macen húzd az Kaededivet a DMG-fájlból az **Applications** mappába. |
+| Windows · x64 | [Setup.exe](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Windowson futtasd a `Setup.exe` fájlt. A hordozható ZIP-re, húzza ki az egész mappát és indítsa `Kaededive.exe`. |
+| Linux · x64 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | **AppImage** — `chmod +x Kaededive-0.9.12-linux-x64.AppImage` → `./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** — Linuxon telepítsd az eszközöket, majd kicsomagolás után futtasd a `./kaededive` parancsot. [Linux útmutató](../linux.md) |
 
 Frissítést a tálcán vagy itt kereshet: **Settings → More → Updates**. Az Kaededive naponta egyszer letölti az új verziókat a GitHubról, és kilépéskor telepíti őket. A `tar.gz` archívumot kézzel kell frissíteni.
 
@@ -38,13 +38,13 @@ A macOS- és Windows-letöltések digitálisan alá vannak írva. A Mac-alkalmaz
 
 ## Bemutató
 
-[![Kaededive hangbeli vásárlás Linuxon](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Kaededive hangbeli vásárlás Linuxon](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-A bemutatóban az Kaededive talál egy rózsaszín Instax Mini 13 fényképezőgépet a JB Hi-Fi oldalán, megnyit egy értékelést, és kérésre a kosárba teszi. A felvétel Linuxon készült ChatGPT-vel és GPT-6.3 Astra modellel, Fast módban. A futás 73 másodpercig tartott. A 33 másodperces videóból kivágták a szüneteket, majd mesterséges narrációt és zenét adtak hozzá. [Megtekintés felirattal](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+A bemutatóban az Kaededive talál egy rózsaszín Instax Mini 13 fényképezőgépet a JB Hi-Fi oldalán, megnyit egy értékelést, és kérésre a kosárba teszi. A felvétel Linuxon készült ChatGPT-vel és GPT-6.3 Astra modellel, Fast módban. A futás 73 másodpercig tartott. A 33 másodperces videóból kivágták a szüneteket, majd mesterséges narrációt és zenét adtak hozzá. [Megtekintés felirattal](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![Második bemutató · 3:40 · 2048 → LibreOffice → Excalidraw → háttérkép](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Második bemutató · 3:40 · 2048 → LibreOffice → Excalidraw → háttérkép](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[Második bemutató · 3:40 · 2048 → LibreOffice → Excalidraw → háttérkép](https://saadkamal.github.io/opensky/#stargazing)
+[Második bemutató · 3:40 · 2048 → LibreOffice → Excalidraw → háttérkép](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -61,7 +61,7 @@ A hang a Macen és a Windowson az alkalmazás része. Ott a beszéd alapértelme
 > [!IMPORTANT]
 > **Stop** — A sávból vagy az értesítési terület menüjéből leállíthatod a munkamenetet. A Gemini Live és a MiniCPM Live csendben is továbbítja a mikrofonhangot és az elsődleges képernyő képét. A MiniCPM helyben dolgozza fel ezeket. **Start listening when Kaededive opens** — Bekapcsolva az Kaededive megnyitásakor rögtön elindul a megosztás. Zárd be a bizalmas tartalmú ablakokat, és figyeld a műveleteket. [A magánélet és az adatáramlás](../../SECURITY.md)
 
-<kbd>Esc</kbd> — Futó feladatnál nyomd meg egyszer a leállításhoz, majd egy másodpercen belül ismét a sáv elrejtéséhez. Omarchyn használd az útmutató lebegőablak-szabályait és billentyűparancsait. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `opensky --stop` · [Hyprland](../../packaging/omarchy/kaededive.lua)
+<kbd>Esc</kbd> — Futó feladatnál nyomd meg egyszer a leállításhoz, majd egy másodpercen belül ismét a sáv elrejtéséhez. Omarchyn használd az útmutató lebegőablak-szabályait és billentyűparancsait. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `kaededive --stop` · [Hyprland](../../packaging/omarchy/kaededive.lua)
 
 ### Nyelv és helyi parancsok
 
@@ -110,7 +110,7 @@ A hosszabb igények a modelltől függnek. Offline beszédhez használd a többn
 
 **Mit kérhetek az Kaededive alkalmazástól?** „Mutasd meg a mikrofon némítógombját.”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -146,8 +146,8 @@ A hosszabb igények a modelltől függnek. Offline beszédhez használd a többn
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -156,7 +156,7 @@ npm run opensky -- whisper
 
 ## Késleltetés és architektúra
 
-Kaededive közvetlenül kezel a helyi parancsnokságokat. A többi kérelemhez a képernyőt rögzíti, amikor a kiválasztott csatlakozásnak képre van szüksége. A mérnöki cikk megmagyarázza a képernyőfelvétel döntését, hogy miért tűnt, hogy több modell nem találta meg ugyanazt az ellenőrző dobozt, és hogyan futottak el az élő hang- és videótestek. [Kaededive belsejében](https://saadkamal.github.io/opensky/inside-opensky/)
+Kaededive közvetlenül kezel a helyi parancsnokságokat. A többi kérelemhez a képernyőt rögzíti, amikor a kiválasztott csatlakozásnak képre van szüksége. A mérnöki cikk megmagyarázza a képernyőfelvétel döntését, hogy miért tűnt, hogy több modell nem találta meg ugyanazt az ellenőrző dobozt, és hogyan futottak el az élő hang- és videótestek. [Kaededive belsejében](https://raffaalkauts.github.io/kaededive/inside-kaededive/)
 
 A szimulált asztalon a hangfelvétel közben a háttér kékről pirosra váltott. A Gemini Live mind a nyolc próbában a pirosat nevezte meg, modellenként négy próbában. A számok szintetikus beszéddel végzett valódi API-hívások mediánjai. A kapcsolat munkamenetenként egyszer épül fel. A második idő a beszéd végétől az első műveletkérésig tart, a kattintás vagy billentyűleütés előtt.
 
@@ -215,8 +215,8 @@ Az alkalmazás, a tesztek és a csomagok a Codexben, [GPT-6.3 Astra](https://dev
 Használd a Node.js 24 és az npm. A Linuxon először telepítsd be az asztali eszközöket. [Linux útmutató](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -230,7 +230,7 @@ npm start
 | `npm run pack` | Készítsen és ellenőrizze az aktuális operációs rendszer kipakoltatott alkalmazását. |
 | `npm run dist` | A célrendszer telepítésének és archívumának kiépítése. |
 
-Ha hibát jelentesz, szerezd be az operációs rendszert, a beadványt, amit megpróbáltál és mi történt. A hozzájáruló útmutató megmagyarázza az asztali vezérlőket, a parancsfelismerést, a modell üléseket és a kibocsátási ellenőrzést. [Jelentés](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Segítő útmutató](../../CONTRIBUTING.md)
+Ha hibát jelentesz, szerezd be az operációs rendszert, a beadványt, amit megpróbáltál és mi történt. A hozzájáruló útmutató megmagyarázza az asztali vezérlőket, a parancsfelismerést, a modell üléseket és a kibocsátási ellenőrzést. [Jelentés](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [Segítő útmutató](../../CONTRIBUTING.md)
 
 ## Licenc
 

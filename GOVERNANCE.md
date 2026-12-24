@@ -18,7 +18,7 @@ If you think someone else would be a great maintainer, please encourage them to 
 
 ## Try reviewing a change
 
-Anyone can [pick an open pull request](https://github.com/saadkamal/opensky/pulls) in an area they know. Read the change, ask a question or describe a case the author might have missed. If you’d like to test it, follow the [contributing guide](CONTRIBUTING.md) and share what you tried and what happened.
+Anyone can [pick an open pull request](https://github.com/raffaalkauts/kaededive/pulls) in an area they know. Read the change, ask a question or describe a case the author might have missed. If you’d like to test it, follow the [contributing guide](CONTRIBUTING.md) and share what you tried and what happened.
 
 If you’re interested in maintaining that area, we can spend a release cycle reviewing changes and sorting through bug reports together. Then we’ll talk about what you enjoyed, what the community needs and how much time you’d like to give. If we agree on a role, we’ll share it publicly. You’re equally welcome to keep reviewing whenever you have time.
 
@@ -34,4 +34,4 @@ For now, I handle final reviews, merges and releases. My own changes go through 
 
 You can help review without any special access. As responsibilities grow, we’ll agree on the permissions needed and revisit them when someone changes roles or steps away. I’ll continue to manage repository access, signing, publishing and private security reports. I may pause access if there’s an immediate safety concern.
 
-For suspected vulnerabilities, please use [GitHub’s private reporting channel](https://github.com/saadkamal/opensky/security/advisories/new) so we can investigate safely. Our [security policy](SECURITY.md) explains what to include.
+For suspected vulnerabilities, please use [GitHub’s private reporting channel](https://github.com/raffaalkauts/kaededive/security/advisories/new) so we can investigate safely. Our [security policy](SECURITY.md) explains what to include.

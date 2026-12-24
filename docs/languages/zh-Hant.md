@@ -1,17 +1,17 @@
 [← 語言列表](README.md) · 繁體中文 · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — OpenAI Skydive 的最佳開源替代方案
 
 **Kaededive 是適用於 macOS、Windows 和 Linux 的免費 AI 桌面助理。** 用語音或文字下指令，就能讓它開啟應用程式、點選按鈕，並在不同視窗輸入文字。你可以透過 Codex 使用 [ChatGPT](#connections)，或選擇 [Gemini Live](#connections)。搭配 [Ollama](#local) 和 [Whisper](#local) 就能離線使用。
 
-**[下載](#download)** · [用語音購物 · 33 秒](https://saadkamal.github.io/opensky/#demo) · [快速入門](#quick-start) · [Kaededive 與 OpenAI Skydive 比較](#compare)
+**[下載](#download)** · [用語音購物 · 33 秒](https://raffaalkauts.github.io/kaededive/#demo) · [快速入門](#quick-start) · [Kaededive 與 OpenAI Skydive 比較](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="用語音購物 · 33 秒"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="用語音購物 · 33 秒"></a>
 </p>
 
 **「可以幫我打開商品評價嗎？」** Kaededive 找到粉紅色相機頁面上唯一一則評價，並提醒你，這則評價寫的是白色款。
@@ -22,7 +22,7 @@
 
 ## 下載
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 0.9.12 安裝版支援繁體中文、簡體中文、英文和韓文介面。Kaededive 會依照系統的語言偏好設定顯示介面。
 
@@ -30,9 +30,9 @@
 
 | OS | 下載 | 安裝 |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | 開啟 DMG，將 Kaededive 拖曳至「應用程式」（**Applications**）。 |
-| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | 執行安裝程式。使用 ZIP 時，先解壓縮整個資料夾，再開啟 `Kaededive.exe`。 |
-| Linux · x64 · 0.9.12 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | 使用 AppImage 時請執行 `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · 安裝[桌面工具](../linux.md)，解壓縮後在資料夾內執行 `./opensky`。 |
+| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | 開啟 DMG，將 Kaededive 拖曳至「應用程式」（**Applications**）。 |
+| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | 執行安裝程式。使用 ZIP 時，先解壓縮整個資料夾，再開啟 `Kaededive.exe`。 |
+| Linux · x64 · 0.9.12 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | 使用 AppImage 時請執行 `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · 安裝[桌面工具](../linux.md)，解壓縮後在資料夾內執行 `./kaededive`。 |
 
 Mac 與 Windows 下載檔均已簽署，Apple 也已對 Mac 應用程式及磁碟映像檔完成公證。X11 使用 `xdotool`。使用 Omarchy / Hyprland 時，請只啟用一台顯示器。
 
@@ -42,13 +42,13 @@ Mac 與 Windows 下載檔均已簽署，Apple 也已對 Mac 應用程式及磁�
 
 ## 用語音購物
 
-示範中，我請 Kaededive 在 JB Hi-Fi 尋找粉紅色 Instax Mini 13 相機、開啟評論，再把相機加入購物車，並在結帳前停下來。字幕版長 33 秒。以 Linux、ChatGPT 與 GPT-6.3 Astra **Fast** 模式執行時共花了 73 秒，我剪去等待時間並加入合成旁白與音樂。[MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+示範中，我請 Kaededive 在 JB Hi-Fi 尋找粉紅色 Instax Mini 13 相機、開啟評論，再把相機加入購物車，並在結帳前停下來。字幕版長 33 秒。以 Linux、ChatGPT 與 GPT-6.3 Astra **Fast** 模式執行時共花了 73 秒，我剪去等待時間並加入合成旁白與音樂。[MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![用語音購物](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![用語音購物](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[![桌面示範 · 3 分 40 秒 · 2048 → LibreOffice → Excalidraw → 桌布](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![桌面示範 · 3 分 40 秒 · 2048 → LibreOffice → Excalidraw → 桌布](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[桌面示範 · 3 分 40 秒 · 2048 → LibreOffice → Excalidraw → 桌布](https://saadkamal.github.io/opensky/#stargazing)
+[桌面示範 · 3 分 40 秒 · 2048 → LibreOffice → Excalidraw → 桌布](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -65,7 +65,7 @@ Mac 和 Windows 已內建語音。在這兩個系統上，語音預設在你的�
 開啟 **設定 → 登入時開啟**（Settings → Open at login）後，Kaededive 會在登入時於系統匣靜默啟動，不會開啟麥克風或分享螢幕。如果開啟指令列後沒有自動開始聆聽，請在指令列空白時點選麥克風按鈕。輸入文字不會開啟麥克風。
 
 > [!IMPORTANT]
-> 使用指令列或系統匣的 **停止**（Stop）結束工作階段。若支援全域快速鍵，按 <kbd>Esc</kbd> 停止工作，一秒內再按一次可隱藏指令列。Hyprland 可為 `opensky --stop` 設定 <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>。**即使你沒有說話，Gemini Live 與 MiniCPM Live 也會持續接收麥克風音訊和所選螢幕的畫面。** MiniCPM 在本機處理。使用即時對話時，預設要點選麥克風才能開始分享。啟用 **開啟 Kaededive 時開始聆聽**（Start listening when Kaededive opens）後，開啟指令列就會開始分享。請關閉包含私人資料的視窗、留意每個動作。已發出的點按或按鍵無法用停止功能復原。
+> 使用指令列或系統匣的 **停止**（Stop）結束工作階段。若支援全域快速鍵，按 <kbd>Esc</kbd> 停止工作，一秒內再按一次可隱藏指令列。Hyprland 可為 `kaededive --stop` 設定 <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd>。**即使你沒有說話，Gemini Live 與 MiniCPM Live 也會持續接收麥克風音訊和所選螢幕的畫面。** MiniCPM 在本機處理。使用即時對話時，預設要點選麥克風才能開始分享。啟用 **開啟 Kaededive 時開始聆聽**（Start listening when Kaededive opens）後，開啟指令列就會開始分享。請關閉包含私人資料的視窗、留意每個動作。已發出的點按或按鍵無法用停止功能復原。
 
 [Kaededive · Security](../../SECURITY.md)
 
@@ -101,7 +101,7 @@ Mac 和 Windows 已內建語音。在這兩個系統上，語音預設在你的�
 
 **可以請 Kaededive 做什麼？** 「指出麥克風靜音按鈕在哪裡。」
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -141,8 +141,8 @@ Mac 和 Windows 已內建語音。在這兩個系統上，語音預設在你的�
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -155,7 +155,7 @@ npm run opensky -- whisper
 
 在另一次 [Linux 桌面測試](../../demo/desktop/README.md#how-long-i-waited)中，GPT-6.3 Astra Fast 處理了 6 個語音請求。從語音結束到模型要求執行第一個動作，中位數為 **3.47 秒**。開啟選單、查看結果和繼續操作還需要時間。這兩組資料都無法預測在 Windows 上完成整項工作要多久。
 
-我寫下了應用程式如何選擇截圖時機、為什麼多個模型都找錯了同一個核取方塊，以及測試即時音訊和影像的心得。[技術文章](https://saadkamal.github.io/opensky/inside-opensky/)
+我寫下了應用程式如何選擇截圖時機、為什麼多個模型都找錯了同一個核取方塊，以及測試即時音訊和影像的心得。[技術文章](https://raffaalkauts.github.io/kaededive/inside-kaededive/)
 
 Skydive 在執行動作時也會追蹤音訊與畫面。我未找到支援完整桌面工作階段的 OpenAI 公開 API。Gemini Live 可在執行時繼續串流，影片上限為每秒一格，畫面變化可能要近一秒才會送達。Kaededive 優先辨認內建指令，依需要取得畫面。
 
@@ -209,9 +209,9 @@ DeepSeek 的估算採用離峰費率。週一至週五（中國法定假日除�
 
 **Windows 上反應慢？** 開啟一個能向下捲動的長網頁，把滑鼠游標移到內文上，在指令列輸入 `scroll down`，按 <kbd>Enter</kbd>。這一步不需要語音辨識或模型。如果這一步也慢，回報時請註明。若只有使用模型時慢，請附上連線方式、模型、輸入方式（文字或語音），以及等到第一個動作大約花了多久。
 
-Mac 和 Windows 已內建語音。在這兩個系統上，語音預設在你的電腦上轉成文字。使用即時對話時，聲音會傳送給該 AI。在 **設定 → 語音**（Settings → Voice）查看誰能聽到你的聲音。關閉本機轉錄時，支援語音的 ChatGPT 模型會收到語音片段。Linux 預設關閉本機轉錄。如果麥克風已關閉，請開啟 **設定 → 權限**（Settings → Access）。 [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Mac 和 Windows 已內建語音。在這兩個系統上，語音預設在你的電腦上轉成文字。使用即時對話時，聲音會傳送給該 AI。在 **設定 → 語音**（Settings → Voice）查看誰能聽到你的聲音。關閉本機轉錄時，支援語音的 ChatGPT 模型會收到語音片段。Linux 預設關閉本機轉錄。如果麥克風已關閉，請開啟 **設定 → 權限**（Settings → Access）。 [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`kaededive.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -222,8 +222,8 @@ Mac 和 Windows 已內建語音。在這兩個系統上，語音預設在你的�
 使用 Node.js 24 與 npm。Linux 須先安裝[桌面工具](../linux.md)。
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```

@@ -26,7 +26,7 @@ const studio = (vision = true) =>
     ],
   });
 const liveHealth = () =>
-  ok({ status: "ok", engine: "comni", opensky_local: true });
+  ok({ status: "ok", engine: "comni", kaededive_local: true });
 const frame = "data:image/jpeg;base64,YWJj";
 
 test("Whisper health checks distinguish connection, timeout and readiness failures", async () => {

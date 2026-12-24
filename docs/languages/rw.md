@@ -1,17 +1,17 @@
 [← Indimi](README.md) · Ikinyarwanda · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Porogaramu ifite kode ifunguye irusha izindi gusimbura OpenAI Skydive
 
 **Kaededive ni umufasha wa AI w’ubuntu kuri macOS, Windows na Linux.** Ukoresheje ijwi cyangwa inyandiko, musabe gufungura porogaramu, gukanda kuri buto no kwandika mu madirishya atandukanye. Koresha [ChatGPT](#connections) unyuze kuri Codex cyangwa uhitemo [Gemini Live](#connections). Ukoresheje [Ollama](#local) na [Whisper](#local) ushobora gukora udafite interineti.
 
-**[Kumanura](#download)** · [Kugura ukoresheje ijwi · 33 s](https://saadkamal.github.io/opensky/#demo) · [Gutangiza](#quick-start) · [Itandukaniro rya Kaededive na OpenAI Skydive](#compare)
+**[Kumanura](#download)** · [Kugura ukoresheje ijwi · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Gutangiza](#quick-start) · [Itandukaniro rya Kaededive na OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Kugura ukoresheje ijwi · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Kugura ukoresheje ijwi · 33 s"></a>
 </p>
 
 **“Wanyereka ibyo abaguzi bavuze?”** Kaededive ibona ko igitekerezo cyonyine kiri ku rupapuro rwa kamera y’iroza kivuga kuri kamera y’umweru.
@@ -22,13 +22,13 @@
 
 ## Kumanura
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Sisitemu | Kumanura | Gushyiramo |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Fungura DMG ukurure Kaededive uyishyire muri **Applications**. |
-| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Koresha `Setup.exe`. Kuri ZIP, pakurura ububiko bwose ukore `Kaededive.exe`. |
-| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Shyiramo [ibikoresho bya mudasobwa](../linux.md), upakurure dosiye ukore `./opensky`. Gutangira AppImage (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Fungura DMG ukurure Kaededive uyishyire muri **Applications**. |
+| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Koresha `Setup.exe`. Kuri ZIP, pakurura ububiko bwose ukore `Kaededive.exe`. |
+| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Shyiramo [ibikoresho bya mudasobwa](../linux.md), upakurure dosiye ukore `./kaededive`. Gutangira AppImage (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
 
 Amadosiye ya Mac na Windows yashyizweho umukono wa mudasobwa. Apple yemeje porogaramu ya Mac n’ishusho ya disiki. X11 ikoresha `xdotool`. Kuri Omarchy kurikiza amabwiriza ya Hyprland kugira ngo umurongo ugume hejuru kandi ushyireho amahinanzira. Hyprland ikenera ekara imwe ikora.
 
@@ -71,19 +71,19 @@ Fungura **Settings → Voice → Language**. Koresha **Automatic** guhindura ind
 
 [**`open downloads` · `next tab` · `zoom in` · `a little more`**](../commands.md)
 
-Kanda **Stop** ku murongo cyangwa mu gace ka sisitemu kugira ngo urangize gusangira mbere yo kwandika. <kbd>Esc</kbd> ihagarika umurimo niba ihinanzira rikora. Kuyikanda bwa kabiri mu isegonda bihisha umurongo. Kuri Hyprland koresha [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) cyangwa `opensky --stop`. Igikorwa cyabaye kigumaho.
+Kanda **Stop** ku murongo cyangwa mu gace ka sisitemu kugira ngo urangize gusangira mbere yo kwandika. <kbd>Esc</kbd> ihagarika umurimo niba ihinanzira rikora. Kuyikanda bwa kabiri mu isegonda bihisha umurongo. Kuri Hyprland koresha [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) cyangwa `kaededive --stop`. Igikorwa cyabaye kigumaho.
 
 ## Kugura ukoresheje ijwi
 
 Muri videwo Kaededive yabonye Instax Mini 13 y’iroza kuri JB Hi-Fi, ifungura ibitekerezo by’abaguzi, ishyira kamera mu gatebo ibisabwe. Linux hamwe na GPT-6.3 Astra muri **Fast** byafashe amasegonda 73. Ibihe byo gutegereza byagabanyijwe, hongerwamo ijwi n’umuziki.
 
-[![Kugura ukoresheje ijwi · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Kugura ukoresheje ijwi · 33 s](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[**Kugura ukoresheje ijwi · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Kugura ukoresheje ijwi · 33 s**](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![3:40 · 2048 → LibreOffice → Excalidraw → ishusho nshya y’inyuma ya mudasobwa](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![3:40 · 2048 → LibreOffice → Excalidraw → ishusho nshya y’inyuma ya mudasobwa](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[**3:40 · 2048 → LibreOffice → Excalidraw → ishusho nshya y’inyuma ya mudasobwa**](https://saadkamal.github.io/opensky/#stargazing)
+[**3:40 · 2048 → LibreOffice → Excalidraw → ishusho nshya y’inyuma ya mudasobwa**](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 ### Amadirishya ya Kaededive
 
@@ -111,7 +111,7 @@ Muri videwo Kaededive yabonye Instax Mini 13 y’iroza kuri JB Hi-Fi, ifungura i
 
 **Ni iki nasaba Kaededive?** “Nyereka buto yo kuzimya mikoro.”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -147,8 +147,8 @@ Muri videwo Kaededive yabonye Instax Mini 13 y’iroza kuri JB Hi-Fi, ifungura i
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -175,7 +175,7 @@ Kuri M3 Max ya 48 GB, Whisper yiteguye yasabye kumanura ekara nyuma ya 369 ms uh
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Kaededive](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[Kaededive](https://raffaalkauts.github.io/kaededive/inside-kaededive/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
@@ -196,7 +196,7 @@ Kaededive ni ubuntu. Amabwiriza na moderi bya mudasobwa nta kiguzi cya API. Chat
 
 ## Gukemura ibibazo
 
-Ijwi ririmo kuri Mac na Windows. Aho, ibyo uvuga bisanzwe bihinduka inyandiko kuri mudasobwa yawe. Mu kiganiro cy’ako kanya, ijwi ryawe rijya kuri iyo AI. ChatGPT na yo irakumva mu buryo butaziguye iyo **Turn speech into text on this computer** izimije, nk’uko biba bimeze mu ntangiriro kuri Linux. Reba **Settings → Voice** mbere yo kuvuga. Niba mikoro izimije, fungura **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Ijwi ririmo kuri Mac na Windows. Aho, ibyo uvuga bisanzwe bihinduka inyandiko kuri mudasobwa yawe. Mu kiganiro cy’ako kanya, ijwi ryawe rijya kuri iyo AI. ChatGPT na yo irakumva mu buryo butaziguye iyo **Turn speech into text on this computer** izimije, nk’uko biba bimeze mu ntangiriro kuri Linux. Reba **Settings → Voice** mbere yo kuvuga. Niba mikoro izimije, fungura **Settings → Access**. [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
 <a id="build-from-source"></a>
 
@@ -207,8 +207,8 @@ Porogaramu, ibizamini n’amapaki byakozwe muri Codex na [GPT-6.3 Astra](https:/
 Koresha Node.js 24 na npm. Kuri Linux banza ushyiremo [ibikoresho bya mudasobwa](../linux.md).
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -217,6 +217,6 @@ Koresha `npm run check` kugenzura kode no gukora ibizamini nta interineti, `npm 
 
 ## Uruhare n’uruhushya
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
 Kaededive ni umushinga wigenga ufite uruhushya rwa MIT. Ushobora kuwukoresha, kuwuhindura cyangwa gukora kopi yawe. Nta konti ya Kaededive cyangwa seriveri yihariye bisabwa. Serivisi na moderi by’abandi bifite amategeko yabyo. Uburenganzira 2026 Saad Kamal n’abaterankunga ba Kaededive.

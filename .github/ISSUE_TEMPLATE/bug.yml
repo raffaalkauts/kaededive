@@ -7,7 +7,7 @@ body:
       value: |
         If someone already reported this, add your result to their issue.
         Use sample data. Leave out private prompts, personal paths, logs, screenshots, recordings and keys.
-        [Report security issues privately](https://github.com/saadkamal/opensky/security/advisories/new).
+        [Report security issues privately](https://github.com/raffaalkauts/kaededive/security/advisories/new).
   - type: input
     id: environment
     attributes:

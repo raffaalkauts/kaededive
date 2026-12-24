@@ -1,17 +1,17 @@
 [← Valodas](README.md) · Latviešu · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Labākā atvērtā pirmkoda alternatīva OpenAI Skydive
 
 **Kaededive ir bezmaksas mākslīgā intelekta palīgs macOS, Windows un Linux datoriem.** Ar balsi vai tekstu lūdziet atvērt lietotnes, noklikšķināt uz pogām vai ievadīt tekstu dažādos logos. Izmantojiet [ChatGPT](#models) ar Codex starpniecību vai izvēlieties [Gemini Live](#models). Bezsaistē izmantojiet [Ollama](#local) un [Whisper](#local).
 
-**[Lejupielāde](#install)** · [Iepirkšanās ar balss komandām · 33 s](https://saadkamal.github.io/opensky/#demo) · [Pirmie soļi](#start) · [Kaededive un OpenAI Skydive salīdzinājums](#compare)
+**[Lejupielāde](#install)** · [Iepirkšanās ar balss komandām · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Pirmie soļi](#start) · [Kaededive un OpenAI Skydive salīdzinājums](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Iepirkšanās ar balss komandām · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Iepirkšanās ar balss komandām · 33 s"></a>
 </p>
 
 **“Vai vari parādīt atsauksmes?”** Kaededive pamana, ka vienīgā atsauksme rozā fotoaparāta lapā ir par balto modeli.
@@ -22,13 +22,13 @@
 
 ## Lejupielāde
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Sistēma | Lejupielāde | Instalēšana |
 | --- | --- | --- |
-| macOS · Apple Silicon | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Mac datorā atveriet DMG failu un ievelciet Kaededive mapē **Applications**. |
-| Windows · x64 | [**Setup.exe**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Windows vidē palaidiet `Setup.exe`. Ja izmantojat ZIP, izpakojiet visu mapi un palaidiet `Kaededive.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | **AppImage** · `chmod +x Kaededive-0.9.12-linux-x64.AppImage` → `./Kaededive-0.9.12-linux-x64.AppImage` · **tar.gz** · Linux vidē instalējiet nepieciešamos rīkus, izpakojiet arhīvu un palaidiet `./opensky`. |
+| macOS · Apple Silicon | [**DMG**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Mac datorā atveriet DMG failu un ievelciet Kaededive mapē **Applications**. |
+| Windows · x64 | [**Setup.exe**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Windows vidē palaidiet `Setup.exe`. Ja izmantojat ZIP, izpakojiet visu mapi un palaidiet `Kaededive.exe`. |
+| Linux · x64 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | **AppImage** · `chmod +x Kaededive-0.9.12-linux-x64.AppImage` → `./Kaededive-0.9.12-linux-x64.AppImage` · **tar.gz** · Linux vidē instalējiet nepieciešamos rīkus, izpakojiet arhīvu un palaidiet `./kaededive`. |
 
 Mac un Windows lejupielādes ir digitāli parakstītas. Apple ir pārbaudījis un apstiprinājis Mac lietotni un diska attēlu. X11 vidē instalējiet `xdotool`. Lietojot Hyprland, atstāj aktīvu tikai vienu ekrānu. [Omarchy / Hyprland](../linux.md)
 
@@ -40,13 +40,13 @@ Atjauninājumus meklējiet ikonu joslā vai sadaļā **Settings → More → Upd
 
 Demonstrācijā Kaededive atrod rozā Instax Mini 13 veikalā JB Hi-Fi, atver atsauksmi un pēc lūguma ieliek kameru grozā. Ieraksts veikts Linux vidē, izmantojot ChatGPT un GPT-6.3 Astra režīmā Fast. Darbības aizņēma 73 sekundes. 33 sekunžu klipā izgrieztas pauzes un pievienots sintezēts balss komentārs un mūzika.
 
-[![Skatīties ar subtitriem](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Skatīties ar subtitriem](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[**Skatīties ar subtitriem · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Skatīties ar subtitriem · 33 s**](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![2048 → LibreOffice → Excalidraw → ESA/Webb · 3:40](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![2048 → LibreOffice → Excalidraw → ESA/Webb · 3:40](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[**2048 → LibreOffice → Excalidraw → ESA/Webb · 3:40**](https://saadkamal.github.io/opensky/#stargazing)
+[**2048 → LibreOffice → Excalidraw → ESA/Webb · 3:40**](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="start"></a>
 
@@ -113,7 +113,7 @@ Izmēģiniet arī šīs komandas angļu valodā. [`open downloads` · `next tab`
 
 **Ko varu lūgt Kaededive?** “Parādi mikrofona izslēgšanas pogu.”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="models"></a>
 
@@ -149,8 +149,8 @@ Izmēģiniet arī šīs komandas angļu valodā. [`open downloads` · `next tab`
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -180,7 +180,7 @@ M3 Max datorā ar 48 GB atmiņas un ielādētu Whisper no komandas “Scroll dow
 
 **MiniCPM Live**. Atpazina visas sešas krāsas maiņas. Teksta atbildes mediāna bija 1,31 s. Citā sesijā Memory Saver samazināja atmiņas patēriņa maksimumu no 11,47 līdz 9,89 GiB.
 
-[Arhitektūra](https://saadkamal.github.io/opensky/inside-opensky/) · [Metodika](../latency.md) · [Dati](../benchmarks/)
+[Arhitektūra](https://raffaalkauts.github.io/kaededive/inside-kaededive/) · [Metodika](../latency.md) · [Dati](../benchmarks/)
 
 <a id="cost"></a>
 
@@ -201,7 +201,7 @@ Abās Gemini Live rindās atšķiras tikai ekrāna un mikrofona kopīgošanas il
 
 ## Problēmu novēršana
 
-- Ja josla nav redzama, izvēlieties **Ask Kaededive** un pārbaudiet saīsni. Hyprland vidē iestatiet arī `opensky --stop`.
+- Ja josla nav redzama, izvēlieties **Ask Kaededive** un pārbaudiet saīsni. Hyprland vidē iestatiet arī `kaededive --stop`.
 - Ja klikšķi nedarbojas, izmēģiniet parastu logu un pārbaudiet **Settings → Access**. Mac datorā pēc atļaujas piešķiršanas palaidiet lietotni no jauna.
 
 <a id="build-from-source"></a>
@@ -213,8 +213,8 @@ Lietotne, testi un pakotnes veidotas programmā Codex ar [GPT-6.3 Astra](https:/
 Izmantojiet Node.js 24 un npm. Linux vidē vispirms instalējiet darbvirsmas rīkus.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -229,6 +229,6 @@ npm start
 
 ## Ieguldījums un licence
 
-Ziņojot par kļūdu, norādiet operētājsistēmu, komandu un rezultātu. Izdzēsiet atslēgas un personas datus. [Ziņot par kļūdu](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [CONTRIBUTING.md](../../CONTRIBUTING.md)
+Ziņojot par kļūdu, norādiet operētājsistēmu, komandu un rezultātu. Izdzēsiet atslēgas un personas datus. [Ziņot par kļūdu](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [CONTRIBUTING.md](../../CONTRIBUTING.md)
 
 MIT licence ļauj lietot, mainīt un izplatīt savu Kaededive versiju. Kaededive konts nav nepieciešams. Ārējiem pakalpojumiem un modeļiem ir savi noteikumi. [MIT](../../LICENSE) · [Autori](../../demo/README.md#credits)

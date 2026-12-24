@@ -33,7 +33,7 @@ I recorded five takes while working on the voice, pacing and files. One stopped 
 
 I read the desktop setting back from Xfce and checked SHA-256 for both copies. The active wallpaper was `/home/sky/Pictures/Orbit.jpg`. Both files matched [the published image](../../docs/wallpapers/Orbit.jpg). To check the recorded hashes, action batches and median from the repo root, run `node --test test/desktop-demo.test.js`.
 
-To repeat the task, use a fresh test desktop, point Chromium’s startup page at [the gallery](https://saadkamal.github.io/opensky/wallpapers/), and give the six commands above. Use the [source build](../../README.md#build-from-source) with ChatGPT selected to try the same model. These read-only checks work on the single-display Xfce setup I used.
+To repeat the task, use a fresh test desktop, point Chromium’s startup page at [the gallery](https://raffaalkauts.github.io/kaededive/wallpapers/), and give the six commands above. Use the [source build](../../README.md#build-from-source) with ChatGPT selected to try the same model. These read-only checks work on the single-display Xfce setup I used.
 
 ```sh
 sha256sum "$HOME/Downloads/Orbit.jpg" "$HOME/Pictures/Orbit.jpg"
@@ -72,8 +72,8 @@ The script prints a temporary directory containing the export and intermediate f
 To render the planet from source, use a C++17 compiler and FFmpeg. The other palette indices are 0 for Tidal, 2 for Eclipse and 3 for Daybreak.
 
 ```sh
-c++ -std=c++17 -O3 demo/desktop/wallpapers.cpp -o /tmp/opensky-wallpapers
-/tmp/opensky-wallpapers 1 5120 | ffmpeg -f rawvideo -pixel_format rgb24 \
+c++ -std=c++17 -O3 demo/desktop/wallpapers.cpp -o /tmp/kaededive-wallpapers
+/tmp/kaededive-wallpapers 1 5120 | ffmpeg -f rawvideo -pixel_format rgb24 \
   -video_size 5120x2880 -i pipe:0 -vf scale=3840:2160:flags=lanczos \
   -frames:v 1 -q:v 2 -pix_fmt yuvj444p Orbit.jpg
 ```

@@ -1,17 +1,17 @@
 [← Тілдер](README.md) · Қазақ тілі · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — OpenAI Skydive қолданбасының ең үздік ашық кодты баламасы
 
 **Kaededive — macOS, Windows және Linux жүйелеріне арналған тегін жасанды интеллект көмекшісі.** Қолданбаларды ашу, әртүрлі терезелерде батырмаларды басу және мәтін теру үшін дауыспен не жазбаша пәрмен беріңіз. [ChatGPT](#connections) қызметін Codex арқылы қолданыңыз немесе [Gemini Live](#connections) таңдаңыз. Интернетсіз жұмыс істеу үшін [Ollama](#local) мен [Whisper](#local) пайдаланыңыз.
 
-**[Жүктеп алу](#download)** · [Дауыспен сатып алу · 33 s](https://saadkamal.github.io/opensky/#demo) · [Жылдам бастау](#quick-start) · [Kaededive мен OpenAI Skydive салыстыру](#compare)
+**[Жүктеп алу](#download)** · [Дауыспен сатып алу · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Жылдам бастау](#quick-start) · [Kaededive мен OpenAI Skydive салыстыру](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Дауыспен сатып алу · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Дауыспен сатып алу · 33 s"></a>
 </p>
 
 **«Пікірлерді көрсете аласың ба?»** Kaededive қызғылт камераның бетіндегі жалғыз пікірдің ақ түсті үлгіге қатысты екенін байқайды.
@@ -22,15 +22,15 @@
 
 ## Жүктеп алу
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 Жаңартуларды жүйелік тақтадан немесе **Settings → More → Updates** бөлімінен іздеңіз. Kaededive күніне бір рет GitHub-тан жаңа нұсқаларды жүктеп алады және оны жапқанда орнатады. `tar.gz` мұрағатын өзіңіз жаңартасыз.
 
 | OS | Жүктеп алу | Орнату |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | DMG файлын ашып, Kaededive қолданбасын **Applications** бумасына сүйреңіз. |
-| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Орнатқышты іске қосыңыз. ZIP қолдансаңыз, буманы түгел ашып, `Kaededive.exe` файлын іске қосыңыз. |
-| Linux · x64 · 0.9.12 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | AppImage үшін `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · [Жұмыс үстелі құралдарын](../linux.md) орнатып, архивті ашыңыз да `./opensky` іске қосыңыз. |
+| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | DMG файлын ашып, Kaededive қолданбасын **Applications** бумасына сүйреңіз. |
+| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Орнатқышты іске қосыңыз. ZIP қолдансаңыз, буманы түгел ашып, `Kaededive.exe` файлын іске қосыңыз. |
+| Linux · x64 · 0.9.12 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | AppImage үшін `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · [Жұмыс үстелі құралдарын](../linux.md) орнатып, архивті ашыңыз да `./kaededive` іске қосыңыз. |
 
 Mac пен Windows файлдарына цифрлық қолтаңба қойылған. Apple Mac қолданбасы мен диск кескінін нотариаттық тексеруден өткізген. Omarchy / Hyprland жүйесінде бір ғана дисплейді белсенді қалдырыңыз. X11 үшін `xdotool` керек.
 
@@ -38,13 +38,13 @@ Mac пен Windows файлдарына цифрлық қолтаңба қойы
 
 ## Дауыспен сатып алу
 
-Kaededive-ден JB Hi-Fi сайтынан қызғылт Instax Mini 13 іздеуді, пікірлерді ашуды және камераны себетке салуды сұрадым. Сеанс сол жерде аяқталды. Субтитрі бар бейне 33 секунд. Linux жүйесінде ChatGPT пен GPT-6.3 Astra **Fast** арқылы орындалған әрекет 73 секундқа созылды. Бейнеде үзілістерді қысқартып, синтезделген дауыс пен музыка қостым. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Kaededive-ден JB Hi-Fi сайтынан қызғылт Instax Mini 13 іздеуді, пікірлерді ашуды және камераны себетке салуды сұрадым. Сеанс сол жерде аяқталды. Субтитрі бар бейне 33 секунд. Linux жүйесінде ChatGPT пен GPT-6.3 Astra **Fast** арқылы орындалған әрекет 73 секундқа созылды. Бейнеде үзілістерді қысқартып, синтезделген дауыс пен музыка қостым. [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![Дауыспен сатып алу](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Дауыспен сатып алу](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[![Десктоп көрсетілімі · 3 минут 40 секунд · 2048 → LibreOffice → Excalidraw → тұсқағаз](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Десктоп көрсетілімі · 3 минут 40 секунд · 2048 → LibreOffice → Excalidraw → тұсқағаз](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[Десктоп көрсетілімі · 3 минут 40 секунд · 2048 → LibreOffice → Excalidraw → тұсқағаз](https://saadkamal.github.io/opensky/#stargazing)
+[Десктоп көрсетілімі · 3 минут 40 секунд · 2048 → LibreOffice → Excalidraw → тұсқағаз](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -59,7 +59,7 @@ Kaededive-ден JB Hi-Fi сайтынан қызғылт Instax Mini 13 ізд�
 Дауыс Mac пен Windows-та бірге келеді. Онда сөзіңіз әдепкіде өз компьютеріңізде мәтінге айналады. Тікелей әңгімеде дауысыңыз сол ЖИ-ге барады. **Turn speech into text on this computer** өшірулі болса, ChatGPT те сізді тікелей естиді. Linux-та басында солай. Сөйлемес бұрын **Settings → Voice** бөлімін қараңыз. Микрофон өшірулі болса, **Settings → Access** ашыңыз.
 
 > [!IMPORTANT]
-> Сеансты жолақтағы не науадағы **Stop** арқылы аяқтаңыз. Жалпы перне тіркесімі істесе, <kbd>Esc</kbd> тапсырманы тоқтатады, бір секунд ішінде қайталап басу жолақты жасырады. Hyprland жүйесінде <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> пернелеріне `opensky --stop` тағайындауға болады. **Gemini Live және MiniCPM Live тіпті үнсіз кезде микрофон мен негізгі экранды бөліседі.** MiniCPM деректі осы компьютерде өңдейді. **Start listening when Kaededive opens** қолданба ашылғанда бөлісуді бастайды. Жеке терезелерді жауып, әрекеттерді бақылаңыз. **Stop** орындалып қойған әрекетті кері қайтармайды.
+> Сеансты жолақтағы не науадағы **Stop** арқылы аяқтаңыз. Жалпы перне тіркесімі істесе, <kbd>Esc</kbd> тапсырманы тоқтатады, бір секунд ішінде қайталап басу жолақты жасырады. Hyprland жүйесінде <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> пернелеріне `kaededive --stop` тағайындауға болады. **Gemini Live және MiniCPM Live тіпті үнсіз кезде микрофон мен негізгі экранды бөліседі.** MiniCPM деректі осы компьютерде өңдейді. **Start listening when Kaededive opens** қолданба ашылғанда бөлісуді бастайды. Жеке терезелерді жауып, әрекеттерді бақылаңыз. **Stop** орындалып қойған әрекетті кері қайтармайды.
 
 [Kaededive · Security](../../SECURITY.md)
 
@@ -95,7 +95,7 @@ Kaededive-ден JB Hi-Fi сайтынан қызғылт Instax Mini 13 ізд�
 
 **Kaededive-ден не сұрай аламын?** «Микрофонды өшіретін түймені көрсет.»
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -131,8 +131,8 @@ Kaededive-ден JB Hi-Fi сайтынан қызғылт Instax Mini 13 ізд�
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -141,7 +141,7 @@ npm run opensky -- whisper
 
 ## Жауап беру жылдамдығы
 
-Қолданба экранды қашан түсіретінін, бірнеше модельдің неге бір құсбелгіні өткізіп алғанын және тікелей дыбыс пен бейне сынағынан не байқағанымды жаздым. [Техникалық мақала](https://saadkamal.github.io/opensky/inside-opensky/)
+Қолданба экранды қашан түсіретінін, бірнеше модельдің неге бір құсбелгіні өткізіп алғанын және тікелей дыбыс пен бейне сынағынан не байқағанымды жаздым. [Техникалық мақала](https://raffaalkauts.github.io/kaededive/inside-kaededive/)
 
 Skydive әрекет кезінде де көріп, естіп отырады. Толық жұмыс үстелі сеансына арналған ашық OpenAI API таппадым. Gemini Live жаңартуларды әрекет кезінде алады, бейне секундына бір кадрмен шектелген. Kaededive алдымен кіріктірілген пәрмендерді тексеріп, керек кезде экранды түсіреді.
 
@@ -190,9 +190,9 @@ Kaededive тегін. Кіріктірілген пәрмендер мен же�
 
 ## Ақауларды жою
 
-Дауыс Mac пен Windows-та бірге келеді. Онда сөзіңіз әдепкіде өз компьютеріңізде мәтінге айналады. Тікелей әңгімеде дауысыңыз сол ЖИ-ге барады. **Turn speech into text on this computer** өшірулі болса, ChatGPT те сізді тікелей естиді. Linux-та басында солай. Сөйлемес бұрын **Settings → Voice** бөлімін қараңыз. Микрофон өшірулі болса, **Settings → Access** ашыңыз. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Дауыс Mac пен Windows-та бірге келеді. Онда сөзіңіз әдепкіде өз компьютеріңізде мәтінге айналады. Тікелей әңгімеде дауысыңыз сол ЖИ-ге барады. **Turn speech into text on this computer** өшірулі болса, ChatGPT те сізді тікелей естиді. Linux-та басында солай. Сөйлемес бұрын **Settings → Voice** бөлімін қараңыз. Микрофон өшірулі болса, **Settings → Access** ашыңыз. [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`kaededive.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -203,8 +203,8 @@ Kaededive тегін. Кіріктірілген пәрмендер мен же�
 Node.js 24 және npm қолданыңыз. Linux үшін алдымен [жұмыс үстелі құралдарын](../linux.md) орнатыңыз.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```

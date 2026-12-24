@@ -60,7 +60,7 @@ movie(
     "Kaededive | Hands full?",
     "spot.mp4",
     "mix.wav",
-    "opensky.mp4",
+    "kaededive.mp4",
     2,
     ["-c:v", "libx264", "-crf", "18", "-preset", "slow", "-pix_fmt", "yuv420p"],
 )
@@ -76,7 +76,7 @@ ffmpeg(
     "-ss",
     "3.42",
     "-i",
-    dest / "opensky.mp4",
+    dest / "kaededive.mp4",
     "-frames:v",
     "1",
     "-vf",
@@ -122,4 +122,4 @@ for cut, following in zip(cuts, cuts[1:]):
         if cut["start"] <= time < following["start"]:
             rows.append((time, row["end"] + delta + 0.5, row["text"]))
 rows.append((cuts[-2]["start"], 30, "Kaededive. Your desktop, hands free."))
-captions("opensky", rows)
+captions("kaededive", rows)

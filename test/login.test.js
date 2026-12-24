@@ -237,7 +237,7 @@ test("an entry Kaededive did not create is preserved and never claimed", () => {
     "[Desktop Entry]",
     "Type=Application",
     "Name=Kaededive",
-    "Exec=/opt/custom/opensky --my-own-flag",
+    "Exec=/opt/custom/kaededive --my-own-flag",
     "Hidden=true",
     "",
   ].join("\n");

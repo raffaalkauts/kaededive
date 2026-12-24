@@ -1,17 +1,17 @@
 [← Idiomas](README.md) · Español · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — La mejor alternativa de código abierto a OpenAI Skydive
 
 **Kaededive es un agente de IA gratuito para el escritorio de macOS, Windows y Linux.** Pídele por voz o por escrito que abra aplicaciones, haga clic o escriba en distintas ventanas. Usa [ChatGPT](#models) a través de Codex o elige [Gemini Live](#models). Con [Ollama](#local) y [Whisper](#local) puedes trabajar sin conexión.
 
-**[Descargar](#install)** · [De compras por voz · 33 s](https://saadkamal.github.io/opensky/#demo) · [Primeros pasos](#start) · [Kaededive frente a OpenAI Skydive](#compare)
+**[Descargar](#install)** · [De compras por voz · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Primeros pasos](#start) · [Kaededive frente a OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="De compras por voz · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="De compras por voz · 33 s"></a>
 </p>
 
 **«¿Me enseñas las reseñas?»** Kaededive encuentra una sola reseña en la página de la cámara rosa y avisa de que corresponde al modelo blanco.
@@ -22,13 +22,13 @@
 
 ## Descargar
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Sistema | Descargar | Instalación |
 | --- | --- | --- |
-| macOS · Apple Silicon | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | En Mac, arrastra Kaededive del DMG a **Applications**. |
-| Windows · x64 | [**Setup.exe**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | En Windows, ejecuta `Setup.exe`. Si usas el ZIP, extrae la carpeta completa antes de abrir `Kaededive.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | **AppImage** · `chmod +x Kaededive-0.9.12-linux-x64.AppImage` → `./Kaededive-0.9.12-linux-x64.AppImage` · **tar.gz** · En Linux, instala las herramientas, descomprime el archivo y ejecuta `./opensky`. |
+| macOS · Apple Silicon | [**DMG**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | En Mac, arrastra Kaededive del DMG a **Applications**. |
+| Windows · x64 | [**Setup.exe**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | En Windows, ejecuta `Setup.exe`. Si usas el ZIP, extrae la carpeta completa antes de abrir `Kaededive.exe`. |
+| Linux · x64 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | **AppImage** · `chmod +x Kaededive-0.9.12-linux-x64.AppImage` → `./Kaededive-0.9.12-linux-x64.AppImage` · **tar.gz** · En Linux, instala las herramientas, descomprime el archivo y ejecuta `./kaededive`. |
 
 Hemos firmado las descargas para Mac y Windows. Apple ha notarizado la aplicación para Mac y la imagen de disco. Para X11 instala `xdotool`. Para usar Hyprland, deja una sola pantalla activa. [Omarchy / Hyprland](../linux.md)
 
@@ -40,13 +40,13 @@ Busca actualizaciones en la bandeja o en **Settings → More → Updates**. Kaed
 
 En la demostración, Kaededive encuentra una Instax Mini 13 rosa en JB Hi-Fi, abre una reseña y añade la cámara al carrito cuando se lo piden. La grabación se hizo en Linux con ChatGPT y GPT-6.3 Astra en modo Fast. La ejecución duró 73 segundos. En el vídeo de 33 segundos se recortaron las pausas y se añadieron una voz generada y música.
 
-[![Ver con subtítulos](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Ver con subtítulos](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[**Ver con subtítulos · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Ver con subtítulos · 33 s**](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![2048 → LibreOffice → Excalidraw → ESA/Webb · 3:40](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![2048 → LibreOffice → Excalidraw → ESA/Webb · 3:40](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[**2048 → LibreOffice → Excalidraw → ESA/Webb · 3:40**](https://saadkamal.github.io/opensky/#stargazing)
+[**2048 → LibreOffice → Excalidraw → ESA/Webb · 3:40**](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="start"></a>
 
@@ -113,7 +113,7 @@ Prueba estos atajos en inglés. [`open downloads` · `next tab` · `zoom in` · 
 
 **¿Qué puedo pedirle a Kaededive?** «Señálame el botón para silenciar el micrófono.»
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="models"></a>
 
@@ -149,8 +149,8 @@ Prueba estos atajos en inglés. [`open downloads` · `next tab` · `zoom in` · 
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -180,7 +180,7 @@ En un M3 Max de 48 GB, con Whisper ya cargado, «Scroll down» tardó 369 ms y a
 
 **MiniCPM Live**. Detectó el cambio de color en seis de seis pruebas, con una mediana de 1.31 s hasta el texto. En otra sesión, Memory Saver bajó el pico de memoria de 11.47 a 9.89 GiB.
 
-[Arquitectura](https://saadkamal.github.io/opensky/inside-opensky/) · [Método](../latency.md) · [Datos](../benchmarks/)
+[Arquitectura](https://raffaalkauts.github.io/kaededive/inside-kaededive/) · [Método](../latency.md) · [Datos](../benchmarks/)
 
 <a id="cost"></a>
 
@@ -201,7 +201,7 @@ En las dos filas de Gemini Live solo cambia el tiempo que compartes la pantalla 
 
 ## Solución de problemas
 
-- Si la barra no aparece, usa **Ask Kaededive** y comprueba el atajo. En Hyprland configura también `opensky --stop`.
+- Si la barra no aparece, usa **Ask Kaededive** y comprueba el atajo. En Hyprland configura también `kaededive --stop`.
 - Si un clic falla, prueba en una ventana normal y revisa **Settings → Access**. En Mac vuelve a abrir la aplicación tras conceder acceso.
 
 <a id="build-from-source"></a>
@@ -213,8 +213,8 @@ La aplicación, las pruebas y los paquetes se crearon con [GPT-6.3 Astra](https:
 Usa Node.js 24 y npm. En Linux instala primero las herramientas del escritorio.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -229,6 +229,6 @@ npm start
 
 ## Contribuir y licencia
 
-Si encuentras un error, indica el sistema operativo, el comando y el resultado. Quita las claves y los datos personales. [Informar de un error](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [CONTRIBUTING.md](../../CONTRIBUTING.md)
+Si encuentras un error, indica el sistema operativo, el comando y el resultado. Quita las claves y los datos personales. [Informar de un error](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [CONTRIBUTING.md](../../CONTRIBUTING.md)
 
 Puedes usar, modificar y distribuir tu propia versión de Kaededive bajo la licencia MIT. No necesitas cuenta de Kaededive. Los servicios y modelos externos tienen sus propias condiciones. [MIT](../../LICENSE) · [Créditos](../../demo/README.md#credits)

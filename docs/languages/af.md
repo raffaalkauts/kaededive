@@ -1,17 +1,17 @@
 [← Tale](README.md) · Afrikaans · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Die beste oopbron-alternatief vir OpenAI Skydive
 
 **Kaededive is ’n gratis KI-assistent vir macOS, Windows en Linux.** Vra dit met jou stem of in teks om programme oop te maak, te klik en in verskillende vensters te tik. Kies [ChatGPT](#connections) via Codex of [Gemini Live](#connections), of werk vanlyn met [Ollama](#local) en [Whisper](#local).
 
-**[Aflaaie](#download)** · [Koop met jou stem · 33 s](https://saadkamal.github.io/opensky/#demo) · [Begin met Kaededive](#quick-start) · [Kaededive en OpenAI Skydive](#compare)
+**[Aflaaie](#download)** · [Koop met jou stem · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Begin met Kaededive](#quick-start) · [Kaededive en OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Koop met jou stem · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Koop met jou stem · 33 s"></a>
 </p>
 
 **“Kan jy die resensies wys?”** Kaededive wys dat die enigste resensie van die pienk kamera oor die wit weergawe gaan.
@@ -22,13 +22,13 @@
 
 ## Aflaaie
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Bedryfstelsel | Aflaaie | Installasie |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Maak die DMG oop en sleep Kaededive na **Applications**. |
-| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Voer `Setup.exe` uit. Pak die hele gids uit as jy die ZIP kies en open dan `Kaededive.exe`. |
-| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Installeer die [lessenaargereedskap](../linux.md), pak die argief uit en voer `./opensky` uit. Vir die AppImage (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Maak die DMG oop en sleep Kaededive na **Applications**. |
+| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Voer `Setup.exe` uit. Pak die hele gids uit as jy die ZIP kies en open dan `Kaededive.exe`. |
+| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Installeer die [lessenaargereedskap](../linux.md), pak die argief uit en voer `./kaededive` uit. Vir die AppImage (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
 
 Die Mac- en Windows-aflaaie is onderteken. Apple het die Mac-app en die skyfbeeld genotariseer. Vir X11 is `xdotool` nodig. Volg die Hyprland-gids om die balk op Omarchy te laat sweef en kortpaaie te stel. Gebruik net een aktiewe skerm met Hyprland.
 
@@ -71,19 +71,19 @@ Open **Settings → Voice → Language**. Kies **Automatic** om tale af te wisse
 
 [**`open downloads` · `next tab` · `zoom in` · `a little more`**](../commands.md)
 
-Kies **Stop** in die balk of stelselarea voordat jy plaaslike opdragte gebruik en enige stroom wil afsluit. **Esc** stop ’n taak as stelselwye kortpaaie werk. ’n Tweede druk binne ’n sekonde versteek die balk. Op Hyprland, stel [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) in of voer `opensky --stop` uit. Reeds uitgevoerde klikke en tikwerk bly van krag.
+Kies **Stop** in die balk of stelselarea voordat jy plaaslike opdragte gebruik en enige stroom wil afsluit. **Esc** stop ’n taak as stelselwye kortpaaie werk. ’n Tweede druk binne ’n sekonde versteek die balk. Op Hyprland, stel [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) in of voer `kaededive --stop` uit. Reeds uitgevoerde klikke en tikwerk bly van krag.
 
 ## Koop met jou stem
 
 In die video kry Kaededive ’n pienk Instax Mini 13 by JB Hi-Fi. Op versoek maak dit die resensies oop en voeg dit die kamera by die mandjie. Die demonstrasie op Linux met GPT-6.3 Astra in **Fast**-modus het 73 sekondes geduur. Pouses is uitgeknip en stemvertelling en musiek is bygevoeg.
 
-[![Koop met jou stem · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Koop met jou stem · 33 s](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[**Koop met jou stem · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Koop met jou stem · 33 s**](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![3:40 · 2048 → LibreOffice → Excalidraw → nuwe werkskermagtergrond](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![3:40 · 2048 → LibreOffice → Excalidraw → nuwe werkskermagtergrond](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[**3:40 · 2048 → LibreOffice → Excalidraw → nuwe werkskermagtergrond**](https://saadkamal.github.io/opensky/#stargazing)
+[**3:40 · 2048 → LibreOffice → Excalidraw → nuwe werkskermagtergrond**](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 ### Vensters in Kaededive
 
@@ -111,7 +111,7 @@ In die video kry Kaededive ’n pienk Instax Mini 13 by JB Hi-Fi. Op versoek maa
 
 **Wat kan ek vra?** “Wys my waar die dempknoppie is.”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -147,8 +147,8 @@ In die video kry Kaededive ’n pienk Instax Mini 13 by JB Hi-Fi. Op versoek maa
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -175,7 +175,7 @@ Op ’n M3 Max met 48 GB geheue het “Scroll down” 369 ms geneem van die laas
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Kaededive](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[Kaededive](https://raffaalkauts.github.io/kaededive/inside-kaededive/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
@@ -196,7 +196,7 @@ Kaededive is gratis en plaaslike modelle en ingeboude opdragte kos geen API-geld
 
 ## Probleemoplossing
 
-Stem is ingesluit op Mac en Windows. Daar word spraak by verstek op jou rekenaar in teks omgesit. In ’n lewendige gesprek gaan jou stem na daardie KI. ChatGPT hoor jou ook direk as **Turn speech into text on this computer** af is, soos aanvanklik op Linux. Kyk onder **Settings → Voice** voordat jy praat. As die mikrofoon af is, maak **Settings → Access** oop. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Stem is ingesluit op Mac en Windows. Daar word spraak by verstek op jou rekenaar in teks omgesit. In ’n lewendige gesprek gaan jou stem na daardie KI. ChatGPT hoor jou ook direk as **Turn speech into text on this computer** af is, soos aanvanklik op Linux. Kyk onder **Settings → Voice** voordat jy praat. As die mikrofoon af is, maak **Settings → Access** oop. [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
 <a id="build-from-source"></a>
 
@@ -207,8 +207,8 @@ Die app, toetse en bouwe is met [GPT-6.3 Astra](https://developers.openai.com/ap
 Installeer Node.js 24 en npm. Berei eers die [Linux-lessenaar](../linux.md) voor as dit van toepassing is.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -217,6 +217,6 @@ Voer `npm run check` uit vir formatering en vanlyn toetse, `npm run smoke` vir �
 
 ## Bydraes en lisensie
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
 Kaededive is ’n onafhanklike projek onder die MIT-lisensie. Jy kan dit gebruik, verander en vurk. Jy het geen Kaededive-rekening of private bediener nodig nie. Derdeparty-modelle en -dienste het hul eie bepalings. Kopiereg 2026 Saad Kamal en Kaededive-bydraers.

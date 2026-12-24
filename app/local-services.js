@@ -134,7 +134,7 @@ async function ready(name, request = fetch, signal) {
   if (
     health?.status !== "ok" ||
     (name === "minicpm" &&
-      (health.engine !== "comni" || health.opensky_local !== true))
+      (health.engine !== "comni" || health.kaededive_local !== true))
   ) {
     throw Error(
       "Start Studio’s loopback-only MiniCPM server on " +

@@ -42,20 +42,20 @@ Once you’re listening with Whisper, you can say “Stop” or “Stop listenin
 
 The rest of this section is for Linux, or for running your own speech server. Set `KAEDEDIVE_WHISPER_PORT` to use your server in place of the included one, for example to try the larger `small` model.
 
-I added two optional servers to the [Studio source tree](https://github.com/saadkamal/monstarx-studio/blob/main/docs/opensky.md). You can run either from a terminal without installing the Studio desktop app. They’re separate from the Studio 0.6.0 downloads. For the setup scripts you’ll need Node.js 22.18+ or 24, CMake, a C++ toolchain, curl and tar. I tested the builds on Apple silicon. The Windows and Linux helper builds still need testing on those platforms.
+I added two optional servers to the [Studio source tree](https://github.com/saadkamal/monstarx-studio/blob/main/docs/kaededive.md). You can run either from a terminal without installing the Studio desktop app. They’re separate from the Studio 0.6.0 downloads. For the setup scripts you’ll need Node.js 22.18+ or 24, CMake, a C++ toolchain, curl and tar. I tested the builds on Apple silicon. The Windows and Linux helper builds still need testing on those platforms.
 
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 Setup builds whisper.cpp and downloads the multilingual `base` model (148 MB). If you already have `base.en`, stop the server, update the Studio checkout and rerun setup. The English-only file stays on disk. The updated helper uses the multilingual model on the next start.
 
 Start with `base` for faster transcription, especially on a CPU. If Whisper often mishears short commands, try `small` (488 MB). In the [12-command test](benchmarks/whisper.md), `small` matched 10 shortcuts and `base` matched 8. Your microphone, language and hardware can change the result.
 
-To switch, stop the server, run `npm run setup:opensky -- whisper --small`, then restart it with `npm run opensky -- whisper`. Repeat without `--small` to switch back.
+To switch, stop the server, run `npm run setup:kaededive -- whisper --small`, then restart it with `npm run kaededive -- whisper`. Repeat without `--small` to switch back.
 
 Leave the server running and return to Kaededive. On Linux, if setup offers **Turn on microphone**, choose it to try Whisper locally. If you chose **Type for now** or use a build that only offers typing, turn on **Settings → Voice → Voice**.
 
@@ -85,15 +85,15 @@ Whisper can start on a short command during the pause at the end. If you keep ta
 
 ## MiniCPM Live
 
-**This can’t be chosen in the new setup.** If you connected MiniCPM Live in an earlier version, it keeps working and these steps still apply. If you’d like it back in setup, [tell us how you use it](https://github.com/saadkamal/opensky/discussions).
+**This can’t be chosen in the new setup.** If you connected MiniCPM Live in an earlier version, it keeps working and these steps still apply. If you’d like it back in setup, [tell us how you use it](https://github.com/raffaalkauts/kaededive/discussions).
 
 MiniCPM-o 4.5 takes both microphone audio and images. It works on its own, without Whisper, Ollama or a second language model. MiniCPM Live answers in text. Its replies can’t click or type. You can still type [built-in commands](../README.md#local-commands) yourself.
 
 From the Studio checkout above, run these commands.
 
 ```sh
-npm run setup:opensky -- minicpm
-npm run opensky -- minicpm --memory-saver
+npm run setup:kaededive -- minicpm
+npm run kaededive -- minicpm --memory-saver
 ```
 
 The model files total about 6.8 GB. Allow extra space for the build. For repeated sessions you can omit `--memory-saver` to keep the model loaded between connections. In a current source build of Studio, **Settings → Advanced → Kaededive** also has Load and Unload controls for both servers. Choose one way to start each server.

@@ -28,7 +28,7 @@ jobs:
           version=$(node -p 'require("./package.json").version')
           image="Kaededive-$version-linux-x64.AppImage"
           "dist/$image" --appimage-extract > /dev/null
-          test -x squashfs-root/opensky
+          test -x squashfs-root/kaededive
           test -f squashfs-root/resources/app-update.yml
           tar -tzf "dist/Kaededive-$version-linux-x64.tar.gz" > "$RUNNER_TEMP/files"
           grep '/resources/app.asar$' "$RUNNER_TEMP/files"

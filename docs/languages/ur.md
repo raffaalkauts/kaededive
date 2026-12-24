@@ -1,17 +1,17 @@
 [← زبانیں](README.md) · اردو · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — OpenAI Skydive کا بہترین اوپن سورس متبادل
 
 **Kaededive، macOS، Windows اور Linux کے لیے ایک مفت AI ڈیسک ٹاپ اسسٹنٹ ہے۔** اسے بول کر یا لکھ کر ایپس کھولنے، مختلف ونڈوز میں کلک کرنے اور ٹائپ کرنے کو کہیں۔ Codex کے ذریعے [ChatGPT](#connections) استعمال کریں یا [Gemini Live](#connections) منتخب کریں۔ انٹرنیٹ کے بغیر کام کرنے کے لیے [Ollama](#local) اور [Whisper](#local) استعمال کریں۔
 
-**[ڈاؤن لوڈ](#download)** · [آواز سے خریداری · ۳۳ سیکنڈ](https://saadkamal.github.io/opensky/#demo) · [پہلی بار چلائیں](#quick-start) · [Kaededive اور OpenAI Skydive کا موازنہ](#compare)
+**[ڈاؤن لوڈ](#download)** · [آواز سے خریداری · ۳۳ سیکنڈ](https://raffaalkauts.github.io/kaededive/#demo) · [پہلی بار چلائیں](#quick-start) · [Kaededive اور OpenAI Skydive کا موازنہ](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="آواز سے خریداری · ۳۳ سیکنڈ"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="آواز سے خریداری · ۳۳ سیکنڈ"></a>
 </p>
 
 **“کیا تم مجھے خریداروں کی رائے دکھا سکتے ہو؟”** Kaededive نے گلابی کیمرے کے صفحے پر موجود واحد تبصرہ دیکھ کر بتایا کہ یہ سفید ماڈل کے بارے میں ہے۔
@@ -22,13 +22,13 @@
 
 ## ڈاؤن لوڈ
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | نظام | ڈاؤن لوڈ | انسٹالیشن |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | DMG کھولیں اور Kaededive کو **Applications** میں گھسیٹیں۔ |
-| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | `Setup.exe` چلائیں۔ ZIP کے لیے پورا فولڈر نکالیں اور `Kaededive.exe` کھولیں۔ |
-| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | [ڈیسک ٹاپ اوزار](../linux.md) لگائیں، آرکائیو کھولیں اور `./opensky` چلائیں۔ AppImage چلانے کے لیے (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | DMG کھولیں اور Kaededive کو **Applications** میں گھسیٹیں۔ |
+| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | `Setup.exe` چلائیں۔ ZIP کے لیے پورا فولڈر نکالیں اور `Kaededive.exe` کھولیں۔ |
+| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | [ڈیسک ٹاپ اوزار](../linux.md) لگائیں، آرکائیو کھولیں اور `./kaededive` چلائیں۔ AppImage چلانے کے لیے (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
 
 Mac اور Windows کے پیکیج دستخط شدہ ہیں۔ Apple نے Mac ایپ اور ڈسک امیج کی تصدیق کی ہے۔ X11 میں `xdotool` استعمال ہوتا ہے۔ Omarchy میں بار کو تیرتا رکھنے اور شارٹ کٹ کے لیے Hyprland گائیڈ دیکھیں۔ Hyprland میں صرف ایک ڈسپلے فعال رکھیں۔
 
@@ -71,19 +71,19 @@ Mac اور Windows میں آواز شامل ہے۔ وہاں آپ کی بات ع�
 
 [**`open downloads` · `next tab` · `zoom in` · `a little more`**](../commands.md)
 
-مقامی حکم لکھنے سے پہلے جاری شیئرنگ بند کرنے کے لیے بار یا ٹرے میں **Stop** دبائیں۔ عالمی شارٹ کٹ کام کرے تو <kbd>Esc</kbd> کام روکتا ہے اور ایک سیکنڈ میں دوسری دبائیں بار چھپاتی ہے۔ Hyprland میں [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) مقرر کریں یا `opensky --stop` چلائیں۔ ہو چکا کلک یا ٹائپ واپس نہیں ہوتا۔
+مقامی حکم لکھنے سے پہلے جاری شیئرنگ بند کرنے کے لیے بار یا ٹرے میں **Stop** دبائیں۔ عالمی شارٹ کٹ کام کرے تو <kbd>Esc</kbd> کام روکتا ہے اور ایک سیکنڈ میں دوسری دبائیں بار چھپاتی ہے۔ Hyprland میں [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) مقرر کریں یا `kaededive --stop` چلائیں۔ ہو چکا کلک یا ٹائپ واپس نہیں ہوتا۔
 
 ## آواز سے خریداری
 
 ڈیمو میں Kaededive نے JB Hi-Fi پر گلابی Instax Mini 13 ڈھونڈا، تبصرے کھولے اور کہنے پر کیمرہ ٹوکری میں ڈال دیا۔ Linux پر GPT-6.3 Astra اور **Fast** کے ساتھ کام میں 73 سیکنڈ لگے۔ ویڈیو سے وقفے تراشے ہیں اور آواز اور موسیقی شامل کی ہے۔
 
-[![آواز سے خریداری · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![آواز سے خریداری · 33 s](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[**آواز سے خریداری · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**آواز سے خریداری · 33 s**](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![3:40 · 2048 → LibreOffice → Excalidraw → نیا ڈیسک ٹاپ وال پیپر](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![3:40 · 2048 → LibreOffice → Excalidraw → نیا ڈیسک ٹاپ وال پیپر](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[**3:40 · 2048 → LibreOffice → Excalidraw → نیا ڈیسک ٹاپ وال پیپر**](https://saadkamal.github.io/opensky/#stargazing)
+[**3:40 · 2048 → LibreOffice → Excalidraw → نیا ڈیسک ٹاپ وال پیپر**](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 ### Kaededive کی ونڈوز
 
@@ -111,7 +111,7 @@ Mac اور Windows میں آواز شامل ہے۔ وہاں آپ کی بات ع�
 
 **میں Kaededive سے کیا کہہ سکتا ہوں؟** “مجھے مائیک بند کرنے والا بٹن دکھاؤ۔”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -147,8 +147,8 @@ Mac اور Windows میں آواز شامل ہے۔ وہاں آپ کی بات ع�
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -175,7 +175,7 @@ Gemini Live اور MiniCPM Live خاموشی میں بھی مائیک اور ب�
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Kaededive](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[Kaededive](https://raffaalkauts.github.io/kaededive/inside-kaededive/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
@@ -196,7 +196,7 @@ Kaededive مفت ہے۔ مقامی احکامات اور ماڈلوں کے API �
 
 ## مسائل کا حل
 
-Mac اور Windows میں آواز شامل ہے۔ وہاں آپ کی بات عام طور پر آپ کے کمپیوٹر پر ہی متن بنتی ہے۔ لائیو گفتگو میں آپ کی آواز اسی AI تک جاتی ہے۔ **Turn speech into text on this computer** بند ہو تو ChatGPT بھی آپ کو براہِ راست سنتا ہے۔ Linux پر شروع میں یہ بند ہوتا ہے۔ بولنے سے پہلے **Settings → Voice** دیکھیں۔ مائیکروفون بند ہو تو **Settings → Access** کھولیں۔ [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Mac اور Windows میں آواز شامل ہے۔ وہاں آپ کی بات عام طور پر آپ کے کمپیوٹر پر ہی متن بنتی ہے۔ لائیو گفتگو میں آپ کی آواز اسی AI تک جاتی ہے۔ **Turn speech into text on this computer** بند ہو تو ChatGPT بھی آپ کو براہِ راست سنتا ہے۔ Linux پر شروع میں یہ بند ہوتا ہے۔ بولنے سے پہلے **Settings → Voice** دیکھیں۔ مائیکروفون بند ہو تو **Settings → Access** کھولیں۔ [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
 <a id="build-from-source"></a>
 
@@ -207,8 +207,8 @@ Mac اور Windows میں آواز شامل ہے۔ وہاں آپ کی بات ع�
 Node.js 24 اور npm استعمال کریں۔ Linux پر پہلے [ڈیسک ٹاپ اوزار](../linux.md) لگائیں۔
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -217,6 +217,6 @@ npm start
 
 ## تعاون اور لائسنس
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
 Kaededive MIT لائسنس کے تحت ایک آزاد منصوبہ ہے۔ اسے استعمال، تبدیل اور فورک کر سکتے ہیں۔ Kaededive اکاؤنٹ یا نجی سرور درکار نہیں۔ تیسرے فریق کے ماڈل اور خدمات کی اپنی شرائط ہیں۔ حقوقِ اشاعت 2026 سعد کمال اور Kaededive کے معاونین۔

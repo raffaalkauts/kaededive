@@ -223,14 +223,14 @@ test("README animations and play previews link to their own players", () => {
     const page = readFileSync(join(root, file), "utf8");
     assert.match(
       page,
-      /href="https:\/\/saadkamal\.github\.io\/opensky\/#demo"><img src="(?:docs|\.\.)\/demo\/opensky\.gif"/,
+      /href="https:\/\/raffaalkauts\.github\.io\/kaededive\/#demo"><img src="(?:docs|\.\.)\/demo\/kaededive\.gif"/,
       file,
     );
     for (const [demo, anchor] of [
       ["shopping", "demo"],
       ["stargazing", "stargazing"],
     ]) {
-      const link = `/demo/${demo}-preview.jpg)](https://saadkamal.github.io/opensky/#${anchor})`;
+      const link = `/demo/${demo}-preview.jpg)](https://raffaalkauts.github.io/kaededive/#${anchor})`;
       assert.ok(page.includes(link), file + " → " + demo);
     }
   }
@@ -240,7 +240,7 @@ test("translated READMEs keep installation, provider and support details current
   const downloads = (page) =>
     new Set(
       page.match(
-        /https:\/\/github\.com\/saadkamal\/opensky\/releases\/download\/[^)\s"]+/g,
+        /https:\/\/github\.com\/raffaalkauts\/kaededive\/releases\/download\/[^)\s"]+/g,
       ),
     );
   const expected = downloads(

@@ -1,17 +1,17 @@
 [← ภาษา](README.md) · ไทย · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — ทางเลือกโอเพนซอร์สที่ดีที่สุดแทน OpenAI Skydive
 
 **Kaededive เป็นผู้ช่วย AI ฟรีสำหรับ macOS, Windows และ Linux** สั่งด้วยเสียงหรือพิมพ์ข้อความให้เปิดแอป คลิกปุ่ม และพิมพ์ในหน้าต่างต่าง ๆ ได้ ใช้ [ChatGPT](#connections) ผ่าน Codex หรือเลือก [Gemini Live](#connections) หากต้องการทำงานแบบออฟไลน์ ให้ใช้ [Ollama](#local) และ [Whisper](#local)
 
-**[ดาวน์โหลด](#download)** · [ซื้อของด้วยเสียง · 33 วินาที](https://saadkamal.github.io/opensky/#demo) · [เริ่มต้นใช้งาน](#quick-start) · [เปรียบเทียบ Kaededive กับ OpenAI Skydive](#compare)
+**[ดาวน์โหลด](#download)** · [ซื้อของด้วยเสียง · 33 วินาที](https://raffaalkauts.github.io/kaededive/#demo) · [เริ่มต้นใช้งาน](#quick-start) · [เปรียบเทียบ Kaededive กับ OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="ซื้อของด้วยเสียง · 33 วินาที"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="ซื้อของด้วยเสียง · 33 วินาที"></a>
 </p>
 
 **“ช่วยเปิดรีวิวให้ดูหน่อยได้ไหม”** Kaededive พบรีวิวเดียวในหน้ากล้องสีชมพู และชี้ให้เห็นว่าเป็นรีวิวของรุ่นสีขาว
@@ -22,15 +22,15 @@
 
 ## ดาวน์โหลด
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 ดูการอัปเดตได้จากถาดระบบหรือที่ **Settings → More → Updates** Kaededive จะดึงเวอร์ชันใหม่จาก GitHub วันละครั้ง และติดตั้งเมื่อคุณปิดโปรแกรม ส่วนไฟล์ `tar.gz` ต้องอัปเดตเอง
 
 | OS | ดาวน์โหลด | ติดตั้ง |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | เปิดไฟล์ DMG แล้วลาก Kaededive ไปที่ **Applications** |
-| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | เรียกใช้ตัวติดตั้ง ถ้าใช้ ZIP ให้แตกไฟล์ทั้งโฟลเดอร์แล้วเปิด `Kaededive.exe` |
-| Linux · x64 · 0.9.12 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | สำหรับ AppImage ให้รัน `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · ติดตั้ง[เครื่องมือเดสก์ท็อป](../linux.md) แตกไฟล์ แล้วเรียกใช้ `./opensky` |
+| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | เปิดไฟล์ DMG แล้วลาก Kaededive ไปที่ **Applications** |
+| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | เรียกใช้ตัวติดตั้ง ถ้าใช้ ZIP ให้แตกไฟล์ทั้งโฟลเดอร์แล้วเปิด `Kaededive.exe` |
+| Linux · x64 · 0.9.12 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | สำหรับ AppImage ให้รัน `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · ติดตั้ง[เครื่องมือเดสก์ท็อป](../linux.md) แตกไฟล์ แล้วเรียกใช้ `./kaededive` |
 
 ไฟล์ดาวน์โหลด Mac และ Windows มีลายเซ็นดิจิทัล และ Apple รับรองแอปกับอิมเมจดิสก์ Mac แล้ว เมื่อใช้ Omarchy / Hyprland ให้เปิดใช้งานเพียงจอเดียว ส่วน X11 ใช้ `xdotool`
 
@@ -38,13 +38,13 @@
 
 ## ซื้อของด้วยเสียง
 
-ผมให้ Kaededive ค้นหากล้อง Instax Mini 13 สีชมพูที่ JB Hi-Fi เปิดหน้ารีวิว แล้วใส่กล้องในรถเข็นก่อนหยุด วิดีโอพร้อมคำบรรยายยาว 33 วินาที ส่วนการใช้งานจริงบน Linux กับ ChatGPT และ GPT-6.3 Astra **Fast** ใช้ 73 วินาที ผมตัดช่วงรอออกบางส่วนและเพิ่มเสียงบรรยายสังเคราะห์กับเพลง [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+ผมให้ Kaededive ค้นหากล้อง Instax Mini 13 สีชมพูที่ JB Hi-Fi เปิดหน้ารีวิว แล้วใส่กล้องในรถเข็นก่อนหยุด วิดีโอพร้อมคำบรรยายยาว 33 วินาที ส่วนการใช้งานจริงบน Linux กับ ChatGPT และ GPT-6.3 Astra **Fast** ใช้ 73 วินาที ผมตัดช่วงรอออกบางส่วนและเพิ่มเสียงบรรยายสังเคราะห์กับเพลง [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![ซื้อของด้วยเสียง](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![ซื้อของด้วยเสียง](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[![เดโมเดสก์ท็อป · 3 นาที 40 วินาที · 2048 → LibreOffice → Excalidraw → ภาพพื้นหลัง](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![เดโมเดสก์ท็อป · 3 นาที 40 วินาที · 2048 → LibreOffice → Excalidraw → ภาพพื้นหลัง](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[เดโมเดสก์ท็อป · 3 นาที 40 วินาที · 2048 → LibreOffice → Excalidraw → ภาพพื้นหลัง](https://saadkamal.github.io/opensky/#stargazing)
+[เดโมเดสก์ท็อป · 3 นาที 40 วินาที · 2048 → LibreOffice → Excalidraw → ภาพพื้นหลัง](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -59,7 +59,7 @@
 Mac และ Windows มีระบบเสียงมาให้แล้ว โดยปกติเสียงพูดจะถูกแปลงเป็นข้อความบนคอมพิวเตอร์ของคุณ ในการสนทนาสด เสียงของคุณจะถูกส่งไปยัง AI นั้น ChatGPT ก็ได้ยินคุณโดยตรงเช่นกันเมื่อปิด **Turn speech into text on this computer** ซึ่งบน Linux จะปิดอยู่ตอนเริ่มต้น ดูที่ **Settings → Voice** ก่อนพูด หากไมโครโฟนปิดอยู่ ให้เปิด **Settings → Access**
 
 > [!IMPORTANT]
-> กด **Stop** ในแถบหรือถาดระบบเพื่อจบเซสชัน ถ้าแป้นลัดส่วนกลางทำงาน กด <kbd>Esc</kbd> เพื่อหยุด และกดซ้ำภายในหนึ่งวินาทีเพื่อซ่อนแถบ สำหรับ Hyprland ตั้ง `opensky --stop` ไว้กับ <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> ได้ **Gemini Live และ MiniCPM Live แชร์ไมค์และจอหลักต่อแม้ไม่มีเสียงพูด** MiniCPM ประมวลผลบนเครื่อง หากเปิด **Start listening when Kaededive opens** จะเริ่มแชร์ตั้งแต่เปิดแอป ปิดหน้าต่างส่วนตัวและเฝ้าดูแต่ละการกระทำ ปุ่มหยุดย้อนการคลิกหรือกดแป้นที่เกิดไปแล้วไม่ได้
+> กด **Stop** ในแถบหรือถาดระบบเพื่อจบเซสชัน ถ้าแป้นลัดส่วนกลางทำงาน กด <kbd>Esc</kbd> เพื่อหยุด และกดซ้ำภายในหนึ่งวินาทีเพื่อซ่อนแถบ สำหรับ Hyprland ตั้ง `kaededive --stop` ไว้กับ <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> ได้ **Gemini Live และ MiniCPM Live แชร์ไมค์และจอหลักต่อแม้ไม่มีเสียงพูด** MiniCPM ประมวลผลบนเครื่อง หากเปิด **Start listening when Kaededive opens** จะเริ่มแชร์ตั้งแต่เปิดแอป ปิดหน้าต่างส่วนตัวและเฝ้าดูแต่ละการกระทำ ปุ่มหยุดย้อนการคลิกหรือกดแป้นที่เกิดไปแล้วไม่ได้
 
 [Kaededive · Security](../../SECURITY.md)
 
@@ -95,7 +95,7 @@ Mac และ Windows มีระบบเสียงมาให้แล้�
 
 **ขอให้ Kaededive ทำอะไรได้บ้าง** “ชี้ปุ่มปิดไมค์ให้หน่อย”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -131,8 +131,8 @@ Mac และ Windows มีระบบเสียงมาให้แล้�
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -141,7 +141,7 @@ npm run opensky -- whisper
 
 ## ความเร็วในการตอบสนอง
 
-ผมเขียนถึงวิธีที่แอปเลือกจังหวะจับภาพหน้าจอ เหตุที่หลายโมเดลชี้ช่องทำเครื่องหมายเดียวกันพลาด และสิ่งที่ได้จากการทดสอบเสียงและวิดีโอสด [บทความด้านเทคนิค](https://saadkamal.github.io/opensky/inside-opensky/)
+ผมเขียนถึงวิธีที่แอปเลือกจังหวะจับภาพหน้าจอ เหตุที่หลายโมเดลชี้ช่องทำเครื่องหมายเดียวกันพลาด และสิ่งที่ได้จากการทดสอบเสียงและวิดีโอสด [บทความด้านเทคนิค](https://raffaalkauts.github.io/kaededive/inside-kaededive/)
 
 Skydive รับฟังและดูหน้าจอได้ระหว่างทำงาน ผมไม่พบ OpenAI API สาธารณะที่ให้เซสชันเดสก์ท็อปเต็มรูปแบบ Gemini Live รับข้อมูลขณะทำงานได้ แต่ภาพจำกัดหนึ่งเฟรมต่อวินาที Kaededive ตรวจสอบคำสั่งในตัวก่อนและจับภาพเท่าที่จำเป็น
 
@@ -190,9 +190,9 @@ Kaededive ใช้ฟรี คำสั่งในตัวและโมเ
 
 ## การแก้ปัญหา
 
-Mac และ Windows มีระบบเสียงมาให้แล้ว โดยปกติเสียงพูดจะถูกแปลงเป็นข้อความบนคอมพิวเตอร์ของคุณ ในการสนทนาสด เสียงของคุณจะถูกส่งไปยัง AI นั้น ChatGPT ก็ได้ยินคุณโดยตรงเช่นกันเมื่อปิด **Turn speech into text on this computer** ซึ่งบน Linux จะปิดอยู่ตอนเริ่มต้น ดูที่ **Settings → Voice** ก่อนพูด หากไมโครโฟนปิดอยู่ ให้เปิด **Settings → Access** [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Mac และ Windows มีระบบเสียงมาให้แล้ว โดยปกติเสียงพูดจะถูกแปลงเป็นข้อความบนคอมพิวเตอร์ของคุณ ในการสนทนาสด เสียงของคุณจะถูกส่งไปยัง AI นั้น ChatGPT ก็ได้ยินคุณโดยตรงเช่นกันเมื่อปิด **Turn speech into text on this computer** ซึ่งบน Linux จะปิดอยู่ตอนเริ่มต้น ดูที่ **Settings → Voice** ก่อนพูด หากไมโครโฟนปิดอยู่ ให้เปิด **Settings → Access** [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`kaededive.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -203,8 +203,8 @@ Mac และ Windows มีระบบเสียงมาให้แล้�
 ใช้ Node.js 24 และ npm บน Linux ให้ลง[เครื่องมือเดสก์ท็อป](../linux.md) ก่อน
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```

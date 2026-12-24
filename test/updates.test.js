@@ -96,7 +96,7 @@ function fixture(answers, overrides = {}) {
     request: async (url) => {
       assert.match(
         url,
-        /^https:\/\/api.github.com\/repos\/raffaalkauts\/opensky\/releases\?/,
+        /^https:\/\/api.github.com\/repos\/raffaalkauts\/kaededive\/releases\?/,
       );
       return Response.json([mac]);
     },
@@ -121,7 +121,7 @@ test("download and restart are separate user choices", async () => {
   assert.equal(engine.autoDownload, false);
   assert.ok(
     events.includes(
-      "https://github.com/raffaalkauts/opensky/releases/download/v0.10.1/",
+      "https://github.com/raffaalkauts/kaededive/releases/download/v0.10.1/",
     ),
   );
   assert.ok(!events.includes("install"));
@@ -170,7 +170,7 @@ test("a source build only opens the official release page", async () => {
   await client.check();
   assert.equal(
     target,
-    "https://github.com/raffaalkauts/opensky/releases/tag/v0.10.1",
+    "https://github.com/raffaalkauts/kaededive/releases/tag/v0.10.1",
   );
   assert.deepEqual(events, ["View release"]);
 });
@@ -186,7 +186,7 @@ async function daily(answers = [], overrides = {}) {
   return { ...all, offers };
 }
 const address =
-  "https://github.com/raffaalkauts/opensky/releases/download/v0.10.1/";
+  "https://github.com/raffaalkauts/kaededive/releases/download/v0.10.1/";
 test("a daily check downloads quietly and then offers a restart", async () => {
   const shown = [];
   const { client, events, engine, offers } = await daily([], {
@@ -240,7 +240,7 @@ test("a copy that can’t replace itself gets a link and no download", async () 
   await client.page();
   assert.equal(
     opened,
-    "https://github.com/raffaalkauts/opensky/releases/tag/v0.10.1",
+    "https://github.com/raffaalkauts/kaededive/releases/tag/v0.10.1",
   );
 });
 test("Check now on a packaged copy that can’t install offers only the release page", async () => {
@@ -255,7 +255,7 @@ test("Check now on a packaged copy that can’t install offers only the release 
   await client.check();
   assert.deepEqual(events, ["View release", "View release"]);
   assert.deepEqual(opened, [
-    "https://github.com/raffaalkauts/opensky/releases/tag/v0.10.1",
+    "https://github.com/raffaalkauts/kaededive/releases/tag/v0.10.1",
   ]);
   assert.equal(client.ready, undefined);
 });

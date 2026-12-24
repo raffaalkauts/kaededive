@@ -61,7 +61,7 @@ On Windows, the CLI reports “Windows security software blocked screen capture.
 
 ## Approve clicks and typing
 
-The app asks before a model-proposed click, typing, or a key that can change something, as described in [How Kaededive checks a target](commands.md#how-opensky-checks-a-target). The CLI applies the same rule to each batch before any step runs. Built-in commands such as `scroll down` and marks such as labels don't ask.
+The app asks before a model-proposed click, typing, or a key that can change something, as described in [How Kaededive checks a target](commands.md#how-kaededive-checks-a-target). The CLI applies the same rule to each batch before any step runs. Built-in commands such as `scroll down` and marks such as labels don't ask.
 
 The CLI asks on its controlling terminal, `/dev/tty`, and never reads the answer from stdin. It lists every step in the batch, including any text to type, and shows a four-digit code. Quoted text shows hidden characters as escapes. For example, a line separator appears as `\u2028` and a literal backslash before those letters appears as `\\u2028`. This changes only the preview.
 

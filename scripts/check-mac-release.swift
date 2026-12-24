@@ -4,7 +4,7 @@ import CoreGraphics
 
 func trusted(_ env: [String: String]) -> Bool {
     env["GITHUB_ACTIONS"] == "true" && env["RUNNER_OS"] == "macOS" &&
-    env["GITHUB_REPOSITORY"] == "raffaalkauts/opensky" && env["RUNNER_ENVIRONMENT"] == "github-hosted" &&
+    env["GITHUB_REPOSITORY"] == "raffaalkauts/kaededive" && env["RUNNER_ENVIRONMENT"] == "github-hosted" &&
     ["release", "workflow_dispatch"].contains(env["GITHUB_EVENT_NAME"] ?? "")
 }
 
@@ -25,7 +25,7 @@ func setupID(_ windows: [NSDictionary], pid: pid_t) -> UInt32? {
 
 #if FIXTURE
 var hosted = ["GITHUB_ACTIONS": "true", "RUNNER_OS": "macOS",
-              "GITHUB_REPOSITORY": "raffaalkauts/opensky", "RUNNER_ENVIRONMENT": "github-hosted",
+              "GITHUB_REPOSITORY": "raffaalkauts/kaededive", "RUNNER_ENVIRONMENT": "github-hosted",
               "GITHUB_EVENT_NAME": "release"]
 precondition(trusted(hosted))
 hosted["GITHUB_EVENT_NAME"] = "workflow_dispatch"

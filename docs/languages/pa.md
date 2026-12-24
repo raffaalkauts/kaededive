@@ -1,17 +1,17 @@
 [← ਭਾਸ਼ਾਵਾਂ](README.md) · ਪੰਜਾਬੀ · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — OpenAI Skydive ਦਾ ਸਭ ਤੋਂ ਵਧੀਆ ਓਪਨ ਸੋਰਸ ਬਦਲ
 
 **Kaededive macOS, Windows ਅਤੇ Linux ਲਈ ਇੱਕ ਮੁਫ਼ਤ AI ਡੈਸਕਟਾਪ ਸਹਾਇਕ ਹੈ।** ਇਸ ਨੂੰ ਬੋਲ ਕੇ ਜਾਂ ਲਿਖ ਕੇ ਐਪਾਂ ਖੋਲ੍ਹਣ, ਵੱਖ-ਵੱਖ ਵਿੰਡੋਆਂ ਵਿੱਚ ਕਲਿੱਕ ਕਰਨ ਅਤੇ ਟਾਈਪ ਕਰਨ ਲਈ ਕਹੋ। Codex ਰਾਹੀਂ [ChatGPT](#connections) ਵਰਤੋ ਜਾਂ [Gemini Live](#connections) ਚੁਣੋ। ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਕੰਮ ਕਰਨ ਲਈ [Ollama](#local) ਅਤੇ [Whisper](#local) ਵਰਤੋ।
 
-**[ਡਾਊਨਲੋਡ](#download)** · [ਬੋਲ ਕੇ ਖ਼ਰੀਦਦਾਰੀ · 33 s](https://saadkamal.github.io/opensky/#demo) · [ਛੇਤੀ ਸ਼ੁਰੂ ਕਰੋ](#quick-start) · [Kaededive ਅਤੇ OpenAI Skydive ਦੀ ਤੁਲਨਾ](#compare)
+**[ਡਾਊਨਲੋਡ](#download)** · [ਬੋਲ ਕੇ ਖ਼ਰੀਦਦਾਰੀ · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [ਛੇਤੀ ਸ਼ੁਰੂ ਕਰੋ](#quick-start) · [Kaededive ਅਤੇ OpenAI Skydive ਦੀ ਤੁਲਨਾ](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="ਬੋਲ ਕੇ ਖ਼ਰੀਦਦਾਰੀ · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="ਬੋਲ ਕੇ ਖ਼ਰੀਦਦਾਰੀ · 33 s"></a>
 </p>
 
 **“ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਰਿਵਿਊ ਦਿਖਾ ਸਕਦੇ ਹੋ?”** ਗੁਲਾਬੀ ਕੈਮਰੇ ਦੇ ਪੰਨੇ ਉੱਤੇ ਇੱਕੋ ਰਿਵਿਊ ਹੈ। Kaededive ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਚਿੱਟੇ ਮਾਡਲ ਬਾਰੇ ਹੈ।
@@ -22,15 +22,15 @@
 
 ## ਡਾਊਨਲੋਡ
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 ਟ੍ਰੇ ਤੋਂ ਜਾਂ **Settings → More → Updates** ਵਿੱਚ ਅੱਪਡੇਟ ਲੱਭੋ। Kaededive ਦਿਨ ਵਿੱਚ ਇੱਕ ਵਾਰ GitHub ਤੋਂ ਨਵੇਂ ਸੰਸਕਰਣ ਲਿਆਉਂਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਬੰਦ ਕਰਨ ’ਤੇ ਇੰਸਟਾਲ ਕਰਦਾ ਹੈ। `tar.gz` ਨੂੰ ਖੁਦ ਅੱਪਡੇਟ ਕਰੋ।
 
 | OS | ਡਾਊਨਲੋਡ | ਇੰਸਟਾਲ ਕਰੋ |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | DMG ਖੋਲ੍ਹ ਕੇ Kaededive ਨੂੰ **Applications** ਫੋਲਡਰ ਵਿੱਚ ਖਿੱਚੋ। |
-| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | ਇੰਸਟਾਲਰ ਚਲਾਓ। ZIP ਹੋਵੇ ਤਾਂ ਪੂਰਾ ਫੋਲਡਰ ਕੱਢ ਕੇ `Kaededive.exe` ਚਲਾਓ। |
-| Linux · x64 · 0.9.12 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | AppImage ਲਈ `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · [ਡੈਸਕਟਾਪ ਟੂਲ](../linux.md) ਇੰਸਟਾਲ ਕਰੋ, ਆਰਕਾਈਵ ਕੱਢੋ ਅਤੇ `./opensky` ਚਲਾਓ। |
+| macOS · Apple Silicon · 0.9.12 | [DMG](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | DMG ਖੋਲ੍ਹ ਕੇ Kaededive ਨੂੰ **Applications** ਫੋਲਡਰ ਵਿੱਚ ਖਿੱਚੋ। |
+| Windows · x64 · 0.9.12 | [Setup EXE](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | ਇੰਸਟਾਲਰ ਚਲਾਓ। ZIP ਹੋਵੇ ਤਾਂ ਪੂਰਾ ਫੋਲਡਰ ਕੱਢ ਕੇ `Kaededive.exe` ਚਲਾਓ। |
+| Linux · x64 · 0.9.12 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | AppImage ਲਈ `chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** · [ਡੈਸਕਟਾਪ ਟੂਲ](../linux.md) ਇੰਸਟਾਲ ਕਰੋ, ਆਰਕਾਈਵ ਕੱਢੋ ਅਤੇ `./kaededive` ਚਲਾਓ। |
 
 Mac ਅਤੇ Windows ਦੇ ਡਾਊਨਲੋਡ ਡਿਜ਼ਿਟਲ ਤੌਰ ਉੱਤੇ ਦਸਤਖ਼ਤ ਕੀਤੇ ਹੋਏ ਹਨ। Apple ਨੇ Mac ਐਪ ਅਤੇ ਡਿਸਕ ਇਮੇਜ ਨੂੰ ਨੋਟਰੀ ਪ੍ਰਮਾਣਿਤ ਕੀਤਾ ਹੈ। Omarchy / Hyprland ਵਿੱਚ ਸਿਰਫ਼ ਇੱਕ ਡਿਸਪਲੇਅ ਚਾਲੂ ਰੱਖੋ। X11 ਵਿੱਚ `xdotool` ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।
 
@@ -38,13 +38,13 @@ Mac ਅਤੇ Windows ਦੇ ਡਾਊਨਲੋਡ ਡਿਜ਼ਿਟਲ ਤੌ�
 
 ## ਬੋਲ ਕੇ ਖ਼ਰੀਦਦਾਰੀ
 
-ਮੈਂ Kaededive ਨੂੰ JB Hi-Fi ਉੱਤੇ ਗੁਲਾਬੀ Instax Mini 13 ਲੱਭਣ, ਸਮੀਖਿਆਵਾਂ ਖੋਲ੍ਹਣ ਅਤੇ ਕੈਮਰਾ ਕਾਰਟ ਵਿੱਚ ਪਾਉਣ ਲਈ ਕਿਹਾ। ਕੰਮ ਖ਼ਰੀਦਣ ਤੋਂ ਪਹਿਲਾਂ ਰੁਕਿਆ। ਕੈਪਸ਼ਨ ਵਾਲਾ ਵੀਡੀਓ 33 ਸਕਿੰਟ ਦਾ ਹੈ। Linux ਉੱਤੇ ChatGPT ਅਤੇ GPT-6.3 Astra **Fast** ਨਾਲ ਕੰਮ ਨੂੰ 73 ਸਕਿੰਟ ਲੱਗੇ। ਮੈਂ ਵੀਡੀਓ ਵਿੱਚ ਉਡੀਕ ਘਟਾਈ ਅਤੇ ਬਣਾਵਟੀ ਆਵਾਜ਼ ਤੇ ਸੰਗੀਤ ਜੋੜਿਆ। [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+ਮੈਂ Kaededive ਨੂੰ JB Hi-Fi ਉੱਤੇ ਗੁਲਾਬੀ Instax Mini 13 ਲੱਭਣ, ਸਮੀਖਿਆਵਾਂ ਖੋਲ੍ਹਣ ਅਤੇ ਕੈਮਰਾ ਕਾਰਟ ਵਿੱਚ ਪਾਉਣ ਲਈ ਕਿਹਾ। ਕੰਮ ਖ਼ਰੀਦਣ ਤੋਂ ਪਹਿਲਾਂ ਰੁਕਿਆ। ਕੈਪਸ਼ਨ ਵਾਲਾ ਵੀਡੀਓ 33 ਸਕਿੰਟ ਦਾ ਹੈ। Linux ਉੱਤੇ ChatGPT ਅਤੇ GPT-6.3 Astra **Fast** ਨਾਲ ਕੰਮ ਨੂੰ 73 ਸਕਿੰਟ ਲੱਗੇ। ਮੈਂ ਵੀਡੀਓ ਵਿੱਚ ਉਡੀਕ ਘਟਾਈ ਅਤੇ ਬਣਾਵਟੀ ਆਵਾਜ਼ ਤੇ ਸੰਗੀਤ ਜੋੜਿਆ। [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![ਬੋਲ ਕੇ ਖ਼ਰੀਦਦਾਰੀ](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![ਬੋਲ ਕੇ ਖ਼ਰੀਦਦਾਰੀ](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[![ਡੈਸਕਟਾਪ ਡੈਮੋ · 3 ਮਿੰਟ 40 ਸਕਿੰਟ · 2048 → LibreOffice → Excalidraw → ਵਾਲਪੇਪਰ](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![ਡੈਸਕਟਾਪ ਡੈਮੋ · 3 ਮਿੰਟ 40 ਸਕਿੰਟ · 2048 → LibreOffice → Excalidraw → ਵਾਲਪੇਪਰ](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[ਡੈਸਕਟਾਪ ਡੈਮੋ · 3 ਮਿੰਟ 40 ਸਕਿੰਟ · 2048 → LibreOffice → Excalidraw → ਵਾਲਪੇਪਰ](https://saadkamal.github.io/opensky/#stargazing)
+[ਡੈਸਕਟਾਪ ਡੈਮੋ · 3 ਮਿੰਟ 40 ਸਕਿੰਟ · 2048 → LibreOffice → Excalidraw → ਵਾਲਪੇਪਰ](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -59,7 +59,7 @@ Mac ਅਤੇ Windows ਦੇ ਡਾਊਨਲੋਡ ਡਿਜ਼ਿਟਲ ਤੌ�
 Mac ਅਤੇ Windows ਉੱਤੇ ਆਵਾਜ਼ ਸ਼ਾਮਲ ਹੈ। ਉੱਥੇ ਤੁਹਾਡੀ ਗੱਲ ਆਮ ਤੌਰ ’ਤੇ ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਉੱਤੇ ਹੀ ਲਿਖਤ ਬਣਦੀ ਹੈ। ਲਾਈਵ ਗੱਲਬਾਤ ਵਿੱਚ ਤੁਹਾਡੀ ਆਵਾਜ਼ ਉਸ AI ਕੋਲ ਜਾਂਦੀ ਹੈ। **Turn speech into text on this computer** ਬੰਦ ਹੋਵੇ ਤਾਂ ChatGPT ਵੀ ਤੁਹਾਨੂੰ ਸਿੱਧਾ ਸੁਣਦਾ ਹੈ। Linux ਉੱਤੇ ਸ਼ੁਰੂ ਵਿੱਚ ਇਹ ਬੰਦ ਹੁੰਦਾ ਹੈ। ਬੋਲਣ ਤੋਂ ਪਹਿਲਾਂ **Settings → Voice** ਦੇਖੋ। ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਬੰਦ ਹੋਵੇ ਤਾਂ **Settings → Access** ਖੋਲ੍ਹੋ।
 
 > [!IMPORTANT]
-> ਬਾਰ ਜਾਂ ਟਰੇ ਵਿੱਚ **Stop** ਸੈਸ਼ਨ ਮੁਕਾਉਂਦਾ ਹੈ। ਗਲੋਬਲ ਸ਼ਾਰਟਕੱਟ ਚੱਲਦਾ ਹੋਵੇ ਤਾਂ <kbd>Esc</kbd> ਕੰਮ ਰੋਕਦਾ ਹੈ, ਇੱਕ ਸਕਿੰਟ ਵਿੱਚ ਫੇਰ ਦਬਾਉਣ ਨਾਲ ਬਾਰ ਲੁਕਦਾ ਹੈ। Hyprland ਵਿੱਚ <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> ਨਾਲ `opensky --stop` ਜੋੜ ਸਕਦੇ ਹੋ। **Gemini Live ਅਤੇ MiniCPM Live ਚੁੱਪ ਵੇਲੇ ਵੀ ਮਾਈਕ ਅਤੇ ਮੁੱਖ ਸਕ੍ਰੀਨ ਸਾਂਝੀ ਕਰਦੇ ਹਨ।** MiniCPM ਇਸੇ ਕੰਪਿਊਟਰ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ। **Start listening when Kaededive opens** ਚਾਲੂ ਹੋਵੇ ਤਾਂ ਐਪ ਖੁੱਲ੍ਹਦੇ ਹੀ ਸਾਂਝਾ ਕਰਨਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਨਿੱਜੀ ਵਿੰਡੋ ਬੰਦ ਰੱਖੋ ਅਤੇ ਕੰਮ ਦੇਖੋ। **Stop** ਪਹਿਲਾਂ ਹੋ ਚੁੱਕੀ ਕਾਰਵਾਈ ਵਾਪਸ ਨਹੀਂ ਲੈਂਦਾ।
+> ਬਾਰ ਜਾਂ ਟਰੇ ਵਿੱਚ **Stop** ਸੈਸ਼ਨ ਮੁਕਾਉਂਦਾ ਹੈ। ਗਲੋਬਲ ਸ਼ਾਰਟਕੱਟ ਚੱਲਦਾ ਹੋਵੇ ਤਾਂ <kbd>Esc</kbd> ਕੰਮ ਰੋਕਦਾ ਹੈ, ਇੱਕ ਸਕਿੰਟ ਵਿੱਚ ਫੇਰ ਦਬਾਉਣ ਨਾਲ ਬਾਰ ਲੁਕਦਾ ਹੈ। Hyprland ਵਿੱਚ <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> ਨਾਲ `kaededive --stop` ਜੋੜ ਸਕਦੇ ਹੋ। **Gemini Live ਅਤੇ MiniCPM Live ਚੁੱਪ ਵੇਲੇ ਵੀ ਮਾਈਕ ਅਤੇ ਮੁੱਖ ਸਕ੍ਰੀਨ ਸਾਂਝੀ ਕਰਦੇ ਹਨ।** MiniCPM ਇਸੇ ਕੰਪਿਊਟਰ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ। **Start listening when Kaededive opens** ਚਾਲੂ ਹੋਵੇ ਤਾਂ ਐਪ ਖੁੱਲ੍ਹਦੇ ਹੀ ਸਾਂਝਾ ਕਰਨਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਨਿੱਜੀ ਵਿੰਡੋ ਬੰਦ ਰੱਖੋ ਅਤੇ ਕੰਮ ਦੇਖੋ। **Stop** ਪਹਿਲਾਂ ਹੋ ਚੁੱਕੀ ਕਾਰਵਾਈ ਵਾਪਸ ਨਹੀਂ ਲੈਂਦਾ।
 
 [Kaededive · Security](../../SECURITY.md)
 
@@ -95,7 +95,7 @@ Mac ਅਤੇ Windows ਉੱਤੇ ਆਵਾਜ਼ ਸ਼ਾਮਲ ਹੈ। ਉ
 
 **ਮੈਂ Kaededive ਨੂੰ ਕੀ ਕਹਿ ਸਕਦਾ ਹਾਂ?** “ਮਾਈਕ ਬੰਦ ਕਰਨ ਵਾਲਾ ਬਟਨ ਦਿਖਾਓ।”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -131,8 +131,8 @@ Mac ਅਤੇ Windows ਉੱਤੇ ਆਵਾਜ਼ ਸ਼ਾਮਲ ਹੈ। ਉ
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -141,7 +141,7 @@ npm run opensky -- whisper
 
 ## ਜਵਾਬ ਦੀ ਰਫ਼ਤਾਰ
 
-ਮੈਂ ਲਿਖਿਆ ਹੈ ਕਿ ਐਪ ਸਕ੍ਰੀਨ ਦੀ ਤਸਵੀਰ ਕਦੋਂ ਲੈਂਦੀ ਹੈ, ਕਈ ਮਾਡਲਾਂ ਤੋਂ ਇੱਕੋ ਚੈੱਕਬਾਕਸ ਕਿਉਂ ਖੁੰਝਿਆ ਅਤੇ ਲਾਈਵ ਆਡੀਓ ਤੇ ਵੀਡੀਓ ਜਾਂਚਣ ਤੋਂ ਕੀ ਪਤਾ ਲੱਗਿਆ। [ਤਕਨੀਕੀ ਲੇਖ](https://saadkamal.github.io/opensky/inside-opensky/)
+ਮੈਂ ਲਿਖਿਆ ਹੈ ਕਿ ਐਪ ਸਕ੍ਰੀਨ ਦੀ ਤਸਵੀਰ ਕਦੋਂ ਲੈਂਦੀ ਹੈ, ਕਈ ਮਾਡਲਾਂ ਤੋਂ ਇੱਕੋ ਚੈੱਕਬਾਕਸ ਕਿਉਂ ਖੁੰਝਿਆ ਅਤੇ ਲਾਈਵ ਆਡੀਓ ਤੇ ਵੀਡੀਓ ਜਾਂਚਣ ਤੋਂ ਕੀ ਪਤਾ ਲੱਗਿਆ। [ਤਕਨੀਕੀ ਲੇਖ](https://raffaalkauts.github.io/kaededive/inside-kaededive/)
 
 Skydive ਕੰਮ ਵੇਲੇ ਵੀ ਦੇਖਦਾ ਤੇ ਸੁਣਦਾ ਹੈ। ਮੈਨੂੰ ਪੂਰੇ ਡੈਸਕਟਾਪ ਸੈਸ਼ਨ ਲਈ OpenAI ਦਾ ਜਨਤਕ API ਨਹੀਂ ਮਿਲਿਆ। Gemini Live ਕੰਮ ਦੌਰਾਨ ਅੱਪਡੇਟ ਲੈਂਦਾ ਹੈ ਪਰ ਵੀਡੀਓ ਇੱਕ ਫਰੇਮ ਪ੍ਰਤੀ ਸਕਿੰਟ ਤੱਕ ਹੈ। Kaededive ਪਹਿਲਾਂ ਅੰਦਰੂਨੀ ਕਮਾਂਡ ਲੱਭਦੀ ਹੈ ਤੇ ਲੋੜ ਪਏ ਤਾਂ ਸਕ੍ਰੀਨ ਲੈਂਦੀ ਹੈ।
 
@@ -190,9 +190,9 @@ Kaededive ਮੁਫ਼ਤ ਹੈ। ਅੰਦਰੂਨੀ ਕਮਾਂਡਾਂ 
 
 ## ਸਮੱਸਿਆ ਹੱਲ ਕਰੋ
 
-Mac ਅਤੇ Windows ਉੱਤੇ ਆਵਾਜ਼ ਸ਼ਾਮਲ ਹੈ। ਉੱਥੇ ਤੁਹਾਡੀ ਗੱਲ ਆਮ ਤੌਰ ’ਤੇ ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਉੱਤੇ ਹੀ ਲਿਖਤ ਬਣਦੀ ਹੈ। ਲਾਈਵ ਗੱਲਬਾਤ ਵਿੱਚ ਤੁਹਾਡੀ ਆਵਾਜ਼ ਉਸ AI ਕੋਲ ਜਾਂਦੀ ਹੈ। **Turn speech into text on this computer** ਬੰਦ ਹੋਵੇ ਤਾਂ ChatGPT ਵੀ ਤੁਹਾਨੂੰ ਸਿੱਧਾ ਸੁਣਦਾ ਹੈ। Linux ਉੱਤੇ ਸ਼ੁਰੂ ਵਿੱਚ ਇਹ ਬੰਦ ਹੁੰਦਾ ਹੈ। ਬੋਲਣ ਤੋਂ ਪਹਿਲਾਂ **Settings → Voice** ਦੇਖੋ। ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਬੰਦ ਹੋਵੇ ਤਾਂ **Settings → Access** ਖੋਲ੍ਹੋ। [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Mac ਅਤੇ Windows ਉੱਤੇ ਆਵਾਜ਼ ਸ਼ਾਮਲ ਹੈ। ਉੱਥੇ ਤੁਹਾਡੀ ਗੱਲ ਆਮ ਤੌਰ ’ਤੇ ਤੁਹਾਡੇ ਕੰਪਿਊਟਰ ਉੱਤੇ ਹੀ ਲਿਖਤ ਬਣਦੀ ਹੈ। ਲਾਈਵ ਗੱਲਬਾਤ ਵਿੱਚ ਤੁਹਾਡੀ ਆਵਾਜ਼ ਉਸ AI ਕੋਲ ਜਾਂਦੀ ਹੈ। **Turn speech into text on this computer** ਬੰਦ ਹੋਵੇ ਤਾਂ ChatGPT ਵੀ ਤੁਹਾਨੂੰ ਸਿੱਧਾ ਸੁਣਦਾ ਹੈ। Linux ਉੱਤੇ ਸ਼ੁਰੂ ਵਿੱਚ ਇਹ ਬੰਦ ਹੁੰਦਾ ਹੈ। ਬੋਲਣ ਤੋਂ ਪਹਿਲਾਂ **Settings → Voice** ਦੇਖੋ। ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਬੰਦ ਹੋਵੇ ਤਾਂ **Settings → Access** ਖੋਲ੍ਹੋ। [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`kaededive.lua`](../../packaging/omarchy/kaededive.lua) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -203,8 +203,8 @@ Codex ਵਿੱਚ [GPT-6.3 Astra](https://developers.openai.com/api/docs/models
 Node.js 24 ਅਤੇ npm ਵਰਤੋ। Linux ਉੱਤੇ ਪਹਿਲਾਂ [ਡੈਸਕਟਾਪ ਟੂਲ](../linux.md) ਇੰਸਟਾਲ ਕਰੋ।
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```

@@ -4,7 +4,7 @@
 
 **A changing screen.** In eight tests with Gemini Live, Kaededive had its first action ready **0.91 to 1.58 seconds after the voice clip ended**. I used real API calls, a computer-generated voice and a simulated desktop. A real app still needs time to respond to the click or keystroke.
 
-[Read the engineering post](https://saadkamal.github.io/opensky/inside-opensky/) · [Local models](#local-models) · [Run the test](#run-it-yourself) · [Raw timings](#raw-timings) · [What Kaededive streams](#what-opensky-streams) · [API costs](costs.md)
+[Read the engineering post](https://raffaalkauts.github.io/kaededive/inside-kaededive/) · [Local models](#local-models) · [Run the test](#run-it-yourself) · [Raw timings](#raw-timings) · [What Kaededive streams](#what-kaededive-streams) · [API costs](costs.md)
 
 ## A browser, a file copy and a new wallpaper
 
@@ -12,7 +12,7 @@ I tested six requests on a real Linux desktop using GPT-6.3 Astra Fast through m
 
 ## Ten commands on a recipe page
 
-[Watch the full minute with timings](https://saadkamal.github.io/opensky/demo/replay.mp4) · [Compare all five setups and inspect the event logs](../demo/README.md)
+[Watch the full minute with timings](https://raffaalkauts.github.io/kaededive/demo/replay.mp4) · [Compare all five setups and inspect the event logs](../demo/README.md)
 
 I asked Kaededive to scroll through a recipe, read ingredient amounts and find the timer. On the final runs, Gemini 4 Live and Gemini 3.8 Live direct from Google each took about **1.26 seconds** at the median. Both completed all ten requests. OpenRouter’s Gemini 3.8 Live took **1.49 seconds**. The models had help from the app. Kaededive used the spoken direction for scrolling and checked the text of the timer buttons locally.
 
@@ -80,7 +80,7 @@ When I ran these tests, I couldn’t find a public OpenAI API for the full [Skyd
 
 Both Gemini Live connections send microphone audio in 20 ms blocks. While listening, Kaededive checks the selected screen about once a second and skips identical frames. It also takes fresh screenshots for typed requests and after a batch of actions. You have to speak or type to start a task. Kaededive shows the reply as text in the bar.
 
-On Mac, Windows and X11, live video follows the active window between requests. [Pinning a display](commands.md#your-mouse-and-opensky) ends the current session. The choice lasts until you change it or quit Kaededive.
+On Mac, Windows and X11, live video follows the active window between requests. [Pinning a display](commands.md#your-mouse-and-kaededive) ends the current session. The choice lasts until you change it or quit Kaededive.
 
 - **Google AI Studio** uses the [Gemini Live WebSocket](https://aistudio.google.com/docs/live-api/capabilities) with 16 kHz PCM audio and JPEG frames. Gemini 4 Live uses its default fast mode with [non-blocking functions](https://aistudio.google.com/docs/live-api/tools#async-function-calling). Kaededive runs desktop steps in order while streaming continues.
 - **OpenRouter** uses [Gemini 3.8 Live](https://openrouter.ai/google/gemini-3.8-live) with 24 kHz PCM audio and images over a persistent WebSocket. This service is in alpha. The separate **OpenRouter API** option sends a completed voice clip.
@@ -146,7 +146,7 @@ MiniCPM-o 4.5 received 16 kHz audio and a JPEG once a second. I used six eight-s
 | [Memory Saver](benchmarks/minicpm-saver.jsonl) | 4.85 s | 1.35 s | 6/6 | 9.89 GiB | 146 MiB |
 | [Memory Saver repeat](benchmarks/minicpm-saver-repeat.jsonl) | 4.30 s | 1.41 s | 6/6 | 10.10 GiB | 164 MiB |
 
-I sampled the server’s resident memory every 250 ms with `ps` and measured again 2.5 seconds after closing the connection. Samples can miss short peaks. These numbers exclude the desktop app and other processes. [How Studio’s Memory Saver works](https://github.com/saadkamal/monstarx-studio/blob/main/docs/opensky.md)
+I sampled the server’s resident memory every 250 ms with `ps` and measured again 2.5 seconds after closing the connection. Samples can miss short peaks. These numbers exclude the desktop app and other processes. [How Studio’s Memory Saver works](https://github.com/saadkamal/monstarx-studio/blob/main/docs/kaededive.md)
 
 ### Reproduce the local runs
 

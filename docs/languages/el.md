@@ -1,17 +1,17 @@
 [← Γλώσσες](README.md) · Ελληνικά · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Η καλύτερη εναλλακτική λύση ανοιχτού κώδικα για το OpenAI Skydive
 
 **Το Kaededive είναι ένας δωρεάν βοηθός τεχνητής νοημοσύνης για macOS, Windows και Linux.** Ζητήστε του με τη φωνή σας ή γραπτώς να ανοίξει εφαρμογές, να κάνει κλικ και να πληκτρολογήσει σε διαφορετικά παράθυρα. Επιλέξτε [ChatGPT](#connections) μέσω Codex ή [Gemini Live](#connections). Για χρήση χωρίς σύνδεση στο διαδίκτυο, επιλέξτε [Ollama](#local) και [Whisper](#local).
 
-**[Λήψη και εγκατάσταση](#download)** · [Επίδειξη · 33 s](https://saadkamal.github.io/opensky/#demo) · [Πρώτη εκκίνηση](#quick-start) · [Σύγκριση Kaededive και OpenAI Skydive](#compare)
+**[Λήψη και εγκατάσταση](#download)** · [Επίδειξη · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Πρώτη εκκίνηση](#quick-start) · [Σύγκριση Kaededive και OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Επίδειξη · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Επίδειξη · 33 s"></a>
 </p>
 
 **«Μπορείς να μου δείξεις τις κριτικές;»** Το Kaededive εντοπίζει τη μοναδική κριτική στη σελίδα της ροζ φωτογραφικής μηχανής και επισημαίνει ότι αφορά το λευκό μοντέλο.
@@ -22,13 +22,13 @@
 
 ## Λήψη και εγκατάσταση
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Μεταγλώττιση από τον πηγαίο κώδικα](#build-from-source)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Μεταγλώττιση από τον πηγαίο κώδικα](#build-from-source)
 
 | Πλατφόρμα | Κατεβάστε | Εγκατάσταση |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Σε Mac, σύρετε το Kaededive από το DMG στο **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Στα Windows εκτελέστε το `Setup.exe`. Για το φορητό ZIP, αφαιρέστε ολόκληρο το φάκελο και ξεκινήστε `Kaededive.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | **AppImage** — `chmod +x Kaededive-0.9.12-linux-x64.AppImage` → `./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** — Στο Linux εγκαταστήστε τα εργαλεία, αποσυμπιέστε το αρχείο και εκτελέστε το `./opensky`. [Οδηγός Linux](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Σε Mac, σύρετε το Kaededive από το DMG στο **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Στα Windows εκτελέστε το `Setup.exe`. Για το φορητό ZIP, αφαιρέστε ολόκληρο το φάκελο και ξεκινήστε `Kaededive.exe`. |
+| Linux · x64 | [AppImage](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [tar.gz](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | **AppImage** — `chmod +x Kaededive-0.9.12-linux-x64.AppImage` → `./Kaededive-0.9.12-linux-x64.AppImage`. **tar.gz** — Στο Linux εγκαταστήστε τα εργαλεία, αποσυμπιέστε το αρχείο και εκτελέστε το `./kaededive`. [Οδηγός Linux](../linux.md) |
 
 Βρείτε ενημερώσεις από την περιοχή ειδοποιήσεων ή στο **Settings → More → Updates**. Το Kaededive κατεβάζει νέες εκδόσεις από το GitHub μία φορά την ημέρα και τις εγκαθιστά όταν το κλείνετε. Το `tar.gz` το ενημερώνετε εσείς.
 
@@ -38,13 +38,13 @@
 
 ## Επίδειξη
 
-[![Kaededive ψώνια με φωνή στο Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Kaededive ψώνια με φωνή στο Linux](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-Στην επίδειξη το Kaededive βρίσκει μια ροζ Instax Mini 13 στο JB Hi-Fi, ανοίγει μια κριτική και προσθέτει την κάμερα στο καλάθι όταν του ζητηθεί. Η εγγραφή έγινε σε Linux με ChatGPT και GPT-6.3 Astra σε λειτουργία Fast. Η εκτέλεση κράτησε 73 δευτερόλεπτα. Το βίντεο των 33 δευτερολέπτων περικόπτει τις παύσεις και περιλαμβάνει συνθετική αφήγηση και μουσική. [Δείτε με υπότιτλους](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Στην επίδειξη το Kaededive βρίσκει μια ροζ Instax Mini 13 στο JB Hi-Fi, ανοίγει μια κριτική και προσθέτει την κάμερα στο καλάθι όταν του ζητηθεί. Η εγγραφή έγινε σε Linux με ChatGPT και GPT-6.3 Astra σε λειτουργία Fast. Η εκτέλεση κράτησε 73 δευτερόλεπτα. Το βίντεο των 33 δευτερολέπτων περικόπτει τις παύσεις και περιλαμβάνει συνθετική αφήγηση και μουσική. [Δείτε με υπότιτλους](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![Δεύτερη επίδειξη · 3:40 · 2048 → LibreOffice → Excalidraw → ταπετσαρία](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Δεύτερη επίδειξη · 3:40 · 2048 → LibreOffice → Excalidraw → ταπετσαρία](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[Δεύτερη επίδειξη · 3:40 · 2048 → LibreOffice → Excalidraw → ταπετσαρία](https://saadkamal.github.io/opensky/#stargazing)
+[Δεύτερη επίδειξη · 3:40 · 2048 → LibreOffice → Excalidraw → ταπετσαρία](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -61,7 +61,7 @@
 > [!IMPORTANT]
 > **Stop** — Τερματίστε τη συνεδρία από τη γραμμή ή το μενού της περιοχής ειδοποιήσεων. Το Gemini Live και το MiniCPM Live μεταδίδουν ήχο από το μικρόφωνο και εικόνα της κύριας οθόνης ακόμη και στη σιωπή. Το MiniCPM επεξεργάζεται τη ροή τοπικά. **Start listening when Kaededive opens** — Με αυτή τη ρύθμιση, η μετάδοση ξεκινά όταν ανοίγετε το Kaededive. Κλείστε τα ιδιωτικά παράθυρα και παρακολουθήστε τις ενέργειες. [Προστασία της ιδιωτικής ζωής και ροές δεδομένων](../../SECURITY.md)
 
-<kbd>Esc</kbd> — Πατήστε μία φορά κατά την εκτέλεση για διακοπή και ξανά μέσα σε ένα δευτερόλεπτο για απόκρυψη. Στο Omarchy, εφαρμόστε τους κανόνες αιωρούμενου παραθύρου και τις συντομεύσεις του οδηγού. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `opensky --stop` · [Hyprland](../../packaging/omarchy/kaededive.lua)
+<kbd>Esc</kbd> — Πατήστε μία φορά κατά την εκτέλεση για διακοπή και ξανά μέσα σε ένα δευτερόλεπτο για απόκρυψη. Στο Omarchy, εφαρμόστε τους κανόνες αιωρούμενου παραθύρου και τις συντομεύσεις του οδηγού. <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd> / <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>Esc</kbd> · `kaededive --stop` · [Hyprland](../../packaging/omarchy/kaededive.lua)
 
 ### Γλώσσα και τοπικές εντολές
 
@@ -110,7 +110,7 @@
 
 **Τι μπορώ να ζητήσω από το Kaededive;** «Δείξε μου το κουμπί σίγασης του μικροφώνου.»
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -146,8 +146,8 @@
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -156,7 +156,7 @@ npm run opensky -- whisper
 
 ## Χρόνοι απόκρισης και αρχιτεκτονική
 
-Ο Kaededive χειρίζεται άμεσα αναγνωρισμένες τοπικές εντολές. Για άλλα αιτήματα καταγράφει την οθόνη όταν η επιλεγμένη σύνδεση χρειάζεται μια εικόνα. Το άρθρο μηχανικής εξηγεί την απόφαση λήψης οθόνης, γιατί πολλά μοντέλα φάνηκαν να χάνουν το ίδιο κουτί ελέγχου και πώς διεξήχθησαν οι ζωντανές δοκιμές ήχου και βίντεο. [Μέσα στο Kaededive](https://saadkamal.github.io/opensky/inside-opensky/)
+Ο Kaededive χειρίζεται άμεσα αναγνωρισμένες τοπικές εντολές. Για άλλα αιτήματα καταγράφει την οθόνη όταν η επιλεγμένη σύνδεση χρειάζεται μια εικόνα. Το άρθρο μηχανικής εξηγεί την απόφαση λήψης οθόνης, γιατί πολλά μοντέλα φάνηκαν να χάνουν το ίδιο κουτί ελέγχου και πώς διεξήχθησαν οι ζωντανές δοκιμές ήχου και βίντεο. [Μέσα στο Kaededive](https://raffaalkauts.github.io/kaededive/inside-kaededive/)
 
 Στην προσομοίωση το φόντο άλλαξε από μπλε σε κόκκινο στη μέση της ηχογράφησης. Τα δύο μοντέλα Gemini Live απάντησαν «κόκκινο» και στις οκτώ δοκιμές, τέσσερις ανά μοντέλο. Οι χρόνοι είναι διάμεσοι από πραγματικές κλήσεις API με συνθετική ομιλία. Η σύνδεση γίνεται μία φορά ανά συνεδρία. Ο δεύτερος χρόνος μετρά από το τέλος της ομιλίας έως το πρώτο αίτημα ενέργειας, πριν από κλικ ή πάτημα πλήκτρου.
 
@@ -215,8 +215,8 @@ npm run opensky -- whisper
 Χρησιμοποιήστε Node.js 24 και npm. Στο Linux, εγκαταστήστε πρώτα τα εργαλεία γραφείου. [Οδηγός Linux](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -230,7 +230,7 @@ npm start
 | `npm run pack` | Κατασκευάστε και ελέγξτε μια μη συσκευασμένη εφαρμογή για το τρέχον λειτουργικό σύστημα. |
 | `npm run dist` | Κατασκευάστε εγκαταστάσεις και αρχεία για το σύστημα στόχου. |
 
-Όταν αναφέρετε ένα σφάλμα, συμπεριλάβετε το λειτουργικό σας σύστημα, την είσοδο που δοκίμασες και τι συνέβη. Ο οδηγός συνεισφοράς εξηγεί τους οδηγούς γραφείου, την αναγνώριση εντολών, τις συνεδρίες μοντέλου και τους ελέγχους κυκλοφορίας. [Αναφορά ζητήματος](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Οδηγός συνεισφοράς](../../CONTRIBUTING.md)
+Όταν αναφέρετε ένα σφάλμα, συμπεριλάβετε το λειτουργικό σας σύστημα, την είσοδο που δοκίμασες και τι συνέβη. Ο οδηγός συνεισφοράς εξηγεί τους οδηγούς γραφείου, την αναγνώριση εντολών, τις συνεδρίες μοντέλου και τους ελέγχους κυκλοφορίας. [Αναφορά ζητήματος](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [Οδηγός συνεισφοράς](../../CONTRIBUTING.md)
 
 ## Άδεια χρήσης
 

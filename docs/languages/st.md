@@ -1,17 +1,17 @@
 [← Lipuo](README.md) · Sesotho · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Kaededive"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/"><img src="../social.png" width="600" alt="Kaededive"></a>
 </p>
 
 # Kaededive — Lenaneo le molemo ka ho fetisisa la khoutu e bulehileng le ka nkelang OpenAI Skydive sebaka
 
 **Kaededive ke mothusi oa AI oa mahala bakeng sa macOS, Windows le Linux.** Mo kope ka lentsoe kapa ka mongolo ho bula mananeo, ho tobetsa likonopo le ho thaepa lifensetereng tse fapaneng. Sebelisa [ChatGPT](#connections) ka Codex kapa khetha [Gemini Live](#connections). Ha u se na inthanete, sebelisa [Ollama](#local) le [Whisper](#local).
 
-**[Khoasolla](#download)** · [Reka ka lentsoe · 33 s](https://saadkamal.github.io/opensky/#demo) · [Qala ho sebelisa](#quick-start) · [Papiso ea Kaededive le OpenAI Skydive](#compare)
+**[Khoasolla](#download)** · [Reka ka lentsoe · 33 s](https://raffaalkauts.github.io/kaededive/#demo) · [Qala ho sebelisa](#quick-start) · [Papiso ea Kaededive le OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Reka ka lentsoe · 33 s"></a>
+  <a href="https://raffaalkauts.github.io/kaededive/#demo"><img src="../demo/kaededive.gif" width="640" alt="Reka ka lentsoe · 33 s"></a>
 </p>
 
 **“Na u ka mpontša maikutlo a bareki?”** Kaededive e hlokomela hore maikutlo a moreki a le mong leqepheng la k’hamera e pinki a bua ka k’hamera e tšoeu.
@@ -22,13 +22,13 @@
 
 ## Khoasolla
 
-[Kaededive 0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Kaededive 0.9.12](https://github.com/raffaalkauts/kaededive/releases/tag/v0.9.12) · [SHA-256](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Sistimi | Khoasolla | Ho kenya |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Bula DMG ’me u hulele Kaededive ho **Applications**. |
-| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Qala `Setup.exe`. Ha u sebelisa ZIP, ntša foldara kaofela ’me u bule `Kaededive.exe`. |
-| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Kenya [lisebelisoa tsa desktophong](../linux.md), ntša lifaele ’me u qale `./opensky`. Ho qala AppImage (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.12 | [**DMG**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.dmg) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-mac-arm64.zip) | Bula DMG ’me u hulele Kaededive ho **Applications**. |
+| Windows · x64 · 0.9.12 | [**EXE**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64-Setup.exe) · [ZIP](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-win-x64.zip) | Qala `Setup.exe`. Ha u sebelisa ZIP, ntša foldara kaofela ’me u bule `Kaededive.exe`. |
+| Linux · x64 · 0.9.12 | [**AppImage**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.AppImage) · [**tar.gz**](https://github.com/raffaalkauts/kaededive/releases/download/v0.9.12/Kaededive-0.9.12-linux-x64.tar.gz) | Kenya [lisebelisoa tsa desktophong](../linux.md), ntša lifaele ’me u qale `./kaededive`. Ho qala AppImage (`chmod +x Kaededive-0.9.12-linux-x64.AppImage && ./Kaededive-0.9.12-linux-x64.AppImage`). |
 
 Liphutheloana tsa Mac le Windows li tekennoe. Apple e netefalitse lenaneo la Mac le setšoantšo sa diski. X11 e sebelisa `xdotool`. Ho Omarchy latela tataiso ea Hyprland bakeng sa bara e phaphametseng le likhaoletso. Hyprland e hloka skrine se le seng se sebetsang.
 
@@ -71,19 +71,19 @@ Bula **Settings → Voice → Language**. Sebelisa **Automatic** ho fetola lipuo
 
 [**`open downloads` · `next tab` · `zoom in` · `a little more`**](../commands.md)
 
-Tobetsa **Stop** bareng kapa tereing ho emisa ho arolelana pele u thaepa. <kbd>Esc</kbd> e emisa mosebetsi haeba tsela e khaoletsang e sebetsa. Tobetsa hape ka motsotsoana ho pata bara. Ho Hyprland seta [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) kapa sebelisa `opensky --stop`. Liketso tse seng li entsoe li sala joalo.
+Tobetsa **Stop** bareng kapa tereing ho emisa ho arolelana pele u thaepa. <kbd>Esc</kbd> e emisa mosebetsi haeba tsela e khaoletsang e sebetsa. Tobetsa hape ka motsotsoana ho pata bara. Ho Hyprland seta [Super + Alt + Esc](../../packaging/omarchy/kaededive.lua) kapa sebelisa `kaededive --stop`. Liketso tse seng li entsoe li sala joalo.
 
 ## Reka ka lentsoe
 
 Pontšong Kaededive e fumane Instax Mini 13 e pinki ho JB Hi-Fi, ea bula maikutlo a bareki, ea kenya kh’amera ka kariking ha e kōptjoa. Teko ho Linux ka GPT-6.3 Astra le **Fast** e nkile metsotsoana e 73. Ho ema ho khutsufalitsoe, ho kentsoe lentsoe le ’mino.
 
-[![Reka ka lentsoe · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Reka ka lentsoe · 33 s](../demo/shopping-preview.jpg)](https://raffaalkauts.github.io/kaededive/#demo)
 
-[**Reka ka lentsoe · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Reka ka lentsoe · 33 s**](https://raffaalkauts.github.io/kaededive/#demo) · [MP4](https://raffaalkauts.github.io/kaededive/demo/shopping.mp4)
 
-[![3:40 · 2048 → LibreOffice → Excalidraw → setšoantšo se secha sa bokamorao](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![3:40 · 2048 → LibreOffice → Excalidraw → setšoantšo se secha sa bokamorao](../demo/stargazing-preview.jpg)](https://raffaalkauts.github.io/kaededive/#stargazing)
 
-[**3:40 · 2048 → LibreOffice → Excalidraw → setšoantšo se secha sa bokamorao**](https://saadkamal.github.io/opensky/#stargazing)
+[**3:40 · 2048 → LibreOffice → Excalidraw → setšoantšo se secha sa bokamorao**](https://raffaalkauts.github.io/kaededive/#stargazing)
 
 ### Lifensetere tsa Kaededive
 
@@ -111,7 +111,7 @@ Pontšong Kaededive e fumane Instax Mini 13 e pinki ho JB Hi-Fi, ea bula maikutl
 
 **Nka kopa Kaededive ho etsa eng?** “Mpontše konopo ea ho tima maekerofounu.”
 
-[Kaededive vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Kaededive vs. OpenAI Skydive (English)](../../README.md#kaededive-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -147,8 +147,8 @@ Pontšong Kaededive e fumane Instax Mini 13 e pinki ho JB Hi-Fi, ea bula maikutl
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:kaededive -- whisper
+npm run kaededive -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
@@ -175,7 +175,7 @@ Ho M3 Max ea 48 GB, Whisper e loketseng e kopile ho theosa leqephe ka mor’a 36
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Kaededive](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[Kaededive](https://raffaalkauts.github.io/kaededive/inside-kaededive/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
@@ -196,7 +196,7 @@ Kaededive ke mahala. Litaelo le mehlala ea lehae ha li lefelle API. ChatGPT e se
 
 ## Ho rarolla mathata
 
-Lentswe le kenyelleditswe ho Mac le Windows. Moo, puo ya hao ka tlwaelo e fetolwa mongolo khomphuteng ya hao. Puisanong ya kotloloho, lentswe la hao le ya ho AI eo. ChatGPT le yona e o utlwa ka kotloloho ha **Turn speech into text on this computer** e timilwe, jwalo ka qalong ho Linux. Sheba **Settings → Voice** pele o bua. Ha maekrofouno e timilwe, bula **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Lentswe le kenyelleditswe ho Mac le Windows. Moo, puo ya hao ka tlwaelo e fetolwa mongolo khomphuteng ya hao. Puisanong ya kotloloho, lentswe la hao le ya ho AI eo. ChatGPT le yona e o utlwa ka kotloloho ha **Turn speech into text on this computer** e timilwe, jwalo ka qalong ho Linux. Sheba **Settings → Voice** pele o bua. Ha maekrofouno e timilwe, bula **Settings → Access**. [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues)
 
 <a id="build-from-source"></a>
 
@@ -207,8 +207,8 @@ Lenaneo, liteko le liphutheloana li entsoe ho Codex ka [GPT-6.3 Astra](https://d
 Sebelisa Node.js 24 le npm. Ho Linux kenya [lisebelisoa tsa desktophong](../linux.md) pele.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/raffaalkauts/kaededive.git
+cd kaededive
 npm ci
 npm start
 ```
@@ -217,6 +217,6 @@ Sebelisa `npm run check` bakeng sa liteko ntle le inthanete, `npm run smoke` bak
 
 ## Tlatsetso le laesense
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/raffaalkauts/kaededive/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
 Kaededive ke projeke e ikemetseng tlas’a laesense ea MIT. U ka e sebelisa, oa e fetola kapa oa etsa kopi ea hao. Ha e hloke ak’haonte ea Kaededive kapa seva ea poraefete. Litšebeletso le mehlala e meng li na le lipehelo tsa tsona. Tokelo ea khatiso 2026 Saad Kamal le batlatsetsi ba Kaededive.

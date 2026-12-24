@@ -59,7 +59,7 @@ try {
     "0",
     "-map_metadata",
     "-1",
-    path.join(docs, "demo/opensky.gif"),
+    path.join(docs, "demo/kaededive.gif"),
   ]);
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });

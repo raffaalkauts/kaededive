@@ -68,7 +68,7 @@ jobs:
         if: >-
           runner.os == 'Windows' && runner.arch == 'X64' &&
           runner.environment == 'github-hosted' &&
-          github.repository == 'saadkamal/opensky' &&
+          github.repository == 'raffaalkauts/kaededive' &&
           ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
            (github.event_name == 'pull_request' && github.base_ref == 'main' &&
             github.event.pull_request.head.repo.full_name == github.repository &&
@@ -82,7 +82,7 @@ jobs:
       - name: Speak, click and type in the real app on a hosted desktop
         if: >-
           runner.environment == 'github-hosted' &&
-          github.repository == 'saadkamal/opensky' &&
+          github.repository == 'raffaalkauts/kaededive' &&
           ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
            (github.event_name == 'pull_request' && github.base_ref == 'main' &&
             github.event.pull_request.head.repo.full_name == github.repository &&
@@ -127,7 +127,7 @@ jobs:
       - name: Launch the built AppImage and archive on X11 and check GNOME relaunch
         if: >-
           runner.os == 'Linux' && runner.environment == 'github-hosted' &&
-          github.repository == 'saadkamal/opensky' &&
+          github.repository == 'raffaalkauts/kaededive' &&
           ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
            (github.event_name == 'pull_request' && github.base_ref == 'main' &&
             github.event.pull_request.head.repo.full_name == github.repository &&
@@ -148,7 +148,7 @@ jobs:
       - name: Compare the macOS source launch and development bundle identities
         if: >-
           runner.os == 'macOS' && runner.environment == 'github-hosted' &&
-          github.repository == 'saadkamal/opensky' &&
+          github.repository == 'raffaalkauts/kaededive' &&
           ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
            (github.event_name == 'pull_request' && github.base_ref == 'main' &&
             github.event.pull_request.head.repo.full_name == github.repository &&
@@ -176,7 +176,7 @@ jobs:
   two-screens:
     name: Two screens · ubuntu-24.04
     if: >-
-      github.repository == 'saadkamal/opensky' &&
+      github.repository == 'raffaalkauts/kaededive' &&
       ((github.event_name == 'push' && github.ref == 'refs/heads/main') ||
        (github.event_name == 'pull_request' && github.base_ref == 'main' &&
         github.event.pull_request.head.repo.full_name == github.repository &&

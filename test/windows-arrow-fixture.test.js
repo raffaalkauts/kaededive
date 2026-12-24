@@ -4,7 +4,7 @@ const test = require("node:test");
 const { checkRunner, exercise } = require("../scripts/windows-arrow-fixture");
 
 test("the foreground arrow fixture runs only in trusted Windows CI", () => {
-  const repo = "raffaalkauts/opensky";
+  const repo = "raffaalkauts/kaededive";
   const env = {
     GITHUB_ACTIONS: "true",
     RUNNER_ENVIRONMENT: "github-hosted",
@@ -22,8 +22,8 @@ test("the foreground arrow fixture runs only in trusted Windows CI", () => {
     assert.throws(() => checkRunner({ ...host, env: { ...env, [key]: "" } }));
   for (const change of [
     { RUNNER_ENVIRONMENT: "self-hosted" },
-    { KAEDEDIVE_ARROW_SOURCE: "fork/opensky" },
-    { GITHUB_REPOSITORY: "fork/opensky" },
+    { KAEDEDIVE_ARROW_SOURCE: "fork/kaededive" },
+    { GITHUB_REPOSITORY: "fork/kaededive" },
     { GITHUB_EVENT_NAME: "workflow_dispatch" },
     { ...push, GITHUB_REF: "refs/heads/other" },
   ])

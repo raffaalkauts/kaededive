@@ -51,7 +51,7 @@
     "npmRebuild": false,
     "publish": {
       "provider": "generic",
-      "url": "https://github.com/raffaalkauts/opensky/releases/latest/download/",
+      "url": "https://github.com/raffaalkauts/kaededive/releases/latest/download/",
       "publisherName": [
         "Monstar Lab Pte Ltd"
       ]
@@ -202,11 +202,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/raffaalkauts/opensky.git"
+    "url": "git+https://github.com/raffaalkauts/kaededive.git"
   },
-  "homepage": "https://github.com/raffaalkauts/opensky",
+  "homepage": "https://github.com/raffaalkauts/kaededive",
   "bugs": {
-    "url": "https://github.com/raffaalkauts/opensky/issues"
+    "url": "https://github.com/raffaalkauts/kaededive/issues"
   },
   "engines": {
     "node": ">=22.13.0"
